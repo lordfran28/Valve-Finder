@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-11-29T01:00:09Z",
+ "generatedAt": "2026-11-29T01:20:29Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -15254,17 +15254,17 @@
    "file": "songs/Arrangements/I Get Along Without You Very Well, on the Fret Finder guitar.musicxml.locked",
    "title": "I Get Along Without You Very Well, on the Fret Finder guitar",
    "kind": "MusicXML",
-   "sha1": "47e2490cee6d11d4a43f97fed93da8a3934343f3",
+   "sha1": "6733b94bbe236edf6c0354ea19838a03a53b68ac",
    "addedAt": "2026-11-28T09:19:47Z",
    "locked": true,
    "category": "arrangements",
    "units": {
-    "count": 128,
+    "count": 68,
     "unit": "Bar"
    },
    "details": {
     "title": "I Get Along Without You Very Well, on the Fret Finder guitar",
-    "lead": "The tune for trumpet, on the bars of the Fret Finder page, which copies the record’s guitar note for note. The notes are the lead sheet’s, in A-flat, the record’s key: concert B-flat 3 to C5 (C to D for the trumpet); each sits where the singer sings it, so the time is hers, very free. The record opens with her own introduction over chords of her own, not the tune: the trumpet rests there and comes in with the song’s first line, slow, in long notes.",
+    "lead": "The tune for trumpet, on the bars of the Fret Finder page. The notes are the lead sheet’s, in A-flat, the record’s key: concert B-flat 3 to C5 (C to D for the trumpet), one lead-sheet bar to each bar of the page, so the time is the singer’s, very free: some bars go by in a breath and some are held. The page’s first four bars are the band’s chords under her spoken prelude; the trumpet rests there and comes in with the song’s first line, slow, in long notes.",
     "facts": [
      [
       "Song",
@@ -15272,7 +15272,7 @@
      ],
      [
       "Line",
-      "The tune from the lead sheet, placed on the singer’s timing from the record"
+      "The tune from the lead sheet, bar for bar on the Fret Finder page"
      ],
      [
       "Key",
@@ -15280,7 +15280,7 @@
      ],
      [
       "Form",
-      "Her free introduction (guitar alone here), the song, the last part again, ending"
+      "Four bars of guitar, the song straight through, ending"
      ],
      [
       "Plays with",
