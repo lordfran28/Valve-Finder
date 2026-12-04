@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-schubert-an-die-musik",
+ "title": "Schubert – An die Musik",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:01:39Z",
+ "updatedAt": "2026-12-04T02:01:39.000Z",
+ "units": {
+  "count": 19,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 60,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Schubert – An die Musik",
+  "lead": "An die Musik, the voice line, in D major, Schubert's key, one verse: the second goes to the same tune.",
+  "facts": [
+   [
+    "Piece",
+    "Franz Schubert, An die Musik, D. 547 (1817), words by Franz von Schober"
+   ],
+   [
+    "Line",
+    "The voice, straight"
+   ],
+   [
+    "Key",
+    "D major concert (E major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert C#4 to F#5 (D#4 to G#5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

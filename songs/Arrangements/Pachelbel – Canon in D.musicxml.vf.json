@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-pachelbel-canon-in-d",
+ "title": "Pachelbel – Canon in D",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:01:46Z",
+ "updatedAt": "2026-12-04T02:01:46.000Z",
+ "units": {
+  "count": 44,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 56,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Pachelbel – Canon in D",
+  "lead": "The Canon in D, the violin line the three violins play in turn, straight through once, in D major.",
+  "facts": [
+   [
+    "Piece",
+    "Johann Pachelbel, Canon and Gigue in D major, the Canon (about 1680)"
+   ],
+   [
+    "Line",
+    "The canon's violin line, straight"
+   ],
+   [
+    "Key",
+    "D major concert (E major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert F#3 to F#5 (G#3 to G#5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-gounod-ave-maria",
+ "title": "Gounod – Ave Maria",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:01:45Z",
+ "updatedAt": "2026-12-04T02:01:45.000Z",
+ "units": {
+  "count": 40,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 66,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Gounod – Ave Maria",
+  "lead": "Gounod's Ave Maria, the melody he laid over Bach's first prelude, in F major. Long notes and long phrases: the breaths are at the ends of the lines.",
+  "facts": [
+   [
+    "Piece",
+    "Charles Gounod, Ave Maria (1853), on Bach's Prelude in C, BWV 846"
+   ],
+   [
+    "Line",
+    "The melody, straight"
+   ],
+   [
+    "Key",
+    "F major concert (G major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert C4 to A5 (D4 to B5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

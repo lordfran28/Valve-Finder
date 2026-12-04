@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-brahms-wiegenlied",
+ "title": "Brahms – Wiegenlied",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:01:42Z",
+ "updatedAt": "2026-12-04T02:01:42.000Z",
+ "units": {
+  "count": 19,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 66,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Brahms – Wiegenlied",
+  "lead": "Brahms's Lullaby, the voice line, in E-flat major, 3/4, one verse.",
+  "facts": [
+   [
+    "Piece",
+    "Johannes Brahms, Wiegenlied, Op. 49 No. 4 (1868)"
+   ],
+   [
+    "Line",
+    "The voice, straight"
+   ],
+   [
+    "Key",
+    "E-flat major concert (F major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert Eb4 to Ab5 (F4 to Bb5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

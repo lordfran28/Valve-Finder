@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T01:57:00Z",
+ "generatedAt": "2026-12-04T02:02:25Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -15833,6 +15833,552 @@
      [
       "Range",
       "concert F4 to Ab5 (G4 to Bb5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-schubert-an-die-musik",
+   "file": "songs/Arrangements/Schubert – An die Musik.musicxml",
+   "title": "Schubert – An die Musik",
+   "kind": "MusicXML",
+   "sha1": "4347dcd4cebeaeb6fa6ded399429c49a8d2dc15f",
+   "addedAt": "2026-12-04T02:01:39Z",
+   "category": "arrangements",
+   "units": {
+    "count": 19,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Schubert – An die Musik",
+    "lead": "An die Musik, the voice line, in D major, Schubert's key, one verse: the second goes to the same tune.",
+    "facts": [
+     [
+      "Piece",
+      "Franz Schubert, An die Musik, D. 547 (1817), words by Franz von Schober"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "D major concert (E major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C#4 to F#5 (D#4 to G#5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-schubert-du-bist-die-ruh",
+   "file": "songs/Arrangements/Schubert – Du bist die Ruh.musicxml",
+   "title": "Schubert – Du bist die Ruh",
+   "kind": "MusicXML",
+   "sha1": "d8c4d4a1917f0d88d10eacaf298399a60aa3eec4",
+   "addedAt": "2026-12-04T02:01:40Z",
+   "category": "arrangements",
+   "units": {
+    "count": 80,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Schubert – Du bist die Ruh",
+    "lead": "Du bist die Ruh, the voice line, in E-flat major, Schubert's key, 3/8. Slow and even; the last verse climbs twice to the top of the voice.",
+    "facts": [
+     [
+      "Piece",
+      "Franz Schubert, Du bist die Ruh, D. 776 (1823), words by Friedrich Rückert"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "E-flat major concert (F major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Eb4 to Ab5 (F4 to Bb5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-schumann-traumerei",
+   "file": "songs/Arrangements/Schumann – Träumerei.musicxml",
+   "title": "Schumann – Träumerei",
+   "kind": "MusicXML",
+   "sha1": "d99cd33c13e0a3049c9c87233ecd9320c7e9daf7",
+   "addedAt": "2026-12-04T02:01:41Z",
+   "category": "arrangements",
+   "units": {
+    "count": 25,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Schumann – Träumerei",
+    "lead": "Träumerei from Kinderszenen, the top line of the piano, in F major. It rises four times to the same high note and comes down differently each time.",
+    "facts": [
+     [
+      "Piece",
+      "Robert Schumann, Träumerei, from Kinderszenen, Op. 15 No. 7 (1838)"
+     ],
+     [
+      "Line",
+      "The piano's top voice, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to Bb5 (D4 to C6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-brahms-wiegenlied",
+   "file": "songs/Arrangements/Brahms – Wiegenlied.musicxml",
+   "title": "Brahms – Wiegenlied",
+   "kind": "MusicXML",
+   "sha1": "c231c0f76a7432513080a097fa583d831d894c22",
+   "addedAt": "2026-12-04T02:01:42Z",
+   "category": "arrangements",
+   "units": {
+    "count": 19,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Brahms – Wiegenlied",
+    "lead": "Brahms's Lullaby, the voice line, in E-flat major, 3/4, one verse.",
+    "facts": [
+     [
+      "Piece",
+      "Johannes Brahms, Wiegenlied, Op. 49 No. 4 (1868)"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "E-flat major concert (F major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Eb4 to Ab5 (F4 to Bb5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-dvorak-songs-my-mother-taught-me",
+   "file": "songs/Arrangements/Dvořák – Songs My Mother Taught Me.musicxml",
+   "title": "Dvořák – Songs My Mother Taught Me",
+   "kind": "MusicXML",
+   "sha1": "92ac119934bd4dfef370062c20e8ff04e0538c63",
+   "addedAt": "2026-12-04T02:01:42Z",
+   "category": "arrangements",
+   "units": {
+    "count": 31,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Dvořák – Songs My Mother Taught Me",
+    "lead": "Als die alte Mutter, the fourth of the Gypsy Songs, the voice line, in D major, 6/8 over the piano's 2/4.",
+    "facts": [
+     [
+      "Piece",
+      "Antonín Dvořák, Als die alte Mutter, from Zigeunermelodien, Op. 55 No. 4 (1880)"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "D major concert (E major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert F#4 to G5 (G#4 to A5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-satie-gymnopedie-no-1",
+   "file": "songs/Arrangements/Satie – Gymnopédie No. 1.musicxml",
+   "title": "Satie – Gymnopédie No. 1",
+   "kind": "MusicXML",
+   "sha1": "15caa87ade23677200dc4fa9a93da659fce9a485",
+   "addedAt": "2026-12-04T02:01:43Z",
+   "category": "arrangements",
+   "units": {
+    "count": 47,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Satie – Gymnopédie No. 1",
+    "lead": "The first Gymnopédie, the right hand's line, in D major, 3/4. The piano's four bars of chords before it are rests here.",
+    "facts": [
+     [
+      "Piece",
+      "Erik Satie, Gymnopédie No. 1 (1888)"
+     ],
+     [
+      "Line",
+      "The right hand, straight"
+     ],
+     [
+      "Key",
+      "D major concert (E major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert G4 to A5 (A4 to B5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-foster-hard-times",
+   "file": "songs/Arrangements/Foster – Hard Times Come Again No More.musicxml",
+   "title": "Foster – Hard Times Come Again No More",
+   "kind": "MusicXML",
+   "sha1": "27da59e904b8a9a92724b7fd3d7b3ceb37581b25",
+   "addedAt": "2026-12-04T02:01:44Z",
+   "category": "arrangements",
+   "units": {
+    "count": 21,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Foster – Hard Times Come Again No More",
+    "lead": "Hard Times Come Again No More, the tune, verse and refrain, in E-flat major.",
+    "facts": [
+     [
+      "Piece",
+      "Stephen Foster, Hard Times Come Again No More (1854)"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "E-flat major concert (F major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Eb4 to Eb5 (F4 to F5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-foster-old-folks-at-home",
+   "file": "songs/Arrangements/Foster – Old Folks at Home.musicxml",
+   "title": "Foster – Old Folks at Home",
+   "kind": "MusicXML",
+   "sha1": "9a4b38bcdee0b6a8fd1d0ad19f11732167dfee1d",
+   "addedAt": "2026-12-04T02:01:45Z",
+   "category": "arrangements",
+   "units": {
+    "count": 24,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Foster – Old Folks at Home",
+    "lead": "Old Folks at Home (Swanee River), the tune, in D major.",
+    "facts": [
+     [
+      "Piece",
+      "Stephen Foster, Old Folks at Home (1851)"
+     ],
+     [
+      "Line",
+      "The tune, straight"
+     ],
+     [
+      "Key",
+      "D major concert (E major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C#4 to B4 (D#4 to C#5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-gounod-ave-maria",
+   "file": "songs/Arrangements/Gounod – Ave Maria.musicxml",
+   "title": "Gounod – Ave Maria",
+   "kind": "MusicXML",
+   "sha1": "a45b37ff4520274ec33b08f6d72024e5ebc7f01a",
+   "addedAt": "2026-12-04T02:01:45Z",
+   "category": "arrangements",
+   "units": {
+    "count": 40,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Gounod – Ave Maria",
+    "lead": "Gounod's Ave Maria, the melody he laid over Bach's first prelude, in F major. Long notes and long phrases: the breaths are at the ends of the lines.",
+    "facts": [
+     [
+      "Piece",
+      "Charles Gounod, Ave Maria (1853), on Bach's Prelude in C, BWV 846"
+     ],
+     [
+      "Line",
+      "The melody, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to A5 (D4 to B5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-greensleeves",
+   "file": "songs/Arrangements/Greensleeves.musicxml",
+   "title": "Greensleeves",
+   "kind": "MusicXML",
+   "sha1": "a7861b552bf53701d5981b905301c36077554658",
+   "addedAt": "2026-12-04T02:01:46Z",
+   "category": "arrangements",
+   "units": {
+    "count": 17,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Greensleeves",
+    "lead": "Greensleeves, the tune, in E minor, 6/8, verse and refrain.",
+    "facts": [
+     [
+      "Piece",
+      "Greensleeves, English, sixteenth century"
+     ],
+     [
+      "Line",
+      "The tune, straight"
+     ],
+     [
+      "Key",
+      "E minor concert (F-sharp minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert B3 to D5 (C#4 to E5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-pachelbel-canon-in-d",
+   "file": "songs/Arrangements/Pachelbel – Canon in D.musicxml",
+   "title": "Pachelbel – Canon in D",
+   "kind": "MusicXML",
+   "sha1": "fd37384fc5fa65f786872656fe27d914a5f3dcd9",
+   "addedAt": "2026-12-04T02:01:46Z",
+   "category": "arrangements",
+   "units": {
+    "count": 44,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Pachelbel – Canon in D",
+    "lead": "The Canon in D, the violin line the three violins play in turn, straight through once, in D major.",
+    "facts": [
+     [
+      "Piece",
+      "Johann Pachelbel, Canon and Gigue in D major, the Canon (about 1680)"
+     ],
+     [
+      "Line",
+      "The canon's violin line, straight"
+     ],
+     [
+      "Key",
+      "D major concert (E major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert F#3 to F#5 (G#3 to G#5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-grieg-ases-death",
+   "file": "songs/Arrangements/Grieg – Åse's Death.musicxml",
+   "title": "Grieg – Åse's Death",
+   "kind": "MusicXML",
+   "sha1": "588775789c6f60822d4b2f0f8d43692c0e3f33dd",
+   "addedAt": "2026-12-04T02:01:47Z",
+   "category": "arrangements",
+   "units": {
+    "count": 42,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Grieg – Åse's Death",
+    "lead": "Åse's Death from Peer Gynt, the top line, in B minor. Each phrase rises a step higher than the last, then it all comes down.",
+    "facts": [
+     [
+      "Piece",
+      "Edvard Grieg, Åse's Death, from Peer Gynt Suite No. 1, Op. 46 No. 2 (1875)"
+     ],
+     [
+      "Line",
+      "The top line, straight"
+     ],
+     [
+      "Key",
+      "B minor concert (C-sharp minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to B5 (E4 to C#6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-mendelssohn-venetian-boat-song-op-19-no-6",
+   "file": "songs/Arrangements/Mendelssohn – Venetian Boat Song, Op. 19 No. 6.musicxml",
+   "title": "Mendelssohn – Venetian Boat Song, Op. 19 No. 6",
+   "kind": "MusicXML",
+   "sha1": "2f660f5b0114fcb9e463be358c8918900f682ac3",
+   "addedAt": "2026-12-04T02:01:48Z",
+   "category": "arrangements",
+   "units": {
+    "count": 41,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Mendelssohn – Venetian Boat Song, Op. 19 No. 6",
+    "lead": "The first Venetian Boat Song from the Songs without Words, the top line, in G minor, 6/8. The piano's rocking bars before the tune are rests here.",
+    "facts": [
+     [
+      "Piece",
+      "Felix Mendelssohn, Venetianisches Gondellied, Songs without Words, Op. 19 No. 6 (1830)"
+     ],
+     [
+      "Line",
+      "The top line, straight"
+     ],
+     [
+      "Key",
+      "G minor concert (A minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert F4 to D6 (G4 to E6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-vivaldi-winter-largo",
+   "file": "songs/Arrangements/Vivaldi – Winter, Largo.musicxml",
+   "title": "Vivaldi – Winter, Largo",
+   "kind": "MusicXML",
+   "sha1": "2890c429d1a8f9d940c5105131bc47885ead0f55",
+   "addedAt": "2026-12-04T02:01:48Z",
+   "category": "arrangements",
+   "units": {
+    "count": 18,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Vivaldi – Winter, Largo",
+    "lead": "The Largo of Winter from The Four Seasons, the solo violin, in E-flat major.",
+    "facts": [
+     [
+      "Piece",
+      "Antonio Vivaldi, Concerto No. 4 in F minor, Winter, Op. 8 No. 4 (1725), second movement"
+     ],
+     [
+      "Line",
+      "The solo violin, straight"
+     ],
+     [
+      "Key",
+      "E-flat major concert (F major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert F4 to D6 (G4 to E6 for the trumpet)"
      ],
      [
       "Source",

@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-grieg-ases-death",
+ "title": "Grieg – Åse's Death",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:01:47Z",
+ "updatedAt": "2026-12-04T02:01:47.000Z",
+ "units": {
+  "count": 42,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 50,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Grieg – Åse's Death",
+  "lead": "Åse's Death from Peer Gynt, the top line, in B minor. Each phrase rises a step higher than the last, then it all comes down.",
+  "facts": [
+   [
+    "Piece",
+    "Edvard Grieg, Åse's Death, from Peer Gynt Suite No. 1, Op. 46 No. 2 (1875)"
+   ],
+   [
+    "Line",
+    "The top line, straight"
+   ],
+   [
+    "Key",
+    "B minor concert (C-sharp minor for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert D4 to B5 (E4 to C#6 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}
