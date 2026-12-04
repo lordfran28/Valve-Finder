@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T04:48:50Z",
+ "generatedAt": "2026-12-04T14:08:56Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -17641,37 +17641,37 @@
    "file": "songs/Arrangements/And I Love Her.musicxml.locked",
    "title": "And I Love Her",
    "kind": "MusicXML",
-   "sha1": "6511c48a4220c91f527aa163756d7d954de1fa95",
+   "sha1": "296ca7c31187c8de15147870520b6e6f30a1844d",
    "addedAt": "2026-12-04T02:04:54Z",
    "locked": true,
    "category": "arrangements",
    "units": {
-    "count": 28,
+    "count": 45,
     "unit": "Bar"
    },
    "details": {
     "title": "And I Love Her",
-    "lead": "And I Love Her, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "lead": "And I Love Her, the sung line of the sheet written straight through in E♭ (the verses in F minor): the guitar's opening figure an octave up where the voice rests, three verses, the 'A love like ours' bridge, and the coda on its major chord. A long note gives its last eighth to a breath.",
     "facts": [
      [
       "Song",
-      "John Lennon, Paul McCartney"
+      "John Lennon and Paul McCartney"
      ],
      [
       "Line",
-      "The melody of the lead sheet, straight"
+      "The vocal line of the sheet, straight"
      ],
      [
       "Key",
-      "F major concert (G major for the trumpet)"
+      "E♭ major concert (F major for the trumpet)"
      ],
      [
-      "Tempo",
-      "Standard"
+      "Range",
+      "concert Ab3 to Eb5 (Bb3 to F5 for the trumpet)"
      ],
      [
-      "Bars",
-      "28, as written, both endings in turn"
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 45"
      ]
     ]
    }
@@ -18641,37 +18641,37 @@
    "file": "songs/Arrangements/Eleanor Rigby.musicxml.locked",
    "title": "Eleanor Rigby",
    "kind": "MusicXML",
-   "sha1": "a3f04b9953356fc9dc943fa7e1fb55a4b661220d",
+   "sha1": "a31b57185df179ff2f75dc9f7539f4c2333c4d9b",
    "addedAt": "2026-12-04T02:04:55Z",
    "locked": true,
    "category": "arrangements",
    "units": {
-    "count": 26,
+    "count": 63,
     "unit": "Bar"
    },
    "details": {
     "title": "Eleanor Rigby",
-    "lead": "Eleanor Rigby, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert E4 to A5 (F#4 to B5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "lead": "Eleanor Rigby, the sung line of the sheet written straight through in E minor: 'Ah, look at all the lonely people' twice with the strings' answering bar, then the three verses each with its 'All the lonely people' refrain, and the last ending. A long note gives its last eighth to a breath.",
     "facts": [
      [
       "Song",
-      "John Lennon, Paul McCartney"
+      "John Lennon and Paul McCartney"
      ],
      [
       "Line",
-      "The melody of the lead sheet, straight"
+      "The vocal line of the sheet, straight"
      ],
      [
       "Key",
-      "G major concert (A major for the trumpet)"
+      "E minor concert (F♯ minor for the trumpet)"
      ],
      [
-      "Tempo",
-      "Standard"
+      "Range",
+      "concert E4 to A5 (F#4 to B5 for the trumpet)"
      ],
      [
-      "Bars",
-      "26, as written, both endings in turn"
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 119"
      ]
     ]
    }
@@ -61641,6 +61641,86 @@
      [
       "Source",
       "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 186"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-the-long-and-winding-road",
+   "file": "songs/Arrangements/The Long and Winding Road.musicxml.locked",
+   "title": "The Long and Winding Road",
+   "kind": "MusicXML",
+   "sha1": "6f1a2df129db125e939576f29579b8076a822285",
+   "addedAt": "2026-12-04T04:52:33Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 43,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "The Long and Winding Road",
+    "lead": "The Long and Winding Road, the sung line of the sheet written straight through in E♭: three verses, the 'Many times I've been alone' bridge between the second and third, and the coda. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon and Paul McCartney"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to F5 (D4 to G5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 265"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-if-i-fell",
+   "file": "songs/Arrangements/If I Fell.musicxml.locked",
+   "title": "If I Fell",
+   "kind": "MusicXML",
+   "sha1": "a106044207e40bb17db99f33431c6a2fada85fb3",
+   "addedAt": "2026-12-04T14:08:32Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 77,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "If I Fell",
+    "lead": "If I Fell, the sung line of the sheet written straight through in B♭: the chromatic opening, the duet's upper line through both verses and the bridge, the second pass after the sign, and the coda. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon and Paul McCartney"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert A3 to F5 (B3 to G5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), pp. 60–61"
      ]
     ]
    }

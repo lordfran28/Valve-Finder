@@ -6,16 +6,16 @@
  "category": "arrangements",
  "kind": "MusicXML",
  "addedAt": "2026-12-04T02:04:54Z",
- "updatedAt": "2026-12-04T02:11:35.000Z",
+ "updatedAt": "2026-12-04T14:03:51.000Z",
  "units": {
-  "count": 28,
+  "count": 45,
   "unit": "Bar"
  },
  "settings": {
   "part": 0,
   "pitch": "auto",
   "oct": "0",
-  "tempo": 120,
+  "tempo": 112,
   "repeats": true,
   "join": false,
   "alts": false
@@ -24,27 +24,27 @@
  "timing": null,
  "details": {
   "title": "And I Love Her",
-  "lead": "And I Love Her, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+  "lead": "And I Love Her, the sung line of the sheet written straight through in E♭ (the verses in F minor): the guitar's opening figure an octave up where the voice rests, three verses, the 'A love like ours' bridge, and the coda on its major chord. A long note gives its last eighth to a breath.",
   "facts": [
    [
     "Song",
-    "John Lennon, Paul McCartney"
+    "John Lennon and Paul McCartney"
    ],
    [
     "Line",
-    "The melody of the lead sheet, straight"
+    "The vocal line of the sheet, straight"
    ],
    [
     "Key",
-    "F major concert (G major for the trumpet)"
+    "E♭ major concert (F major for the trumpet)"
    ],
    [
-    "Tempo",
-    "Standard"
+    "Range",
+    "concert Ab3 to Eb5 (Bb3 to F5 for the trumpet)"
    ],
    [
-    "Bars",
-    "28, as written, both endings in turn"
+    "Source",
+    "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 45"
    ]
   ]
  }
