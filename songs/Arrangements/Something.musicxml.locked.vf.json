@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-something",
+ "title": "Something",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T04:37:36Z",
+ "updatedAt": "2026-12-04T04:37:47.000Z",
+ "units": {
+  "count": 48,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 66,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Something",
+  "lead": "Something, the tune as the Beatles book has it, in C, in playing order: two verses, the bridge in A, two more verses (the fourth is the guitar solo on the record: the tune again), and the ending. The bridge is written here at the verse's pulse. Concert G4 to F-sharp 5 (A4 to G-sharp 5 for the trumpet).",
+  "facts": [
+   [
+    "Song",
+    "George Harrison"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "C major concert (D major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert G4 to F#5 (A4 to G#5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Beatles, All Songs 1962–1974, the organ/piano book you sent, pages 256–257, written out in playing order; the bridge, which the book writes in cut time at double tempo, is here in the verse's 4/4 at the same pulse"
+   ]
+  ]
+ }
+}
