@@ -1,0 +1,52 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-lady-madonna",
+ "title": "Lady Madonna",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T19:42:14Z",
+ "updatedAt": "2026-12-04T19:42:14.000Z",
+ "units": {
+  "count": 83,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 112,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Lady Madonna",
+  "lead": "Lady Madonna, the sung line of the sheet written straight through in G in the record's order: the 'Lady Madonna' verses, the 'Friday night' and 'Tuesday afternoon' bridges in C minor, and the coda; the piano's fill between the verses in blue. A long note gives its last eighth to a breath.",
+  "facts": [
+   [
+    "Song",
+    "John Lennon and Paul McCartney"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "G major concert (A major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert F4 to E5 (G4 to F#5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Beatles – All Songs 1962–1974 (organ/piano/vocal), pp. 206–207"
+   ]
+  ]
+ },
+ "group": "Beatles"
+}
