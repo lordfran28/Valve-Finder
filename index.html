@@ -44,14 +44,14 @@
   --hero-alpha:.7;
   --display:"IM Fell French Canon",Garamond,"Times New Roman",serif;
   --body:"EB Garamond",Garamond,"Garamond Premier Pro",Georgia,serif;
-  color-scheme:light;
+  --blue:#2F5F9E;--blue-soft:rgba(47,95,158,.12);color-scheme:light;
 }
 @media (prefers-color-scheme: dark){
   :root{
     --bg:#0D1626;--surface:#142034;--well:#1B2840;--ink:#EFE3C8;--muted:#B6A98E;--line:#34445F;--dot-line:#7E7766;
     --brass:#D9AE55;--brass-hi:#EDCB7E;--brass-lo:#AF8434;--brass-soft:#3A3122;--on-brass:#1A1206;--blue:#9DBBEB;--blue-soft:#1E3152;
     --ok:#8CC58A;--ok-soft:#1C3322;--warn:#EE9A85;--warn-soft:#3B221D;
-    --veil:rgba(13,22,38,.93);--emboss:0 1px 0 rgba(0,0,0,.6),0 0 6px rgba(217,174,85,.12);--emboss-lift:0 1px 0 rgba(0,0,0,.7),0 0 12px rgba(217,174,85,.32);--textile:url("assets/textile-dark.jpg");--textile-alpha:.14;--angel:url("assets/art/angel-dark.webp");--trumpeter:url("assets/art/trumpeter-dark.webp");--art-alpha:.26;--hero-alpha:.85;color-scheme:dark;
+    --veil:rgba(13,22,38,.93);--emboss:0 1px 0 rgba(0,0,0,.6),0 0 6px rgba(217,174,85,.12);--emboss-lift:0 1px 0 rgba(0,0,0,.7),0 0 12px rgba(217,174,85,.32);--textile:url("assets/textile-dark.jpg");--textile-alpha:.14;--angel:url("assets/art/angel-dark.webp");--trumpeter:url("assets/art/trumpeter-dark.webp");--art-alpha:.26;--hero-alpha:.85;--blue:#7FB0E8;--blue-soft:rgba(127,176,232,.14);color-scheme:dark;
   }
 }
 *{box-sizing:border-box}
@@ -270,7 +270,14 @@ input[type=text].annot.longer{font-size:.7rem;letter-spacing:-.015em}
 .extra{font-size:.88rem;font-style:italic;color:var(--brass);line-height:1.1}
 .lyr{font-size:.95rem;font-style:italic;color:var(--muted);max-width:100%;overflow-wrap:anywhere;line-height:1.15}
 .note.tied .name,.note.tied .fing{color:var(--muted)}
+/* Backing lines (a horn figure, a fill between the sung lines) are blue, so the lead reads at a glance */
+.note.backing{border-color:var(--blue);background:var(--blue-soft);color:var(--blue)}
+.note.backing .concert,.note.backing .oct{color:var(--blue);opacity:.75}
+.note.backing .v.on{background:var(--blue);border-color:var(--blue)}
+.note.backing .extra{color:var(--blue)}
+.note.backing.tied .name,.note.backing.tied .fing{color:var(--blue);opacity:.6}
 .key{margin:0;font-size:.98rem;font-style:italic;color:var(--muted)}
+.key .bluekey{color:var(--blue)}
 /* The trumpet recording: added from the device, kept on the device */
 .filebtn{position:relative;overflow:hidden}
 .filebtn input{position:absolute;inset:0;opacity:0;cursor:pointer;font-size:0}
@@ -416,7 +423,7 @@ input[type=text].annot.longer{font-size:.7rem;letter-spacing:-.015em}
       <div class="toolrow">
         <button type="button" id="playall" class="btn primary" data-label="Play all">Play all</button>
         <div class="field partpick" id="partfield" hidden><label for="part" class="vh">Part</label><select id="part" aria-label="Part"></select></div>
-        <p class="key">Large: trumpet note · small: concert pitch</p>
+        <p class="key">Large: trumpet note · small: concert pitch · <span class="bluekey">blue: a backing line (horns, a fill), not the lead</span></p>
       </div>
       <div class="recrow" id="recrow" hidden>
         <span class="btn link filebtn" id="recadd"><span id="recaddlab">Add the trumpet recording</span><input type="file" id="recfile" accept="audio/*,.mp3,.wav,.m4a,.aac,.ogg,.flac,.aif,.aiff" aria-label="Add the trumpet recording"></span>
@@ -612,7 +619,8 @@ function parsePart(partEl, name){
         /* a fingering written in the file (a lip slur keeps the valves of its series) takes the place of the chart's */
         var fg = el.querySelector("notations technical fingering"), fgt = fg ? fg.textContent.trim().replace(/[-\s]/g, "") : "";
         var gEl = grace ? kid(el, "grace") : null;
-        var note = {src:p, t:t, durQ:durQ, grace:grace, after: !!(gEl && gEl.hasAttribute("steal-time-previous")), tied: ties.indexOf("stop")>=0 && !!held, lyric: readLyric(el), fing: /^(0|1?2?3?)$/.test(fgt) && fgt ? fgt : null};
+        var note = {src:p, t:t, durQ:durQ, grace:grace, after: !!(gEl && gEl.hasAttribute("steal-time-previous")), tied: ties.indexOf("stop")>=0 && !!held, lyric: readLyric(el), fing: /^(0|1?2?3?)$/.test(fgt) && fgt ? fgt : null,
+          backing: !!el.getAttribute("color")};   /* a coloured note is a backing line (horns, a fill), not the lead: drawn blue */
         meas.notes.push(note); last = note;
         held = ties.indexOf("start")>=0 ? note : null;
         t += durQ;
@@ -908,9 +916,10 @@ function render(){
       if (n.grace) extras.push("grace");
       if (f && SLIDE[wm] && !n.tied) extras.push("3rd slide out");
       if (showAlt && f && ALT[wm] && ALT[wm] !== f && !n.tied) extras.push("alt " + fingLabel(ALT[wm]));
-      var cls = "note" + (n.tied ? " tied" : "") + (f ? "" : " out");
+      var cls = "note" + (n.tied ? " tied" : "") + (f ? "" : " out") + (n.backing ? " backing" : "");
+      if (n.backing && !n.tied) extras.push("backing");
       var dots = f ? '<span class="valves" aria-hidden="true">' + [1,2,3].map(function(k){ return '<i class="v' + (f.indexOf(String(k))>=0 ? " on" : "") + '"></i>'; }).join("") + "</span>" : "";
-      var aria = "Trumpet " + noteWords(w) + ", concert " + noteWords(cp) + ", " + lab + (extras.length ? ", " + extras.join(", ") : "") + (n.lyric ? ", sung " + n.lyric : "");
+      var aria = (n.backing ? "Backing line, trumpet " : "Trumpet ") + noteWords(w) + ", concert " + noteWords(cp) + ", " + lab + (extras.length ? ", " + extras.join(", ") : "") + (n.lyric ? ", sung " + n.lyric : "");
       var key = state.part + ":" + mIndex.get(m) + ":" + ni, ann = anns[key] || "";
       if (n.grace){
         /* a decoration (scoop, passing note, turn): a small box on top of the note it belongs to */

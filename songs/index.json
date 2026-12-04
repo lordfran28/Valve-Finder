@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T14:26:00Z",
+ "generatedAt": "2026-12-04T14:31:00Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -61850,7 +61850,7 @@
    "file": "songs/Arrangements/All You Need Is Love.musicxml.locked",
    "title": "All You Need Is Love",
    "kind": "MusicXML",
-   "sha1": "9c84c273865b1e5cd906222dc8a17627af0ac737",
+   "sha1": "caac579f54150fb5b222daa3fd03cd7ee3cfd193",
    "addedAt": "2026-12-04T14:16:52Z",
    "locked": true,
    "category": "arrangements",
@@ -61860,7 +61860,7 @@
    },
    "details": {
     "title": "All You Need Is Love",
-    "lead": "All You Need Is Love, the sung line of the sheet written straight through in G with its 4/4 and 3/4 bars as the book prints them: 'Love, love, love', then three verses each with its chorus. A long note gives its last eighth to a breath.",
+    "lead": "All You Need Is Love, the sung line of the sheet written straight through in G with its 4/4 and 3/4 bars as the book prints them: 'Love, love, love', then three verses each with its chorus. The horns' answer after each 'love' (F♯, F, E, E♭ falling into the next bar) and their line into each verse are in, in blue, so the trumpet never waits through an empty bar. A long note gives its last eighth to a breath.",
     "facts": [
      [
       "Song",
@@ -62081,6 +62081,46 @@
      [
       "Source",
       "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 251"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-with-a-little-help-from-my-friends",
+   "file": "songs/Arrangements/With a Little Help from My Friends.musicxml.locked",
+   "title": "With a Little Help from My Friends",
+   "kind": "MusicXML",
+   "sha1": "216a53f0172c35f0b8c0123d7e83dfc6b60100d9",
+   "addedAt": "2026-12-04T14:27:19Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 59,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "With a Little Help from My Friends",
+    "lead": "With a Little Help from My Friends, the sung line of the sheet written straight through in C, dotted the way the book prints it: three verses with their 'I get by' choruses and the 'Do you need anybody' bridge twice. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon and Paul McCartney"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to C5 (D4 to D5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), pp. 166–167"
      ]
     ]
    }
