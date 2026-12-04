@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-pick-yourself-up",
+ "title": "Pick Yourself Up",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:12:16Z",
+ "updatedAt": "2026-12-04T02:12:16.000Z",
+ "units": {
+  "count": 36,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 120,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Pick Yourself Up",
+  "lead": "Pick Yourself Up, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+  "facts": [
+   [
+    "Song",
+    "Dorothy Fields, Jerome Kern"
+   ],
+   [
+    "Line",
+    "The melody of the lead sheet, straight"
+   ],
+   [
+    "Key",
+    "F major concert (G major for the trumpet)"
+   ],
+   [
+    "Tempo",
+    "Moderately"
+   ],
+   [
+    "Bars",
+    "36, as written, both endings in turn"
+   ]
+  ]
+ }
+}

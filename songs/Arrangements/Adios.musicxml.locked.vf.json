@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-adios",
+ "title": "Adios",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:12:05Z",
+ "updatedAt": "2026-12-04T02:12:13.000Z",
+ "units": {
+  "count": 39,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 120,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Adios",
+  "lead": "Adios, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+  "facts": [
+   [
+    "Song",
+    "Enric Madriguera, words by Eddie Woods (English)"
+   ],
+   [
+    "Line",
+    "The melody of the lead sheet, straight"
+   ],
+   [
+    "Key",
+    "F major concert (G major for the trumpet)"
+   ],
+   [
+    "Tempo",
+    "Standard"
+   ],
+   [
+    "Bars",
+    "39, as written, both endings in turn"
+   ]
+  ]
+ }
+}

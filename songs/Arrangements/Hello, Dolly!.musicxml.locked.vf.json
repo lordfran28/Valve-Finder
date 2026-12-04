@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-hello-dolly",
+ "title": "Hello, Dolly!",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:09:48Z",
+ "updatedAt": "2026-12-04T02:11:39.000Z",
+ "units": {
+  "count": 40,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 120,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Hello, Dolly!",
+  "lead": "Hello, Dolly!, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert Bb3 to Eb5 (C4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+  "facts": [
+   [
+    "Song",
+    "Jerry Herman"
+   ],
+   [
+    "Line",
+    "The melody of the lead sheet, straight"
+   ],
+   [
+    "Key",
+    "B♭ major concert (C major for the trumpet)"
+   ],
+   [
+    "Tempo",
+    "as marked"
+   ],
+   [
+    "Bars",
+    "40, as written, both endings in turn"
+   ]
+  ]
+ }
+}
