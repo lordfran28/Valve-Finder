@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-somewhere-over-the-rainbow",
+ "title": "Somewhere, Over The Rainbow",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:04:54Z",
+ "updatedAt": "2026-12-04T02:06:47.000Z",
+ "units": {
+  "count": 25,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 80,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Somewhere, Over The Rainbow",
+  "lead": "Somewhere, Over The Rainbow, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+  "facts": [
+   [
+    "Song",
+    "Harold Arlen, words by Edgar Yipsel 'Yip' Harburg"
+   ],
+   [
+    "Line",
+    "The melody of the lead sheet, straight"
+   ],
+   [
+    "Key",
+    "E♭ major concert (F major for the trumpet)"
+   ],
+   [
+    "Tempo",
+    "Ballad"
+   ],
+   [
+    "Bars",
+    "25, as written, both endings in turn"
+   ]
+  ]
+ }
+}

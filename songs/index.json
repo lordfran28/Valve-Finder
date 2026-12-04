@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T02:02:25Z",
+ "generatedAt": "2026-12-04T02:07:05Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -7368,7 +7368,7 @@
    }
   },
   {
-   "id": "arr-fly-me-to-the-moon",
+   "id": "arrangements-fly-me-to-the-moon",
    "file": "songs/Arrangements/Fly Me to the Moon.musicxml.locked",
    "title": "Fly Me to the Moon, after Rod Stewart",
    "kind": "MusicXML",
@@ -16383,6 +16383,4213 @@
      [
       "Source",
       "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-after-youve-gone",
+   "file": "songs/Arrangements/After You've Gone.musicxml",
+   "title": "After You've Gone",
+   "kind": "MusicXML",
+   "sha1": "6cada74166a6c885fcbaec3c5577d470b78d4b1c",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 21,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "After You've Gone",
+    "lead": "After You've Gone, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert Db4 to Eb5 (Eb4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Henry Creamer, Turner Layton"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "21, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-aint-misbehavin",
+   "file": "songs/Arrangements/Ain't Misbehavin'.musicxml",
+   "title": "Ain't Misbehavin'",
+   "kind": "MusicXML",
+   "sha1": "10b636f81c5c565f0796890a0fa37526c8a2cb9e",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Ain't Misbehavin'",
+    "lead": "Ain't Misbehavin', the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert Eb4 to F5 (F4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Thomas Waller, Harry Brooks, words by Andy Razaf"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Slowly"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-am-i-blue",
+   "file": "songs/Arrangements/Am I Blue?.musicxml",
+   "title": "Am I Blue?",
+   "kind": "MusicXML",
+   "sha1": "b5341fa6348122ee70947a3a69e1e68120c33daa",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Am I Blue?",
+    "lead": "Am I Blue?, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Harry Akst, words by Grant Clarke"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-amazing-grace",
+   "file": "songs/Arrangements/Amazing Grace.musicxml",
+   "title": "Amazing Grace",
+   "kind": "MusicXML",
+   "sha1": "678d977653432fbf6ffad844a24a3cb0d8ad495b",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 19,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Amazing Grace",
+    "lead": "Amazing Grace, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert D4 to D5 (E4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Traditional"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "19, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-auld-lang-syne",
+   "file": "songs/Arrangements/Auld Lang Syne.musicxml",
+   "title": "Auld Lang Syne",
+   "kind": "MusicXML",
+   "sha1": "70faf5152f1dc8a36d4700ac6c61aed5b3ba8aab",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Auld Lang Syne",
+    "lead": "Auld Lang Syne, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Traditional, words by Robert Burns"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderato"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-avalon",
+   "file": "songs/Arrangements/Avalon.musicxml",
+   "title": "Avalon",
+   "kind": "MusicXML",
+   "sha1": "c782f9dd06e3a1c1396f72fd11008fa0976644dd",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Avalon",
+    "lead": "Avalon, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Vincent Rose, words by Al Jolson, B. G. DeSylva"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-baby-face",
+   "file": "songs/Arrangements/Baby Face.musicxml",
+   "title": "Baby Face",
+   "kind": "MusicXML",
+   "sha1": "9303917b468acef7e2a4328e7af845f0c8942204",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Baby Face",
+    "lead": "Baby Face, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert D4 to E5 (E4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Harry Akst, words by Benny Davis"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-basin-street-blues",
+   "file": "songs/Arrangements/Basin Street Blues.musicxml",
+   "title": "Basin Street Blues",
+   "kind": "MusicXML",
+   "sha1": "543ae7c5242a9fdfa33e1ae7cb71add98b0d1626",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Basin Street Blues",
+    "lead": "Basin Street Blues, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Spencer Williams"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-beautiful-dreamer",
+   "file": "songs/Arrangements/Beautiful Dreamer.musicxml",
+   "title": "Beautiful Dreamer",
+   "kind": "MusicXML",
+   "sha1": "4006f925b399c552c2565855f149aaa30819235a",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 36,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Beautiful Dreamer",
+    "lead": "Beautiful Dreamer, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert B3 to D5 (C#4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Stephen Foster"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Andante"
+     ],
+     [
+      "Bars",
+      "36, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-blue-skies",
+   "file": "songs/Arrangements/Blue Skies.musicxml",
+   "title": "Blue Skies",
+   "kind": "MusicXML",
+   "sha1": "14dcc98784a7fb62e5f0331677287ce21d214b79",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Blue Skies",
+    "lead": "Blue Skies, the tune as the lead sheet has it, in A minor, for the trumpet to read straight through: concert G3 to Ab4 (A3 to A#4 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Irving Berlin"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "A minor concert (B minor for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "as marked"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bye-bye-blackbird",
+   "file": "songs/Arrangements/Bye Bye Blackbird.musicxml",
+   "title": "Bye Bye Blackbird",
+   "kind": "MusicXML",
+   "sha1": "1ef102ccc05da99f4eddbfc4d81e8d31efdb3cc9",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 34,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bye Bye Blackbird",
+    "lead": "Bye Bye Blackbird, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert D4 to C5 (E4 to D5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Ray Henderson, words by Mort Dixon"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-cielito-lindo",
+   "file": "songs/Arrangements/Cielito Lindo.musicxml",
+   "title": "Cielito Lindo",
+   "kind": "MusicXML",
+   "sha1": "a65d3a917624ebe1b5e8e8cffe9827ff69f81518",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Cielito Lindo",
+    "lead": "Cielito Lindo, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Quirino Mendoza y Cortés"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-danny-boy",
+   "file": "songs/Arrangements/Danny Boy.musicxml",
+   "title": "Danny Boy",
+   "kind": "MusicXML",
+   "sha1": "9e3c2c22a01e54d02286c9d45f776b4f5446c0f7",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Danny Boy",
+    "lead": "Danny Boy, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to A5 (D4 to B5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Traditional, words by Frederic Weatherly"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-five-foot-two-eyes-of-blue",
+   "file": "songs/Arrangements/Five Foot Two, Eyes of Blue.musicxml",
+   "title": "Five Foot Two, Eyes of Blue",
+   "kind": "MusicXML",
+   "sha1": "c5815a41451206c676c54b8d41902712d65450ff",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 31,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Five Foot Two, Eyes of Blue",
+    "lead": "Five Foot Two, Eyes of Blue, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Ray Henderson, words by Sam M. Lewis, Joe Young"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "31, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-honeysuckle-rose",
+   "file": "songs/Arrangements/Honeysuckle Rose.musicxml",
+   "title": "Honeysuckle Rose",
+   "kind": "MusicXML",
+   "sha1": "f4dfa34278df0113448d7c4d23992dfcab72495e",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 34,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Honeysuckle Rose",
+    "lead": "Honeysuckle Rose, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert D4 to Eb5 (E4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Thomas 'Fats' Waller, words by Andy Razaf"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Medium, with a lift"
+     ],
+     [
+      "Bars",
+      "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-ive-found-a-new-baby",
+   "file": "songs/Arrangements/I've Found a New Baby.musicxml",
+   "title": "I've Found a New Baby",
+   "kind": "MusicXML",
+   "sha1": "3a5ae799a04f0baaf43b33b9e4729757275e2bf3",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 31,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "I've Found a New Baby",
+    "lead": "I've Found a New Baby, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert D4 to D5 (E4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Jack Palmer, Spencer Williams"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "31, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-la-paloma",
+   "file": "songs/Arrangements/La Paloma.musicxml",
+   "title": "La Paloma",
+   "kind": "MusicXML",
+   "sha1": "07460c0a8e52e093c9dd04f22cc082ffa4b8f01a",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 36,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "La Paloma",
+    "lead": "La Paloma, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert D4 to F5 (E4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Sebastián Iradier"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "36, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-limehouse-blues",
+   "file": "songs/Arrangements/Limehouse Blues.musicxml",
+   "title": "Limehouse Blues",
+   "kind": "MusicXML",
+   "sha1": "d239224f58e3f7623aa3695d2c78d708de9eb48b",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Limehouse Blues",
+    "lead": "Limehouse Blues, the tune as the lead sheet has it, in A♭ major, for the trumpet to read straight through: concert Eb4 to F5 (F4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Philip Braham, words by Douglas Furber"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "A♭ major concert (B♭ major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-makin-whoopee",
+   "file": "songs/Arrangements/Makin' Whoopee.musicxml",
+   "title": "Makin' Whoopee",
+   "kind": "MusicXML",
+   "sha1": "74472c5c5e5a3692177ea284974937ef28539368",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 27,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Makin' Whoopee",
+    "lead": "Makin' Whoopee, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to Eb5 (D4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Walter Donaldson, words by Gus Kahn"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "27, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-moonlight-bay",
+   "file": "songs/Arrangements/Moonlight Bay.musicxml",
+   "title": "Moonlight Bay",
+   "kind": "MusicXML",
+   "sha1": "1f2177e4102d6cc159b3f48bae99a8b54a8c2c99",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 17,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Moonlight Bay",
+    "lead": "Moonlight Bay, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert F4 to Eb5 (G4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Percy Wenrich, words by Edward Madden"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Gracefully"
+     ],
+     [
+      "Bars",
+      "17, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-my-blue-heaven",
+   "file": "songs/Arrangements/My Blue Heaven.musicxml",
+   "title": "My Blue Heaven",
+   "kind": "MusicXML",
+   "sha1": "181f1dc246489b95174f4dfc28a00eefd61af37a",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "My Blue Heaven",
+    "lead": "My Blue Heaven, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert Bb3 to Eb5 (C4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Walter Donaldson, words by George Whiting"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-ol-man-river",
+   "file": "songs/Arrangements/Ol' Man River.musicxml",
+   "title": "Ol' Man River",
+   "kind": "MusicXML",
+   "sha1": "e18ec54a45a00667284d9241dc88ba01d09e9be5",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Ol' Man River",
+    "lead": "Ol' Man River, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert Bb3 to G5 (C4 to A5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Jerome Kern, words by Oscar Hammerstein II"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Very Slowly"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-shine-on-harvest-moon",
+   "file": "songs/Arrangements/Shine On Harvest Moon.musicxml",
+   "title": "Shine On Harvest Moon",
+   "kind": "MusicXML",
+   "sha1": "47627dbfebdb921199d6754dca401a4ef694b0e5",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Shine On Harvest Moon",
+    "lead": "Shine On Harvest Moon, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Nora Bayes, Jack Norworth"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-st-louis-blues",
+   "file": "songs/Arrangements/St. Louis Blues.musicxml",
+   "title": "St. Louis Blues",
+   "kind": "MusicXML",
+   "sha1": "6b78572a17288958f4540d48c4cb475942f850aa",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 61,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "St. Louis Blues",
+    "lead": "St. Louis Blues, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "W. C. Handy"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "61, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-sweet-georgia-brown",
+   "file": "songs/Arrangements/Sweet Georgia Brown.musicxml",
+   "title": "Sweet Georgia Brown",
+   "kind": "MusicXML",
+   "sha1": "af0d13aac58106961308e3086eb73dde6fae2be4",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Sweet Georgia Brown",
+    "lead": "Sweet Georgia Brown, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Ben Bernie, Maceo Pinkard, words by Kenneth Casey"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "as marked"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-tea-for-two",
+   "file": "songs/Arrangements/Tea for Two.musicxml",
+   "title": "Tea for Two",
+   "kind": "MusicXML",
+   "sha1": "3496fb212e3df39d428e3884fe44a9b907558de4",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Tea for Two",
+    "lead": "Tea for Two, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Vincent Youmans, words by Irving Caesar"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-the-sheik-of-araby",
+   "file": "songs/Arrangements/The Sheik Of Araby.musicxml",
+   "title": "The Sheik Of Araby",
+   "kind": "MusicXML",
+   "sha1": "48c31fada666f90f39ba1822254d6d2737b5f40a",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "The Sheik Of Araby",
+    "lead": "The Sheik Of Araby, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert F4 to Eb5 (G4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Ted Snyder, words by Harry B. Smith, Francis Wheeler"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Robustly"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-when-the-saints-go-marching-in",
+   "file": "songs/Arrangements/When the Saints Go Marching In.musicxml",
+   "title": "When the Saints Go Marching In",
+   "kind": "MusicXML",
+   "sha1": "c854bc9748643831dd79e3870556423ec0e9eaa8",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 19,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "When the Saints Go Marching In",
+    "lead": "When the Saints Go Marching In, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert F4 to C5 (G4 to D5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Traditional"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "19, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-whos-sorry-now",
+   "file": "songs/Arrangements/Who's Sorry Now.musicxml",
+   "title": "Who's Sorry Now",
+   "kind": "MusicXML",
+   "sha1": "fb6dcd1a8ef5f7b1d9f990881f27f8b919224a80",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 51,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Who's Sorry Now",
+    "lead": "Who's Sorry Now, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert D4 to Eb5 (E4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Ted Snyder, words by Bert Kalmar, Harry Ruby"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "51, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-yes-sir-thats-my-baby",
+   "file": "songs/Arrangements/Yes Sir, That's My Baby.musicxml",
+   "title": "Yes Sir, That's My Baby",
+   "kind": "MusicXML",
+   "sha1": "3c449e33656dfd806fa887903be623e7cf3a57e0",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 34,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Yes Sir, That's My Baby",
+    "lead": "Yes Sir, That's My Baby, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert Eb4 to Eb5 (F4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Walter Donaldson, words by Gus Kahn"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-you-made-me-love-you",
+   "file": "songs/Arrangements/You Made Me Love You (I Didn't Want To Do It).musicxml",
+   "title": "You Made Me Love You (I Didn't Want To Do It)",
+   "kind": "MusicXML",
+   "sha1": "555597b4a2808ecc2611c4907717c48e65bc8d76",
+   "addedAt": "2026-12-04T02:04:53Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "You Made Me Love You (I Didn't Want To Do It)",
+    "lead": "You Made Me Love You (I Didn't Want To Do It), the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "James V. Monaco, words by Joe McCarthy"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Slowly"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-all-of-me",
+   "file": "songs/Arrangements/All Of Me.musicxml.locked",
+   "title": "All Of Me",
+   "kind": "MusicXML",
+   "sha1": "709a7fcefc53722e50791a128144137213e31a92",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "All Of Me",
+    "lead": "All Of Me, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert D4 to E5 (E4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Seymour Simons, Gerald Marks"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Mod. Swing"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-and-i-love-her",
+   "file": "songs/Arrangements/And I Love Her.musicxml.locked",
+   "title": "And I Love Her",
+   "kind": "MusicXML",
+   "sha1": "67df87bfadfeb4f7188fbc697f5400f547289785",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 28,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "And I Love Her",
+    "lead": "And I Love Her, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon, Paul McCartney"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "28, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-as-time-goes-by",
+   "file": "songs/Arrangements/As Time Goes By.musicxml.locked",
+   "title": "As Time Goes By",
+   "kind": "MusicXML",
+   "sha1": "fc7a198e35a96bc848b4d0801d6fc695f17f4168",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 27,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "As Time Goes By",
+    "lead": "As Time Goes By, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert Eb4 to F5 (F4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Herman Hupfeld"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Ballad"
+     ],
+     [
+      "Bars",
+      "27, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-blue-moon",
+   "file": "songs/Arrangements/Blue Moon.musicxml.locked",
+   "title": "Blue Moon",
+   "kind": "MusicXML",
+   "sha1": "7335454df1266f4a738f103095a27f66eeab2c29",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 35,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Blue Moon",
+    "lead": "Blue Moon, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert Db4 to Eb5 (Eb4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Richard Rodgers, words by Lorentz Hart"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Jazz"
+     ],
+     [
+      "Bars",
+      "35, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-cry-me-a-river",
+   "file": "songs/Arrangements/Cry Me A River.musicxml.locked",
+   "title": "Cry Me A River",
+   "kind": "MusicXML",
+   "sha1": "4551f540e59a4a274395aa52ceab6a8513b6f723",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Cry Me A River",
+    "lead": "Cry Me A River, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Arthur Hamilton"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Slowly and Rhythmically"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-i-could-have-danced-all-night",
+   "file": "songs/Arrangements/I Could Have Danced All Night.musicxml.locked",
+   "title": "I Could Have Danced All Night",
+   "kind": "MusicXML",
+   "sha1": "fd7e06b5948c41488459142c8f06b85ff9567d97",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 65,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "I Could Have Danced All Night",
+    "lead": "I Could Have Danced All Night, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert B3 to F5 (C#4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Frederick Loewe, words by Alan Jay Lerner"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "65, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-it-could-happen-to-you",
+   "file": "songs/Arrangements/It Could Happen To You.musicxml.locked",
+   "title": "It Could Happen To You",
+   "kind": "MusicXML",
+   "sha1": "a6ddd573c4b26b8d408333f0acac5ecf9c0ca2c2",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 34,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "It Could Happen To You",
+    "lead": "It Could Happen To You, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert D4 to D5 (E4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Jimmy Van Heusen, words by Johnny Burke"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Jazz"
+     ],
+     [
+      "Bars",
+      "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-love-me-or-leave-me",
+   "file": "songs/Arrangements/Love Me Or Leave Me.musicxml.locked",
+   "title": "Love Me Or Leave Me",
+   "kind": "MusicXML",
+   "sha1": "5e014101ea5e8e78e133027b3a6b5cdc8e7d709f",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 34,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Love Me Or Leave Me",
+    "lead": "Love Me Or Leave Me, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert A3 to C5 (B3 to D5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Walter Donaldson, words by Gus Kahn"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-mack-the-knife",
+   "file": "songs/Arrangements/Mack The Knife.musicxml.locked",
+   "title": "Mack The Knife",
+   "kind": "MusicXML",
+   "sha1": "292bc465103d37b683a50afea9c294686d009698",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 18,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Mack The Knife",
+    "lead": "Mack The Knife, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert C4 to C5 (D4 to D5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Kurt Weill, words by Bertolt Brecht, Marc Blitzstein"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Medium Swing"
+     ],
+     [
+      "Bars",
+      "18, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-moon-river",
+   "file": "songs/Arrangements/Moon River.musicxml.locked",
+   "title": "Moon River",
+   "kind": "MusicXML",
+   "sha1": "19cdadb3f069ced7d371cd40ca90b8a897e3ae6b",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 41,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Moon River",
+    "lead": "Moon River, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Henry Mancini, words by Johnny Mercer"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Slowly"
+     ],
+     [
+      "Bars",
+      "41, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-on-the-street-where-you-live",
+   "file": "songs/Arrangements/On The Street Where You Live.musicxml.locked",
+   "title": "On The Street Where You Live",
+   "kind": "MusicXML",
+   "sha1": "641977a79740f65a1c6ea7ec76c7f62d59f204f6",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 44,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "On The Street Where You Live",
+    "lead": "On The Street Where You Live, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert Bb3 to Eb5 (C4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Frederick Loewe, words by Alan Jay Lerner"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "44, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-pennies-from-heaven",
+   "file": "songs/Arrangements/Pennies From Heaven.musicxml.locked",
+   "title": "Pennies From Heaven",
+   "kind": "MusicXML",
+   "sha1": "799693749175a7c34ef82b7c595372375f05be9c",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Pennies From Heaven",
+    "lead": "Pennies From Heaven, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert E4 to E5 (F#4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Arthur Johnston, words by John Burke"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-que-sera-sera",
+   "file": "songs/Arrangements/Que Sera, Sera.musicxml.locked",
+   "title": "Que Sera, Sera",
+   "kind": "MusicXML",
+   "sha1": "f521df30b0e18c4f453a50d6075662136c8847d8",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 36,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Que Sera, Sera",
+    "lead": "Que Sera, Sera, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert B3 to D5 (C#4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Jay Livingston, Ray Evans"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "36, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-smile",
+   "file": "songs/Arrangements/Smile.musicxml.locked",
+   "title": "Smile",
+   "kind": "MusicXML",
+   "sha1": "50887bb171d8b38b19fe9ac99098cdff6f2e4009",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 34,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Smile",
+    "lead": "Smile, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Charlie Chaplin, words by Geoffrey Parsons, John Turner"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-some-enchanted-evening",
+   "file": "songs/Arrangements/Some Enchanted Evening.musicxml.locked",
+   "title": "Some Enchanted Evening",
+   "kind": "MusicXML",
+   "sha1": "4b69c55ecd6422c9fef0a97b61b26402e6073878",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 46,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Some Enchanted Evening",
+    "lead": "Some Enchanted Evening, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Richard Rodgers, words by Oscar Hammerstein II"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "46, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-somewhere-over-the-rainbow",
+   "file": "songs/Arrangements/Somewhere, Over The Rainbow.musicxml.locked",
+   "title": "Somewhere, Over The Rainbow",
+   "kind": "MusicXML",
+   "sha1": "431f2ffaad0618f4d6f337811c91dc660e4d8673",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 25,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Somewhere, Over The Rainbow",
+    "lead": "Somewhere, Over The Rainbow, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Harold Arlen, words by Edgar Yipsel 'Yip' Harburg"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Ballad"
+     ],
+     [
+      "Bars",
+      "25, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-stormy-weather",
+   "file": "songs/Arrangements/Stormy Weather.musicxml.locked",
+   "title": "Stormy Weather",
+   "kind": "MusicXML",
+   "sha1": "5ab7d40a974e34a14b3bbacc677cec80114926fe",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 31,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Stormy Weather",
+    "lead": "Stormy Weather, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Harold Arlen, words by Ted Koehler"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Slowly"
+     ],
+     [
+      "Bars",
+      "31, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-sunny",
+   "file": "songs/Arrangements/Sunny.musicxml.locked",
+   "title": "Sunny",
+   "kind": "MusicXML",
+   "sha1": "35acde81bc003de8f847663c1e9515e3bb0912a1",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 15,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Sunny",
+    "lead": "Sunny, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert A3 to C5 (B3 to D5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Bobby Hebb"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "15, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-what-a-diffrence-a-day-made",
+   "file": "songs/Arrangements/What A Diff'rence A Day Made.musicxml.locked",
+   "title": "What A Diff'rence A Day Made",
+   "kind": "MusicXML",
+   "sha1": "3ad3abc72077771367430a9ab79ab46c96a34f51",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 27,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "What A Diff'rence A Day Made",
+    "lead": "What A Diff'rence A Day Made, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to C5 (D4 to D5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Maria Grever, words by Stanley Adams"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Relaxed"
+     ],
+     [
+      "Bars",
+      "27, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-when-you-wish-upon-a-star",
+   "file": "songs/Arrangements/When You Wish Upon A Star.musicxml.locked",
+   "title": "When You Wish Upon A Star",
+   "kind": "MusicXML",
+   "sha1": "6e745aa821867ec0b401fb90f620d788b1cbcf09",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 25,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "When You Wish Upon A Star",
+    "lead": "When You Wish Upon A Star, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert G3 to D5 (A3 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Leigh Harline, words by Ned Washington"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Ballad"
+     ],
+     [
+      "Bars",
+      "25, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-you-are-my-sunshine",
+   "file": "songs/Arrangements/You Are My Sunshine.musicxml.locked",
+   "title": "You Are My Sunshine",
+   "kind": "MusicXML",
+   "sha1": "099001bf5032c528218b8fd753cea985d0fbccd1",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 19,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "You Are My Sunshine",
+    "lead": "You Are My Sunshine, the tune as the lead sheet has it, in D major, for the trumpet to read straight through: concert A3 to B4 (B3 to C#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Charles Mitchell, words by Jimmy Davis, Rice Brothers"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "D major concert (E major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "19, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-youll-never-walk-alone",
+   "file": "songs/Arrangements/You'll Never Walk Alone.musicxml.locked",
+   "title": "You'll Never Walk Alone",
+   "kind": "MusicXML",
+   "sha1": "241adf1e21c09cbe4491b99f63f7a78dba11acec",
+   "addedAt": "2026-12-04T02:04:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 39,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "You'll Never Walk Alone",
+    "lead": "You'll Never Walk Alone, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to G5 (D4 to A5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Richard Rodgers, words by Oscar Hammerstein II"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "39, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-all-my-loving",
+   "file": "songs/Arrangements/All My Loving.musicxml.locked",
+   "title": "All My Loving",
+   "kind": "MusicXML",
+   "sha1": "17d3aa10990c0c786043d486dec7adf2991ed787",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 31,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "All My Loving",
+    "lead": "All My Loving, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon, Paul McCartney"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "31, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-brazil",
+   "file": "songs/Arrangements/Brazil.musicxml.locked",
+   "title": "Brazil",
+   "kind": "MusicXML",
+   "sha1": "ecf889cb92e525c9f1b0e53b26e40c2a60df96ea",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 61,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Brazil",
+    "lead": "Brazil, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert E4 to D5 (F#4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Ary Barroso, words by S. K. Russell"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "61, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-besame-mucho",
+   "file": "songs/Arrangements/Bésame Mucho.musicxml.locked",
+   "title": "Bésame Mucho",
+   "kind": "MusicXML",
+   "sha1": "fc13c2cc2ba36eb69daf4414092b4ddfec23c192",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 42,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bésame Mucho",
+    "lead": "Bésame Mucho, the tune as the lead sheet has it, in D minor, for the trumpet to read straight through: concert Db4 to E5 (D#4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Consuelo Velazquez, words by Consuelo Velazquez, Sunny Skylar"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "D minor concert (E minor for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "42, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-eight-days-a-week",
+   "file": "songs/Arrangements/Eight Days A Week.musicxml.locked",
+   "title": "Eight Days A Week",
+   "kind": "MusicXML",
+   "sha1": "68b4de36f70a7e4018b092528a2286cc7bcd9bb1",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 29,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Eight Days A Week",
+    "lead": "Eight Days A Week, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert A4 to F5 (B4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon, Paul McCartney"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "29, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-eleanor-rigby",
+   "file": "songs/Arrangements/Eleanor Rigby.musicxml.locked",
+   "title": "Eleanor Rigby",
+   "kind": "MusicXML",
+   "sha1": "6964a20d9c12cb74733b0bf0e4d83061a2c4d06d",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 26,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Eleanor Rigby",
+    "lead": "Eleanor Rigby, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert E4 to A5 (F#4 to B5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon, Paul McCartney"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "26, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-georgia-on-my-mind",
+   "file": "songs/Arrangements/Georgia On My Mind.musicxml.locked",
+   "title": "Georgia On My Mind",
+   "kind": "MusicXML",
+   "sha1": "ac3eab5ff62aca2df9f0cb17aaa109543ddde74c",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 34,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Georgia On My Mind",
+    "lead": "Georgia On My Mind, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert D4 to E5 (E4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Hoagy Carmichael, words by Stuart Gorrell"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Slowly"
+     ],
+     [
+      "Bars",
+      "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-guantanamera",
+   "file": "songs/Arrangements/Guantanamera.musicxml.locked",
+   "title": "Guantanamera",
+   "kind": "MusicXML",
+   "sha1": "4fb9be7c5af5fd8a06f484d857dc3930237dea93",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 20,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Guantanamera",
+    "lead": "Guantanamera, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert D4 to E5 (E4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Joseíto Fernández, words by José Martí"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "20, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-have-yourself-a-merry-little-christmas",
+   "file": "songs/Arrangements/Have Yourself A Merry Little Christmas.musicxml.locked",
+   "title": "Have Yourself A Merry Little Christmas",
+   "kind": "MusicXML",
+   "sha1": "52730e3119b295ee467e0e7f6fc0c361763bc8b1",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 35,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Have Yourself A Merry Little Christmas",
+    "lead": "Have Yourself A Merry Little Christmas, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Hugh Martin, Ralph Blane"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "35, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-isnt-she-lovely",
+   "file": "songs/Arrangements/Isn't She Lovely.musicxml.locked",
+   "title": "Isn't She Lovely",
+   "kind": "MusicXML",
+   "sha1": "cfd9f96eae98e12ffca2b4ff7e6d44208974c842",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Isn't She Lovely",
+    "lead": "Isn't She Lovely, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to C5 (D4 to D5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Stevie Wonder"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-it-might-as-well-be-spring",
+   "file": "songs/Arrangements/It Might As Well Be Spring.musicxml.locked",
+   "title": "It Might As Well Be Spring",
+   "kind": "MusicXML",
+   "sha1": "6865f21f60bdb7ccc1c7c9166dcc534c585e1981",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 41,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "It Might As Well Be Spring",
+    "lead": "It Might As Well Be Spring, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert D4 to D5 (E4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Richard Rodgers, words by Oscar Hammerstein II"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "41, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-nature-boy",
+   "file": "songs/Arrangements/Nature Boy.musicxml.locked",
+   "title": "Nature Boy",
+   "kind": "MusicXML",
+   "sha1": "8c16967d89d114fc5f527b21f3b800f82800146f",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Nature Boy",
+    "lead": "Nature Boy, the tune as the lead sheet has it, in D minor, for the trumpet to read straight through: concert A3 to D5 (B3 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Eben Ahbez"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "D minor concert (E minor for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Med. Ballad"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-norwegian-wood",
+   "file": "songs/Arrangements/Norwegian Wood.musicxml.locked",
+   "title": "Norwegian Wood",
+   "kind": "MusicXML",
+   "sha1": "c65d3f975a2126a4686d9ff142ba5539756454e0",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 41,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Norwegian Wood",
+    "lead": "Norwegian Wood, the tune as the lead sheet has it, in E major, for the trumpet to read straight through: concert B3 to C#5 (C#4 to D#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon, Paul McCartney"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E major concert (F♯ major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "41, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-perfidia",
+   "file": "songs/Arrangements/Perfidia.musicxml.locked",
+   "title": "Perfidia",
+   "kind": "MusicXML",
+   "sha1": "2446eb1697d9fd51b94a6fae1f7738aa58efd37e",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Perfidia",
+    "lead": "Perfidia, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert D4 to G5 (E4 to A5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Alberto Dominguez, words by Milton Leeds"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-route-66",
+   "file": "songs/Arrangements/Route 66.musicxml.locked",
+   "title": "Route 66",
+   "kind": "MusicXML",
+   "sha1": "1db9a9ea735cad2d95f6dbfbffed118863a1e692",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 49,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Route 66",
+    "lead": "Route 66, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to Eb5 (D4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Bobby Troup"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "49, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-solamente-una-vez",
+   "file": "songs/Arrangements/Solamente una Vez.musicxml.locked",
+   "title": "Solamente una Vez",
+   "kind": "MusicXML",
+   "sha1": "6d47ea6a580151573b1fd07eb6fff937260b340a",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 37,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Solamente una Vez",
+    "lead": "Solamente una Vez, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert D4 to Eb5 (E4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Agustin Lara, words by Agustin Lara, Ray Gilbert"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "37, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-thats-amore",
+   "file": "songs/Arrangements/That's Amore.musicxml.locked",
+   "title": "That's Amore",
+   "kind": "MusicXML",
+   "sha1": "717313489dab4bd7b6f0765d054bbc652aa953e1",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 50,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "That's Amore",
+    "lead": "That's Amore, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Harry Warren, Joe Brooks, words by Joe Brooks"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "50, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-the-christmas-song",
+   "file": "songs/Arrangements/The Christmas Song (Chestnuts Roasting On An Open Fire).musicxml.locked",
+   "title": "The Christmas Song (Chestnuts Roasting On An Open Fire)",
+   "kind": "MusicXML",
+   "sha1": "453a08fa5e88af77482796ffd5a500975a04d0ab",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "The Christmas Song (Chestnuts Roasting On An Open Fire)",
+    "lead": "The Christmas Song (Chestnuts Roasting On An Open Fire), the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert D4 to Eb5 (E4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Mel Torme, Robert Wells"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-the-thrill-is-gone",
+   "file": "songs/Arrangements/The Thrill Is Gone.musicxml.locked",
+   "title": "The Thrill Is Gone",
+   "kind": "MusicXML",
+   "sha1": "b5c2eb799bcb7c3da250b48d9a877ab299605284",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 35,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "The Thrill Is Gone",
+    "lead": "The Thrill Is Gone, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert D4 to F5 (E4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Ray Henderson, words by Lew Brown"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Slowly"
+     ],
+     [
+      "Bars",
+      "35, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-the-way-you-look-tonight",
+   "file": "songs/Arrangements/The Way You Look Tonight.musicxml.locked",
+   "title": "The Way You Look Tonight",
+   "kind": "MusicXML",
+   "sha1": "0814ae00a6bcc41aa872d1763f7af303ab5dcad5",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 57,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "The Way You Look Tonight",
+    "lead": "The Way You Look Tonight, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert D4 to A5 (E4 to B5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Jerome Kern, words by Dorothy Fields"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Med.-Up Swing"
+     ],
+     [
+      "Bars",
+      "57, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-the-white-cliffs-of-dover",
+   "file": "songs/Arrangements/The White Cliffs of Dover.musicxml.locked",
+   "title": "The White Cliffs of Dover",
+   "kind": "MusicXML",
+   "sha1": "b3ba90cf60b415c194190cb719eca94540a5201f",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 27,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "The White Cliffs of Dover",
+    "lead": "The White Cliffs of Dover, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert Eb4 to Eb5 (F4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Walter Kent, words by Nat Burton"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "27, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-winter-wonderland",
+   "file": "songs/Arrangements/Winter Wonderland.musicxml.locked",
+   "title": "Winter Wonderland",
+   "kind": "MusicXML",
+   "sha1": "42cc8309453016cd4213f1adf979798979269859",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 34,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Winter Wonderland",
+    "lead": "Winter Wonderland, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert C4 to C5 (D4 to D5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Felix Bernard, Richard B. Smith, words by Richard B. Smith"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-you-are-the-sunshine-of-my-life",
+   "file": "songs/Arrangements/You are the sunshine of my life.musicxml.locked",
+   "title": "You are the sunshine of my life",
+   "kind": "MusicXML",
+   "sha1": "72c1ce3050c041844cc09a8946d39149f42b683f",
+   "addedAt": "2026-12-04T02:04:55Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 24,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "You are the sunshine of my life",
+    "lead": "You are the sunshine of my life, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert E4 to A5 (F#4 to B5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Stevie Wonder"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "24, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-fly-me-to-the-moon",
+   "file": "songs/Arrangements/Fly Me To The Moon.musicxml.locked",
+   "title": "Fly Me To The Moon",
+   "kind": "MusicXML",
+   "sha1": "9f2354df8871b44526b9a64486ebd522f61145ef",
+   "addedAt": "2026-12-04T02:04:56Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 38,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Fly Me To The Moon",
+    "lead": "Fly Me To The Moon, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert B3 to E5 (C#4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Bart Howard"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately, with a beat"
+     ],
+     [
+      "Bars",
+      "38, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-my-way",
+   "file": "songs/Arrangements/My Way.musicxml.locked",
+   "title": "My Way",
+   "kind": "MusicXML",
+   "sha1": "ae73fd65a62193a04cc741455152e9271c3ecd0e",
+   "addedAt": "2026-12-04T02:04:56Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 30,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "My Way",
+    "lead": "My Way, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to A5 (D4 to B5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "My Way, Paul Anka, words by Paul Anka"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "30, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-night-and-day",
+   "file": "songs/Arrangements/Night And Day.musicxml.locked",
+   "title": "Night And Day",
+   "kind": "MusicXML",
+   "sha1": "0f0ecf83f38957e6da36691638013931feeafb8c",
+   "addedAt": "2026-12-04T02:04:56Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 34,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Night And Day",
+    "lead": "Night And Day, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert G3 to C5 (A3 to D5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Cole Porter"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "as marked"
+     ],
+     [
+      "Bars",
+      "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-the-girl-from-ipanema",
+   "file": "songs/Arrangements/The Girl From Ipanema.musicxml.locked",
+   "title": "The Girl From Ipanema",
+   "kind": "MusicXML",
+   "sha1": "9936e40e48cdc046d093a561a102bfdec87e7193",
+   "addedAt": "2026-12-04T02:04:56Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 38,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "The Girl From Ipanema",
+    "lead": "The Girl From Ipanema, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert Bb3 to C5 (C4 to D5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Antonio Carlos Jobim, words by Vincius De Moraes, Norman Gimbel"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderate Bossa Nova"
+     ],
+     [
+      "Bars",
+      "38, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-what-a-wonderful-world",
+   "file": "songs/Arrangements/What A Wonderful World.musicxml.locked",
+   "title": "What A Wonderful World",
+   "kind": "MusicXML",
+   "sha1": "d2a40a3374eaf721a7d641194b1357ee24e91175",
+   "addedAt": "2026-12-04T02:04:56Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 37,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "What A Wonderful World",
+    "lead": "What A Wonderful World, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "George David Weiss, Bob Thiele"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Slowly"
+     ],
+     [
+      "Bars",
+      "37, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-yesterday",
+   "file": "songs/Arrangements/Yesterday.musicxml.locked",
+   "title": "Yesterday",
+   "kind": "MusicXML",
+   "sha1": "32f1ed91c1ac6ce13c1cd212a7e0640e8d21ee0a",
+   "addedAt": "2026-12-04T02:04:56Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 24,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Yesterday",
+    "lead": "Yesterday, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert D4 to F5 (E4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon, Paul McCartney"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "24, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-i-got-rhythm",
+   "file": "songs/Arrangements/I Got Rhythm.musicxml",
+   "title": "I Got Rhythm",
+   "kind": "MusicXML",
+   "sha1": "6d15f0c5eac013edea666dc1ddefacaf27d871aa",
+   "addedAt": "2026-12-04T02:06:47Z",
+   "category": "arrangements",
+   "units": {
+    "count": 31,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "I Got Rhythm",
+    "lead": "I Got Rhythm, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert F4 to F5 (G4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "George Gershwin, words by Ira Gershwin"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "as marked"
+     ],
+     [
+      "Bars",
+      "31, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-o-sole-mio",
+   "file": "songs/Arrangements/O Sole Mio.musicxml",
+   "title": "O Sole Mio",
+   "kind": "MusicXML",
+   "sha1": "ff3eeb9a7d47397f3923aa0a69189e6db54462e4",
+   "addedAt": "2026-12-04T02:06:47Z",
+   "category": "arrangements",
+   "units": {
+    "count": 43,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "O Sole Mio",
+    "lead": "O Sole Mio, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Eduardo di Capua, words by Giovanni Capurro"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "43, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-all-the-things-you-are",
+   "file": "songs/Arrangements/All The Things You Are.musicxml.locked",
+   "title": "All The Things You Are",
+   "kind": "MusicXML",
+   "sha1": "162283faa6189f6eac07ec48d58bddf14f445456",
+   "addedAt": "2026-12-04T02:06:48Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 36,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "All The Things You Are",
+    "lead": "All The Things You Are, the tune as the lead sheet has it, in A♭ major, for the trumpet to read straight through: concert Bb3 to Ab5 (C4 to Bb5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Jerome Kern, words by Oscar Hammerstein II"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "A♭ major concert (B♭ major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "36, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-at-last",
+   "file": "songs/Arrangements/At Last.musicxml.locked",
+   "title": "At Last",
+   "kind": "MusicXML",
+   "sha1": "22df7d4392f764f528ba31049db134ae60df745f",
+   "addedAt": "2026-12-04T02:06:48Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 49,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "At Last",
+    "lead": "At Last, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert B3 to E5 (C#4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Harry Warren, words by Mack Gordon"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Jazz"
+     ],
+     [
+      "Bars",
+      "49, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-autumn-leaves",
+   "file": "songs/Arrangements/Autumn Leaves.musicxml.locked",
+   "title": "Autumn Leaves",
+   "kind": "MusicXML",
+   "sha1": "e980d6b498d3f3cf10f65ddc4dd9dac192c2bf22",
+   "addedAt": "2026-12-04T02:06:48Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 28,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Autumn Leaves",
+    "lead": "Autumn Leaves, the tune as the lead sheet has it, in E minor, for the trumpet to read straight through: concert B3 to D5 (C#4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Joseph Kosma, words by Jacques Prevert, Johnny Mercer"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E minor concert (F♯ minor for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Med. Jazz"
+     ],
+     [
+      "Bars",
+      "28, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-dream-a-little-dream-of-me",
+   "file": "songs/Arrangements/Dream a Little Dream of Me.musicxml.locked",
+   "title": "Dream a Little Dream of Me",
+   "kind": "MusicXML",
+   "sha1": "bf2294f65ed9919453ed7b9eadbdd046cebf52a1",
+   "addedAt": "2026-12-04T02:06:48Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Dream a Little Dream of Me",
+    "lead": "Dream a Little Dream of Me, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Fabian Andre, Wilbur Schwandt, words by Gus Kahn"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Swing"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-mona-lisa",
+   "file": "songs/Arrangements/Mona Lisa.musicxml.locked",
+   "title": "Mona Lisa",
+   "kind": "MusicXML",
+   "sha1": "2fc4facef451da17b85e25bff7259787da120e55",
+   "addedAt": "2026-12-04T02:06:48Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 22,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Mona Lisa",
+    "lead": "Mona Lisa, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert Bb3 to Eb5 (C4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Jay Livingston, Ray Evans"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "22, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-moondance",
+   "file": "songs/Arrangements/Moondance.musicxml.locked",
+   "title": "Moondance",
+   "kind": "MusicXML",
+   "sha1": "8cc1a3dfbeeb1305c259d4d7c5193987b7f06e19",
+   "addedAt": "2026-12-04T02:06:48Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 50,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Moondance",
+    "lead": "Moondance, the tune as the lead sheet has it, in A♭ major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Van Morrison"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "A♭ major concert (B♭ major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "50, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-sway",
+   "file": "songs/Arrangements/Sway.musicxml.locked",
+   "title": "Sway",
+   "kind": "MusicXML",
+   "sha1": "e17aaa66d79c5740df749b185a71e88cc2680096",
+   "addedAt": "2026-12-04T02:06:48Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 56,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Sway",
+    "lead": "Sway, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert D4 to F5 (E4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Pablo Beltran Ruiz, words by Norman Gimbel"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "56, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-you-dont-know-me",
+   "file": "songs/Arrangements/You Don't Know Me.musicxml.locked",
+   "title": "You Don't Know Me",
+   "kind": "MusicXML",
+   "sha1": "132587e29f5d3552f6afa4fc82dd8a7826b7a3a2",
+   "addedAt": "2026-12-04T02:06:48Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 34,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "You Don't Know Me",
+    "lead": "You Don't Know Me, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert G3 to D5 (A3 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Eddy Arnold, Cindy Walker, words by Cindy Walker"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-sittin-on-the-dock-of-the-bay",
+   "file": "songs/Arrangements/(Sittin' On) The Dock of the Bay.musicxml.locked",
+   "title": "(Sittin' On) The Dock of the Bay",
+   "kind": "MusicXML",
+   "sha1": "571337bef94cbf14ec164ad36a3bb73740e9406e",
+   "addedAt": "2026-12-04T02:06:49Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "(Sittin' On) The Dock of the Bay",
+    "lead": "(Sittin' On) The Dock of the Bay, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert E4 to G5 (F#4 to A5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Otis Reading, Steve Cropper"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-aint-no-sunshine-all-of-me",
+   "file": "songs/Arrangements/Ain't No Sunshine (All Of Me).musicxml.locked",
+   "title": "Ain't No Sunshine (All Of Me)",
+   "kind": "MusicXML",
+   "sha1": "3a8767bd7a8ed1fb885d3753010ce4301b34fba0",
+   "addedAt": "2026-12-04T02:06:49Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 26,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Ain't No Sunshine (All Of Me)",
+    "lead": "Ain't No Sunshine (All Of Me), the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert E4 to G5 (F#4 to A5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Bill Withers"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "26, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-feeling-good",
+   "file": "songs/Arrangements/Feeling Good.musicxml.locked",
+   "title": "Feeling Good",
+   "kind": "MusicXML",
+   "sha1": "00af6d05478a46dc892abb850590426f32087388",
+   "addedAt": "2026-12-04T02:06:49Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 36,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Feeling Good",
+    "lead": "Feeling Good, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Anthony Newley, words by Leslie Bricusse"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "36, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-feelings",
+   "file": "songs/Arrangements/Feelings.musicxml.locked",
+   "title": "Feelings",
+   "kind": "MusicXML",
+   "sha1": "b3a115530e0a5858778884a1c90b0f63db616d9b",
+   "addedAt": "2026-12-04T02:06:49Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 28,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Feelings",
+    "lead": "Feelings, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert A4 to A5 (B4 to B5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Morris Albert"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "28, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-if-i-loved-you",
+   "file": "songs/Arrangements/If I Loved You.musicxml.locked",
+   "title": "If I Loved You",
+   "kind": "MusicXML",
+   "sha1": "78b79a2b7751c83d3f0fba152770873187f8702d",
+   "addedAt": "2026-12-04T02:06:49Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 30,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "If I Loved You",
+    "lead": "If I Loved You, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert F4 to Bb5 (G4 to C6 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Richard Rodgers, words by Oscar Hammerstein II, Richard Rodgers"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Jazz"
+     ],
+     [
+      "Bars",
+      "30, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-my-girl",
+   "file": "songs/Arrangements/My Girl.musicxml.locked",
+   "title": "My Girl",
+   "kind": "MusicXML",
+   "sha1": "4c1ddc1e38fd713b8d7dd8fa5ff5b685c6184cfa",
+   "addedAt": "2026-12-04T02:06:49Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 59,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "My Girl",
+    "lead": "My Girl, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to D5 (D4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Ronald White, William Smokey Robinson, words by William Smokey Robinson"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "59, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-when-a-man-loves-a-woman",
+   "file": "songs/Arrangements/When a Man Loves a Woman.musicxml.locked",
+   "title": "When a Man Loves a Woman",
+   "kind": "MusicXML",
+   "sha1": "ed17e55e134057adfa3aeb0e3c1d2ef44849e2be",
+   "addedAt": "2026-12-04T02:06:49Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 60,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "When a Man Loves a Woman",
+    "lead": "When a Man Loves a Woman, the tune as the lead sheet has it, in F major, for the trumpet to read straight through: concert C4 to G5 (D4 to A5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Andrew Wright, Calvin Lewis"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "60, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-cuando-calienta-el-sol",
+   "file": "songs/Arrangements/Cuando Calienta el Sol.musicxml.locked",
+   "title": "Cuando Calienta el Sol",
+   "kind": "MusicXML",
+   "sha1": "5b28b41eee898016e84bd601252f6aa5e7bcc644",
+   "addedAt": "2026-12-04T02:06:50Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 12,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Cuando Calienta el Sol",
+    "lead": "Cuando Calienta el Sol, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert D4 to D5 (E4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Carlos Rigual, words by Carlso Martinoli"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "12, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-hava-nagilah",
+   "file": "songs/Arrangements/Hava Nagilah.musicxml.locked",
+   "title": "Hava Nagilah",
+   "kind": "MusicXML",
+   "sha1": "69647efb0207521534052cbf1ae50b4b53f710d1",
+   "addedAt": "2026-12-04T02:06:50Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Hava Nagilah",
+    "lead": "Hava Nagilah, the tune as the lead sheet has it, in C major, for the trumpet to read straight through: concert D4 to E5 (E4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Traditional, words by Abraham Zevi Idelsohn"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "32, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-i-left-my-heart-in-san-francisco",
+   "file": "songs/Arrangements/I Left My Heart In San Francisco.musicxml.locked",
+   "title": "I Left My Heart In San Francisco",
+   "kind": "MusicXML",
+   "sha1": "9cd26f7baf9de58cf7ba86bf5e8b3e57ba0c57bc",
+   "addedAt": "2026-12-04T02:06:50Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "I Left My Heart In San Francisco",
+    "lead": "I Left My Heart In San Francisco, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert B3 to Eb5 (Db4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Geroge Cory, words by Douglass Cross"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Slowly"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-sabor-a-mi",
+   "file": "songs/Arrangements/Sabor A Mi.musicxml.locked",
+   "title": "Sabor A Mi",
+   "kind": "MusicXML",
+   "sha1": "4b3232022fea2e40aad62fd5d370bd99eb719f17",
+   "addedAt": "2026-12-04T02:06:50Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Sabor A Mi",
+    "lead": "Sabor A Mi, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert D4 to D5 (E4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Alvaro Carrillo"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-since-i-fell-for-you",
+   "file": "songs/Arrangements/Since I Fell For You.musicxml.locked",
+   "title": "Since I Fell For You",
+   "kind": "MusicXML",
+   "sha1": "e5f862a7e5c84f770cd5e0bf2f7cb322d92dd969",
+   "addedAt": "2026-12-04T02:06:50Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Since I Fell For You",
+    "lead": "Since I Fell For You, the tune as the lead sheet has it, in E♭ major, for the trumpet to read straight through: concert Bb3 to Db5 (C4 to Eb5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Buddy Johnson"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Jazz"
+     ],
+     [
+      "Bars",
+      "33, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-unforgettable",
+   "file": "songs/Arrangements/Unforgettable.musicxml.locked",
+   "title": "Unforgettable",
+   "kind": "MusicXML",
+   "sha1": "07047c61734a30740df9787acff563673475fa14",
+   "addedAt": "2026-12-04T02:06:50Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 20,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Unforgettable",
+    "lead": "Unforgettable, the tune as the lead sheet has it, in G major, for the trumpet to read straight through: concert C4 to D#5 (D4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Irving Gordon"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Moderately"
+     ],
+     [
+      "Bars",
+      "20, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-volare",
+   "file": "songs/Arrangements/Volare.musicxml.locked",
+   "title": "Volare",
+   "kind": "MusicXML",
+   "sha1": "79d2f621cdf6c44a2c217b6f415f2affed00d8f2",
+   "addedAt": "2026-12-04T02:06:50Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 54,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Volare",
+    "lead": "Volare, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert Bb3 to D5 (C4 to E5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "Domenico Modugno, Mitchell Parish, words by Mitchell Parish"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Standard"
+     ],
+     [
+      "Bars",
+      "54, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-summertime",
+   "file": "songs/Arrangements/Summertime.musicxml.locked",
+   "title": "Summertime",
+   "kind": "MusicXML",
+   "sha1": "1d948cc8f0f90c309d9f7c0877998f569a57db4a",
+   "addedAt": "2026-12-04T02:06:51Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 17,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Summertime",
+    "lead": "Summertime, the tune as the lead sheet has it, in D minor, for the trumpet to read straight through: concert A3 to A4 (B3 to B4 for the trumpet). A long note gives its last eighth to a breath before the next phrase.",
+    "facts": [
+     [
+      "Song",
+      "George Gershwin, words by DuBose Heyward"
+     ],
+     [
+      "Line",
+      "The melody of the lead sheet, straight"
+     ],
+     [
+      "Key",
+      "D minor concert (E minor for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "Slowly"
+     ],
+     [
+      "Bars",
+      "17, as written, both endings in turn"
      ]
     ]
    }
