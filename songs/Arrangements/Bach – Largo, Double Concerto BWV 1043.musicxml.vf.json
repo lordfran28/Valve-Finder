@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-bach-largo-bwv-1043",
+ "title": "Bach – Largo, Double Concerto BWV 1043",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:20:06Z",
+ "updatedAt": "2026-12-04T02:20:11.000Z",
+ "units": {
+  "count": 50,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 40,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Bach – Largo, Double Concerto BWV 1043",
+  "lead": "The slow movement of the concerto for two violins, the first violin's line, in F major, 12/8. The second violin answers it on the page you don't see; the rests here are where the first violin listens.",
+  "facts": [
+   [
+    "Piece",
+    "J. S. Bach, Concerto for two violins in D minor, BWV 1043, second movement (Largo ma non tanto)"
+   ],
+   [
+    "Line",
+    "The first solo violin, straight"
+   ],
+   [
+    "Key",
+    "F major concert (G major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert G3 to D6 (A3 to E6 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

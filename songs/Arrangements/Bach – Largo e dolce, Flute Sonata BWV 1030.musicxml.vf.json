@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-bach-largo-e-dolce-bwv-1030",
+ "title": "Bach – Largo e dolce, Flute Sonata BWV 1030",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:20:07Z",
+ "updatedAt": "2026-12-04T02:20:12.000Z",
+ "units": {
+  "count": 17,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 40,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Bach – Largo e dolce, Flute Sonata BWV 1030",
+  "lead": "The slow movement of the B minor flute sonata, the flute line, in D major, 6/8.",
+  "facts": [
+   [
+    "Piece",
+    "J. S. Bach, Sonata in B minor for flute and harpsichord, BWV 1030, second movement (Largo e dolce)"
+   ],
+   [
+    "Line",
+    "The flute, straight"
+   ],
+   [
+    "Key",
+    "D major concert (E major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert A4 to G6 (B4 to A6 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

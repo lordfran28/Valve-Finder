@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-schubert-gretchen-am-spinnrade",
+ "title": "Schubert – Gretchen am Spinnrade",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:20:28Z",
+ "updatedAt": "2026-12-04T02:20:28.000Z",
+ "units": {
+  "count": 118,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 72,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Schubert – Gretchen am Spinnrade",
+  "lead": "Gretchen am Spinnrade, the voice line, in D minor, 6/8, over the wheel the piano keeps turning.",
+  "facts": [
+   [
+    "Piece",
+    "Franz Schubert, Gretchen am Spinnrade, D. 118 (1814), words from Goethe's Faust"
+   ],
+   [
+    "Line",
+    "The voice, straight"
+   ],
+   [
+    "Key",
+    "D minor concert (E minor for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert E4 to A5 (Gb4 to B5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

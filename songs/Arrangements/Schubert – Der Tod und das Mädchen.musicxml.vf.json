@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-schubert-der-tod-und-das-maedchen",
+ "title": "Schubert – Der Tod und das Mädchen",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:20:29Z",
+ "updatedAt": "2026-12-04T02:20:29.000Z",
+ "units": {
+  "count": 37,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 54,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Schubert – Der Tod und das Mädchen",
+  "lead": "Death and the Maiden, the voice line, in D minor: the girl's plea, then Death's answer on one note.",
+  "facts": [
+   [
+    "Piece",
+    "Franz Schubert, Der Tod und das Mädchen, D. 531 (1817), words by Matthias Claudius"
+   ],
+   [
+    "Line",
+    "The voice, straight"
+   ],
+   [
+    "Key",
+    "D minor concert (E minor for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert A3 to Eb5 (B3 to F5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

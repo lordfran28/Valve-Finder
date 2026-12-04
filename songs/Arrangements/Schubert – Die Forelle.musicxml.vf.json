@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-schubert-die-forelle",
+ "title": "Schubert – Die Forelle",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:20:28Z",
+ "updatedAt": "2026-12-04T02:20:28.000Z",
+ "units": {
+  "count": 76,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 76,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Schubert – Die Forelle",
+  "lead": "Die Forelle, the voice line, in D-flat major, 2/4, one verse: the others go to the same tune until the last, which turns.",
+  "facts": [
+   [
+    "Piece",
+    "Franz Schubert, Die Forelle, D. 550 (1817), words by Christian Schubart"
+   ],
+   [
+    "Line",
+    "The voice, straight"
+   ],
+   [
+    "Key",
+    "D-flat major concert (E-flat major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert Eb4 to Gb5 (F4 to Ab5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

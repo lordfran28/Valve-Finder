@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T02:12:28Z",
+ "generatedAt": "2026-12-04T02:20:49Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -34429,6 +34429,552 @@
      [
       "Bars",
       "42, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-adagio-bwv-1042",
+   "file": "songs/Arrangements/Bach – Adagio, Violin Concerto in E, BWV 1042.musicxml",
+   "title": "Bach – Adagio, Violin Concerto in E, BWV 1042",
+   "kind": "MusicXML",
+   "sha1": "c4867c9a4f2e30a4289474a1e822f4d6e10dae7c",
+   "addedAt": "2026-12-04T02:20:06Z",
+   "category": "arrangements",
+   "units": {
+    "count": 51,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Adagio, Violin Concerto in E, BWV 1042",
+    "lead": "The slow movement of the E major violin concerto, the solo violin's line over the ground bass, in C-sharp minor, 3/4.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Violin Concerto in E major, BWV 1042, second movement (Adagio)"
+     ],
+     [
+      "Line",
+      "The solo violin, straight"
+     ],
+     [
+      "Key",
+      "C-sharp minor concert (D-sharp minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert G#3 to E6 (A#3 to F#6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-largo-bwv-1043",
+   "file": "songs/Arrangements/Bach – Largo, Double Concerto BWV 1043.musicxml",
+   "title": "Bach – Largo, Double Concerto BWV 1043",
+   "kind": "MusicXML",
+   "sha1": "32e0edcfe002f2ef669192b511ff278ff9129224",
+   "addedAt": "2026-12-04T02:20:06Z",
+   "category": "arrangements",
+   "units": {
+    "count": 50,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Largo, Double Concerto BWV 1043",
+    "lead": "The slow movement of the concerto for two violins, the first violin's line, in F major, 12/8. The second violin answers it on the page you don't see; the rests here are where the first violin listens.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Concerto for two violins in D minor, BWV 1043, second movement (Largo ma non tanto)"
+     ],
+     [
+      "Line",
+      "The first solo violin, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert G3 to D6 (A3 to E6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-largo-e-dolce-bwv-1030",
+   "file": "songs/Arrangements/Bach – Largo e dolce, Flute Sonata BWV 1030.musicxml",
+   "title": "Bach – Largo e dolce, Flute Sonata BWV 1030",
+   "kind": "MusicXML",
+   "sha1": "fe6dfe051d6636a24fd3db76568bdeb85e705c19",
+   "addedAt": "2026-12-04T02:20:07Z",
+   "category": "arrangements",
+   "units": {
+    "count": 17,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Largo e dolce, Flute Sonata BWV 1030",
+    "lead": "The slow movement of the B minor flute sonata, the flute line, in D major, 6/8.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Sonata in B minor for flute and harpsichord, BWV 1030, second movement (Largo e dolce)"
+     ],
+     [
+      "Line",
+      "The flute, straight"
+     ],
+     [
+      "Key",
+      "D major concert (E major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert A4 to G6 (B4 to A6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-sarabande-bwv-1007",
+   "file": "songs/Arrangements/Bach – Sarabande, Cello Suite No. 1.musicxml",
+   "title": "Bach – Sarabande, Cello Suite No. 1",
+   "kind": "MusicXML",
+   "sha1": "c5f48cb74f520e362c6bee59e96aa55287548740",
+   "addedAt": "2026-12-04T02:20:27Z",
+   "category": "arrangements",
+   "units": {
+    "count": 16,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Sarabande, Cello Suite No. 1",
+    "lead": "The Sarabande of the first cello suite, the line an octave above the cello, in G major, 3/4. Where the cello plays a chord, the top note.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Cello Suite No. 1 in G major, BWV 1007, Sarabande"
+     ],
+     [
+      "Line",
+      "The cello line an octave up, the top of each chord"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to D6 (E4 to E6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-schubert-die-forelle",
+   "file": "songs/Arrangements/Schubert – Die Forelle.musicxml",
+   "title": "Schubert – Die Forelle",
+   "kind": "MusicXML",
+   "sha1": "94cd9d1bf1b6855d19075ee1e905af7097974bf5",
+   "addedAt": "2026-12-04T02:20:28Z",
+   "category": "arrangements",
+   "units": {
+    "count": 76,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Schubert – Die Forelle",
+    "lead": "Die Forelle, the voice line, in D-flat major, 2/4, one verse: the others go to the same tune until the last, which turns.",
+    "facts": [
+     [
+      "Piece",
+      "Franz Schubert, Die Forelle, D. 550 (1817), words by Christian Schubart"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "D-flat major concert (E-flat major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Eb4 to Gb5 (F4 to Ab5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-schubert-gretchen-am-spinnrade",
+   "file": "songs/Arrangements/Schubert – Gretchen am Spinnrade.musicxml",
+   "title": "Schubert – Gretchen am Spinnrade",
+   "kind": "MusicXML",
+   "sha1": "7c0af9323473385480c7569e13134168c5ad7bae",
+   "addedAt": "2026-12-04T02:20:28Z",
+   "category": "arrangements",
+   "units": {
+    "count": 118,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Schubert – Gretchen am Spinnrade",
+    "lead": "Gretchen am Spinnrade, the voice line, in D minor, 6/8, over the wheel the piano keeps turning.",
+    "facts": [
+     [
+      "Piece",
+      "Franz Schubert, Gretchen am Spinnrade, D. 118 (1814), words from Goethe's Faust"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "D minor concert (E minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert E4 to A5 (Gb4 to B5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-schubert-der-tod-und-das-maedchen",
+   "file": "songs/Arrangements/Schubert – Der Tod und das Mädchen.musicxml",
+   "title": "Schubert – Der Tod und das Mädchen",
+   "kind": "MusicXML",
+   "sha1": "261d4cab6b4b4efe8b42787bb58d817efa792490",
+   "addedAt": "2026-12-04T02:20:29Z",
+   "category": "arrangements",
+   "units": {
+    "count": 37,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Schubert – Der Tod und das Mädchen",
+    "lead": "Death and the Maiden, the voice line, in D minor: the girl's plea, then Death's answer on one note.",
+    "facts": [
+     [
+      "Piece",
+      "Franz Schubert, Der Tod und das Mädchen, D. 531 (1817), words by Matthias Claudius"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "D minor concert (E minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert A3 to Eb5 (B3 to F5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-schubert-nacht-und-traeume",
+   "file": "songs/Arrangements/Schubert – Nacht und Träume.musicxml",
+   "title": "Schubert – Nacht und Träume",
+   "kind": "MusicXML",
+   "sha1": "c1382b21d460fe3e15a6a8b529cb75e53ca45db2",
+   "addedAt": "2026-12-04T02:20:30Z",
+   "category": "arrangements",
+   "units": {
+    "count": 27,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Schubert – Nacht und Träume",
+    "lead": "Nacht und Träume, the voice line, in B major, very slow. Long notes and long breaths.",
+    "facts": [
+     [
+      "Piece",
+      "Franz Schubert, Nacht und Träume, D. 827 (1825), words by Matthäus von Collin"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "B major concert (C-sharp major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D#4 to E5 (F4 to F#5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-schubert-auf-dem-wasser-zu-singen",
+   "file": "songs/Arrangements/Schubert – Auf dem Wasser zu singen.musicxml",
+   "title": "Schubert – Auf dem Wasser zu singen",
+   "kind": "MusicXML",
+   "sha1": "775db79db55556a30d2f79efdd2b6eb2ea0942d8",
+   "addedAt": "2026-12-04T02:20:32Z",
+   "category": "arrangements",
+   "units": {
+    "count": 81,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Schubert – Auf dem Wasser zu singen",
+    "lead": "Auf dem Wasser zu singen, the voice line, in A-flat, 6/8, the three verses as written.",
+    "facts": [
+     [
+      "Piece",
+      "Franz Schubert, Auf dem Wasser zu singen, D. 774 (1823), words by Friedrich Leopold zu Stolberg"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "A-flat concert (B-flat for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Eb4 to Gb5 (F4 to Ab5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-haydn-emperors-hymn",
+   "file": "songs/Arrangements/Haydn – Emperor's Hymn.musicxml",
+   "title": "Haydn – Emperor's Hymn",
+   "kind": "MusicXML",
+   "sha1": "426db4eea5150a468ebb12d29be0f6d73342fdd1",
+   "addedAt": "2026-12-04T02:20:33Z",
+   "category": "arrangements",
+   "units": {
+    "count": 12,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Haydn – Emperor's Hymn",
+    "lead": "Gott erhalte Franz den Kaiser, the tune Haydn wrote for the emperor and used for the slow movement of the Emperor Quartet, the soprano line, in E-flat major.",
+    "facts": [
+     [
+      "Piece",
+      "Joseph Haydn, Gott erhalte Franz den Kaiser (1797)"
+     ],
+     [
+      "Line",
+      "The soprano, straight"
+     ],
+     [
+      "Key",
+      "E-flat major concert (F major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Bb3 to Eb5 (C4 to F5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-mendelssohn-consolation",
+   "file": "songs/Arrangements/Mendelssohn – Consolation.musicxml",
+   "title": "Mendelssohn – Consolation",
+   "kind": "MusicXML",
+   "sha1": "fd2a35205b54273ed4e4b2e750e7d436aee71025",
+   "addedAt": "2026-12-04T02:20:33Z",
+   "category": "arrangements",
+   "units": {
+    "count": 16,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Mendelssohn – Consolation",
+    "lead": "Consolation, the Song without Words Op. 30 No. 3 as a hymn tune, the top line, in E-flat major.",
+    "facts": [
+     [
+      "Piece",
+      "Felix Mendelssohn, Consolation, Songs without Words, Op. 30 No. 3 (1835), as set for voices"
+     ],
+     [
+      "Line",
+      "The soprano, straight"
+     ],
+     [
+      "Key",
+      "E-flat major concert (F major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert B3 to D5 (Db4 to E5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-purcell-fairest-isle",
+   "file": "songs/Arrangements/Purcell – Fairest Isle.musicxml",
+   "title": "Purcell – Fairest Isle",
+   "kind": "MusicXML",
+   "sha1": "87708f93f28f325082dadcae76288658b90bd760",
+   "addedAt": "2026-12-04T02:20:34Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Purcell – Fairest Isle",
+    "lead": "Fairest Isle from King Arthur, the tune, in B-flat major, 3/4.",
+    "facts": [
+     [
+      "Piece",
+      "Henry Purcell, Fairest Isle, from King Arthur (1691), words by John Dryden"
+     ],
+     [
+      "Line",
+      "The soprano, straight"
+     ],
+     [
+      "Key",
+      "B-flat major concert (C major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert F4 to Ab5 (G4 to Bb5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-rimsky-korsakov-song-of-the-varangian-guest",
+   "file": "songs/Arrangements/Rimsky-Korsakov – Song of the Varangian Guest.musicxml",
+   "title": "Rimsky-Korsakov – Song of the Varangian Guest",
+   "kind": "MusicXML",
+   "sha1": "500b9e60219fa289ddfa0146de2e2b4bd92bdbe2",
+   "addedAt": "2026-12-04T02:20:35Z",
+   "category": "arrangements",
+   "units": {
+    "count": 36,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Rimsky-Korsakov – Song of the Varangian Guest",
+    "lead": "The Varangian Guest's song from Sadko, the bass's line an octave up, in D minor, so it sits on the trumpet where the voice has it on the bass.",
+    "facts": [
+     [
+      "Piece",
+      "Nikolai Rimsky-Korsakov, Song of the Varangian Guest, from Sadko (1898)"
+     ],
+     [
+      "Line",
+      "The bass voice, straight"
+     ],
+     [
+      "Key",
+      "D minor concert (E minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert A3 to Eb5 (B3 to F5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-mendelssohn-venetian-boat-song-op-30-no-6",
+   "file": "songs/Arrangements/Mendelssohn – Venetian Boat Song, Op. 30 No. 6.musicxml",
+   "title": "Mendelssohn – Venetian Boat Song, Op. 30 No. 6",
+   "kind": "MusicXML",
+   "sha1": "0dce135b3738c1beff0adb03e854267e1313654f",
+   "addedAt": "2026-12-04T02:20:46Z",
+   "category": "arrangements",
+   "units": {
+    "count": 56,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Mendelssohn – Venetian Boat Song, Op. 30 No. 6",
+    "lead": "The second Venetian Boat Song from the Songs without Words, the top line, in F-sharp minor, 6/8.",
+    "facts": [
+     [
+      "Piece",
+      "Felix Mendelssohn, Venetianisches Gondellied, Songs without Words, Op. 30 No. 6 (1835)"
+     ],
+     [
+      "Line",
+      "The right hand's upper voice, straight"
+     ],
+     [
+      "Key",
+      "F-sharp minor concert (G-sharp minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C#4 to E6 (D#4 to F#6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
      ]
     ]
    }

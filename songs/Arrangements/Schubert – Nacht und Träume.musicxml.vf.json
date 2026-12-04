@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-schubert-nacht-und-traeume",
+ "title": "Schubert – Nacht und Träume",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:20:30Z",
+ "updatedAt": "2026-12-04T02:20:30.000Z",
+ "units": {
+  "count": 27,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 50,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Schubert – Nacht und Träume",
+  "lead": "Nacht und Träume, the voice line, in B major, very slow. Long notes and long breaths.",
+  "facts": [
+   [
+    "Piece",
+    "Franz Schubert, Nacht und Träume, D. 827 (1825), words by Matthäus von Collin"
+   ],
+   [
+    "Line",
+    "The voice, straight"
+   ],
+   [
+    "Key",
+    "B major concert (C-sharp major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert D#4 to E5 (F4 to F#5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}
