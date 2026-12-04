@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T02:22:28Z",
+ "generatedAt": "2026-12-04T02:25:12Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -46181,6 +46181,240 @@
      [
       "Bars",
       "34, as written, both endings in turn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-brahms-waltz-op-39-no-15",
+   "file": "songs/Arrangements/Brahms – Waltz, Op. 39 No. 15.musicxml",
+   "title": "Brahms – Waltz, Op. 39 No. 15",
+   "kind": "MusicXML",
+   "sha1": "f35b4bf94c916a8f6a25edcc52626054a07a4125",
+   "addedAt": "2026-12-04T02:25:09Z",
+   "category": "arrangements",
+   "units": {
+    "count": 44,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Brahms – Waltz, Op. 39 No. 15",
+    "lead": "The A-flat waltz, the top line, 3/4, both halves once through.",
+    "facts": [
+     [
+      "Piece",
+      "Johannes Brahms, Waltz in A-flat major, Op. 39 No. 15 (1865)"
+     ],
+     [
+      "Line",
+      "The top line, straight"
+     ],
+     [
+      "Key",
+      "A-flat major concert (B-flat major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert F4 to Db6 (G4 to Eb6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-liszt-consolation-no-3",
+   "file": "songs/Arrangements/Liszt – Consolation No. 3.musicxml",
+   "title": "Liszt – Consolation No. 3",
+   "kind": "MusicXML",
+   "sha1": "9e55135e7102f1f622aabf7428c770ab425e9282",
+   "addedAt": "2026-12-04T02:25:09Z",
+   "category": "arrangements",
+   "units": {
+    "count": 60,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Liszt – Consolation No. 3",
+    "lead": "The third Consolation, the melody that floats over the left hand's arpeggios, in D-flat major. The piano's bar before it is a rest here.",
+    "facts": [
+     [
+      "Piece",
+      "Franz Liszt, Consolation No. 3 in D-flat major, S. 172 (1850)"
+     ],
+     [
+      "Line",
+      "The top line, straight"
+     ],
+     [
+      "Key",
+      "D-flat major concert (E-flat major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Gb4 to E6 (Ab4 to Gb6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-brahms-intermezzo-op-118-no-2",
+   "file": "songs/Arrangements/Brahms – Intermezzo, Op. 118 No. 2.musicxml",
+   "title": "Brahms – Intermezzo, Op. 118 No. 2",
+   "kind": "MusicXML",
+   "sha1": "181752080578fb80e80850220ad46ade5b92f29e",
+   "addedAt": "2026-12-04T02:25:10Z",
+   "category": "arrangements",
+   "units": {
+    "count": 65,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Brahms – Intermezzo, Op. 118 No. 2",
+    "lead": "The A major Intermezzo, the upper voice of the right hand, 3/4.",
+    "facts": [
+     [
+      "Piece",
+      "Johannes Brahms, Intermezzo in A major, Op. 118 No. 2 (1893)"
+     ],
+     [
+      "Line",
+      "The right hand's upper voice, straight"
+     ],
+     [
+      "Key",
+      "A major concert (B major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to A5 (E4 to B5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-chopin-prelude-op-28-no-4",
+   "file": "songs/Arrangements/Chopin – Prelude, Op. 28 No. 4.musicxml",
+   "title": "Chopin – Prelude, Op. 28 No. 4",
+   "kind": "MusicXML",
+   "sha1": "f4a4f84d22591aa179d5bec8ffdeffab5094206b",
+   "addedAt": "2026-12-04T02:25:11Z",
+   "category": "arrangements",
+   "units": {
+    "count": 26,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Chopin – Prelude, Op. 28 No. 4",
+    "lead": "The E minor Prelude, the right hand's line over the sinking chords, 2/2.",
+    "facts": [
+     [
+      "Piece",
+      "Frédéric Chopin, Prelude in E minor, Op. 28 No. 4 (1839)"
+     ],
+     [
+      "Line",
+      "The right hand, straight"
+     ],
+     [
+      "Key",
+      "E minor concert (F-sharp minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert B3 to C6 (C#4 to D6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-schumann-of-foreign-lands-and-peoples",
+   "file": "songs/Arrangements/Schumann – Of Foreign Lands and Peoples.musicxml",
+   "title": "Schumann – Of Foreign Lands and Peoples",
+   "kind": "MusicXML",
+   "sha1": "2fb6ff6a9e47ef705333a2e70e858ec4be9d1e5f",
+   "addedAt": "2026-12-04T02:25:11Z",
+   "category": "arrangements",
+   "units": {
+    "count": 22,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Schumann – Of Foreign Lands and Peoples",
+    "lead": "Von fremden Ländern und Menschen, the first of the Kinderszenen, the melody, in G major, 2/4.",
+    "facts": [
+     [
+      "Piece",
+      "Robert Schumann, Von fremden Ländern und Menschen, from Kinderszenen, Op. 15 No. 1 (1838)"
+     ],
+     [
+      "Line",
+      "The melody, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to A4 (D4 to B4 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-satie-gymnopedie-no-2",
+   "file": "songs/Arrangements/Satie – Gymnopédie No. 2.musicxml",
+   "title": "Satie – Gymnopédie No. 2",
+   "kind": "MusicXML",
+   "sha1": "3e35fff4e540b82209ddac862e491db922d5ad6c",
+   "addedAt": "2026-12-04T02:25:12Z",
+   "category": "arrangements",
+   "units": {
+    "count": 65,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Satie – Gymnopédie No. 2",
+    "lead": "The second Gymnopédie, the right hand's line, 3/4.",
+    "facts": [
+     [
+      "Piece",
+      "Erik Satie, Gymnopédie No. 2 (1888)"
+     ],
+     [
+      "Line",
+      "The right hand, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert G4 to C6 (A4 to D6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
      ]
     ]
    }

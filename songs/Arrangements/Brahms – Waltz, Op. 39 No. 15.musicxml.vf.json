@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-brahms-waltz-op-39-no-15",
+ "title": "Brahms – Waltz, Op. 39 No. 15",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:25:09Z",
+ "updatedAt": "2026-12-04T02:25:09.000Z",
+ "units": {
+  "count": 44,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 84,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Brahms – Waltz, Op. 39 No. 15",
+  "lead": "The A-flat waltz, the top line, 3/4, both halves once through.",
+  "facts": [
+   [
+    "Piece",
+    "Johannes Brahms, Waltz in A-flat major, Op. 39 No. 15 (1865)"
+   ],
+   [
+    "Line",
+    "The top line, straight"
+   ],
+   [
+    "Key",
+    "A-flat major concert (B-flat major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert F4 to Db6 (G4 to Eb6 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-liszt-consolation-no-3",
+ "title": "Liszt – Consolation No. 3",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:25:09Z",
+ "updatedAt": "2026-12-04T02:25:09.000Z",
+ "units": {
+  "count": 60,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 60,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Liszt – Consolation No. 3",
+  "lead": "The third Consolation, the melody that floats over the left hand's arpeggios, in D-flat major. The piano's bar before it is a rest here.",
+  "facts": [
+   [
+    "Piece",
+    "Franz Liszt, Consolation No. 3 in D-flat major, S. 172 (1850)"
+   ],
+   [
+    "Line",
+    "The top line, straight"
+   ],
+   [
+    "Key",
+    "D-flat major concert (E-flat major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert Gb4 to E6 (Ab4 to Gb6 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}
