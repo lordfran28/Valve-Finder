@@ -1,0 +1,52 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-thank-you-for-the-music",
+ "title": "Thank You for the Music",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T19:52:43Z",
+ "updatedAt": "2026-12-04T19:52:49.000Z",
+ "units": {
+  "count": 87,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 92,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Thank You for the Music",
+  "lead": "Thank You for the Music, the tune of the piano sheet on top, in D: the piano's intro in blue, two verses with the chorus, the 'Mother says I was a dancer' bridge, the chorus again and the coda. A long note gives its last eighth to a breath.",
+  "facts": [
+   [
+    "Song",
+    "Benny Andersson and Björn Ulvaeus"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "D major concert (E major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert B3 to B5 (C#4 to C#6 for the trumpet)"
+   ],
+   [
+    "Source",
+    "ABBA – Thank You for the Music, piano sheet (the one you sent)"
+   ]
+  ]
+ },
+ "group": "Modern popular"
+}
