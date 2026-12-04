@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T01:06:03Z",
+ "generatedAt": "2026-12-04T01:57:00Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -15369,6 +15369,474 @@
      [
       "Bars",
       "Numbered as on the Fret Finder page"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-air-bwv-1068",
+   "file": "songs/Arrangements/Bach – Air, Orchestral Suite No. 3.musicxml",
+   "title": "Bach – Air, Orchestral Suite No. 3",
+   "kind": "MusicXML",
+   "sha1": "1c78ccd5c53ca93edbae4082ed79ff6c87babe6e",
+   "addedAt": "2026-12-04T01:55:39Z",
+   "category": "arrangements",
+   "units": {
+    "count": 19,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Air, Orchestral Suite No. 3",
+    "lead": "The Air from the third orchestral suite, the first violin line, in D major, Bach's key. It sits high: the octave button here takes it down an octave if you want it there.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Air from Orchestral Suite No. 3 in D major, BWV 1068 (about 1730)"
+     ],
+     [
+      "Line",
+      "The first violin, straight"
+     ],
+     [
+      "Key",
+      "D major concert (E major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert A4 to C6 (B4 to D6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-siciliano-bwv-1031",
+   "file": "songs/Arrangements/Bach – Siciliano, Flute Sonata BWV 1031.musicxml",
+   "title": "Bach – Siciliano, Flute Sonata BWV 1031",
+   "kind": "MusicXML",
+   "sha1": "9b85db399c18191a797e1204cc3177588d24547a",
+   "addedAt": "2026-12-04T01:55:39Z",
+   "category": "arrangements",
+   "units": {
+    "count": 33,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Siciliano, Flute Sonata BWV 1031",
+    "lead": "The Siciliano from the E-flat flute sonata, the flute line as written, in G minor, 6/8.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach (attributed), Sonata in E-flat for flute and harpsichord, BWV 1031, second movement (Siciliano)"
+     ],
+     [
+      "Line",
+      "The flute, straight"
+     ],
+     [
+      "Key",
+      "G minor concert (A minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to D6 (E4 to E6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-arioso-bwv-156",
+   "file": "songs/Arrangements/Bach – Arioso, BWV 156.musicxml",
+   "title": "Bach – Arioso, BWV 156",
+   "kind": "MusicXML",
+   "sha1": "8756df188bdfc020f76e841c6048d4f7a1c7fbf4",
+   "addedAt": "2026-12-04T01:55:41Z",
+   "category": "arrangements",
+   "units": {
+    "count": 22,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Arioso, BWV 156",
+    "lead": "The sinfonia that opens the cantata Ich steh mit einem Fuß im Grabe, the oboe line, here in G major and an octave above the cello edition it comes from, so it sits where the oboe has it. Slow, in long phrases; the breaths are at the ends of the lines.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Sinfonia from Cantata BWV 156 (1729), also the Largo of the F minor keyboard concerto, BWV 1056"
+     ],
+     [
+      "Line",
+      "The solo line, straight, in G major"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert G3 to C6 (A3 to D6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-siciliano-bwv-1017",
+   "file": "songs/Arrangements/Bach – Siciliano, BWV 1017.musicxml",
+   "title": "Bach – Siciliano, BWV 1017",
+   "kind": "MusicXML",
+   "sha1": "fd95871c372fc12fb5c9f94d5ecf718d55a01b3e",
+   "addedAt": "2026-12-04T01:55:46Z",
+   "category": "arrangements",
+   "units": {
+    "count": 37,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Siciliano, BWV 1017",
+    "lead": "The first movement of the fourth sonata for violin and harpsichord, the violin line as written, in C minor, 6/8, a slow siciliano. Both halves once through.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Sonata No. 4 in C minor for violin and harpsichord, BWV 1017, first movement (Siciliano, Largo)"
+     ],
+     [
+      "Line",
+      "The violin, straight"
+     ],
+     [
+      "Key",
+      "C minor concert (D minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to Db6 (E4 to Eb6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-aria-goldberg",
+   "file": "songs/Arrangements/Bach – Aria, Goldberg Variations.musicxml",
+   "title": "Bach – Aria, Goldberg Variations",
+   "kind": "MusicXML",
+   "sha1": "47e8b98474a56b956101bd26f27409f58d2cc5a6",
+   "addedAt": "2026-12-04T01:55:47Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Aria, Goldberg Variations",
+    "lead": "The Aria that opens and closes the Goldberg Variations, the top line with its ornaments written out as the edition gives them, in G major, 3/4. Both halves once through.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Aria from the Goldberg Variations, BWV 988 (1741)"
+     ],
+     [
+      "Line",
+      "The right hand's top voice, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to B5 (E4 to C#6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-ich-ruf-zu-dir-bwv-639",
+   "file": "songs/Arrangements/Bach – Ich ruf zu dir, BWV 639.musicxml",
+   "title": "Bach – Ich ruf zu dir, BWV 639",
+   "kind": "MusicXML",
+   "sha1": "2c5ba7e08c9ab35ea12d730767a34b6c2470e552",
+   "addedAt": "2026-12-04T01:55:47Z",
+   "category": "arrangements",
+   "units": {
+    "count": 16,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Ich ruf zu dir, BWV 639",
+    "lead": "The chorale melody of the organ prelude from the Orgelbüchlein, the line the right hand sings over the moving middle voice and the walking bass, here in C minor as the edition has it. Each line of the hymn is a phrase; breathe between them.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Ich ruf zu dir, Herr Jesu Christ, BWV 639, from the Orgelbüchlein (about 1715)"
+     ],
+     [
+      "Line",
+      "The chorale in the top voice, straight"
+     ],
+     [
+      "Key",
+      "C minor concert (D minor for the trumpet); Bach has it in F minor"
+     ],
+     [
+      "Range",
+      "concert Eb4 to F5 (F4 to G5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-minuet-in-g-anh-114",
+   "file": "songs/Arrangements/Bach – Minuet in G, BWV Anh. 114.musicxml",
+   "title": "Bach – Minuet in G, BWV Anh. 114",
+   "kind": "MusicXML",
+   "sha1": "89f8d1b714b97bfda82e21676e19e761537e7601",
+   "addedAt": "2026-12-04T01:55:48Z",
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Minuet in G, BWV Anh. 114",
+    "lead": "The Minuet in G from the Notebook for Anna Magdalena Bach, the tune, in G major, 3/4. It is Christian Petzold's, though everyone knows it as Bach's.",
+    "facts": [
+     [
+      "Piece",
+      "Minuet in G major, BWV Anh. 114, from the Notebook for Anna Magdalena Bach (1725); by Christian Petzold"
+     ],
+     [
+      "Line",
+      "The right hand, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to B5 (E4 to C#6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-musette-anh-126",
+   "file": "songs/Arrangements/Bach – Musette in D, BWV Anh. 126.musicxml",
+   "title": "Bach – Musette in D, BWV Anh. 126",
+   "kind": "MusicXML",
+   "sha1": "600ee50f4cb058a3d5c35695ae72a7f86eb137ef",
+   "addedAt": "2026-12-04T01:55:48Z",
+   "category": "arrangements",
+   "units": {
+    "count": 20,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Musette in D, BWV Anh. 126",
+    "lead": "The Musette from the Notebook for Anna Magdalena Bach, the tune, in D major, 2/4.",
+    "facts": [
+     [
+      "Piece",
+      "Musette in D major, BWV Anh. 126, from the Notebook for Anna Magdalena Bach (1725)"
+     ],
+     [
+      "Line",
+      "The right hand, straight"
+     ],
+     [
+      "Key",
+      "D major concert (E major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert A3 to A5 (B3 to B5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-sarabande-bwv-1013",
+   "file": "songs/Arrangements/Bach – Sarabande, Flute Partita BWV 1013.musicxml",
+   "title": "Bach – Sarabande, Flute Partita BWV 1013",
+   "kind": "MusicXML",
+   "sha1": "3a1d3db5935d59fddbd203890ce3c0e00077dbea",
+   "addedAt": "2026-12-04T01:55:50Z",
+   "category": "arrangements",
+   "units": {
+    "count": 46,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Sarabande, Flute Partita BWV 1013",
+    "lead": "The Sarabande of the Partita in A minor for flute alone, as written, a slow 3/4 that leans on the second beat. Both halves once through.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Partita in A minor for solo flute, BWV 1013, Sarabande"
+     ],
+     [
+      "Line",
+      "The flute, straight"
+     ],
+     [
+      "Key",
+      "A minor concert (B minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to D6 (E4 to E6 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-bist-du-bei-mir-bwv-508",
+   "file": "songs/Arrangements/Bach – Bist du bei mir, BWV 508.musicxml",
+   "title": "Bach – Bist du bei mir, BWV 508",
+   "kind": "MusicXML",
+   "sha1": "1f51f721184e537ff742b804d093f06b320e8158",
+   "addedAt": "2026-12-04T01:55:51Z",
+   "category": "arrangements",
+   "units": {
+    "count": 45,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Bist du bei mir, BWV 508",
+    "lead": "Bist du bei mir from the Notebook for Anna Magdalena Bach, the voice line, in C major as the edition has it, 3/4. The aria is Stölzel's; the notebook made it Bach's.",
+    "facts": [
+     [
+      "Piece",
+      "Bist du bei mir, BWV 508, from the Notebook for Anna Magdalena Bach (1725); by Gottfried Heinrich Stölzel"
+     ],
+     [
+      "Line",
+      "The voice, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet); the notebook has it in E-flat"
+     ],
+     [
+      "Range",
+      "concert B3 to F5 (C#4 to G5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-o-haupt-voll-blut",
+   "file": "songs/Arrangements/Bach – O Haupt voll Blut und Wunden.musicxml",
+   "title": "Bach – O Haupt voll Blut und Wunden",
+   "kind": "MusicXML",
+   "sha1": "20a13fdae4d6f53a23a4fe38405ac801c25961d7",
+   "addedAt": "2026-12-04T01:55:51Z",
+   "category": "arrangements",
+   "units": {
+    "count": 17,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – O Haupt voll Blut und Wunden",
+    "lead": "The Passion Chorale as Bach sets it in the St Matthew Passion, the soprano line, in D minor. Each line of the hymn is a phrase under a fermata; breathe at each.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, O Haupt voll Blut und Wunden, from the St Matthew Passion, BWV 244 (1727); the tune is Hans Leo Hassler's"
+     ],
+     [
+      "Line",
+      "The soprano, straight"
+     ],
+     [
+      "Key",
+      "D minor concert (E minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert G4 to G5 (A4 to A5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-sheep-may-safely-graze",
+   "file": "songs/Arrangements/Bach – Sheep May Safely Graze, BWV 208.musicxml",
+   "title": "Bach – Sheep May Safely Graze, BWV 208",
+   "kind": "MusicXML",
+   "sha1": "649c9cc4f1459b67a4028a2d8205f4fd2c443e8b",
+   "addedAt": "2026-12-04T01:55:52Z",
+   "category": "arrangements",
+   "units": {
+    "count": 40,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Sheep May Safely Graze, BWV 208",
+    "lead": "Schafe können sicher weiden from the Hunting Cantata, the voice line, in B-flat major. The two recorders have the opening ritornello; the trumpet rests there and comes in with the voice.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Schafe können sicher weiden, from Cantata BWV 208 (1713)"
+     ],
+     [
+      "Line",
+      "The soprano aria, straight"
+     ],
+     [
+      "Key",
+      "B-flat major concert (C major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert F4 to Ab5 (G4 to Bb5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Mutopia Project edition, public domain"
      ]
     ]
    }
