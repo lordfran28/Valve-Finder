@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T14:16:59Z",
+ "generatedAt": "2026-12-04T14:21:34Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -61881,6 +61881,126 @@
      [
       "Source",
       "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 136"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-golden-slumbers",
+   "file": "songs/Arrangements/Golden Slumbers.musicxml.locked",
+   "title": "Golden Slumbers",
+   "kind": "MusicXML",
+   "sha1": "38d11a521fa901ab7a37a5f64ee0dbc2c6e2d66c",
+   "addedAt": "2026-12-04T14:18:12Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Golden Slumbers",
+    "lead": "Golden Slumbers, the sung line of the sheet written straight through in B♭ with its 2/4 bars: 'Once there was a way', 'Golden slumbers', then the first part again to the Fine. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon and Paul McCartney"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "B♭ major concert (C major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Eb4 to Gb5 (F4 to G#5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 242"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-across-the-universe",
+   "file": "songs/Arrangements/Across the Universe.musicxml.locked",
+   "title": "Across the Universe",
+   "kind": "MusicXML",
+   "sha1": "06c2d14be2d3fefa2a5c008938e2cdcfd735b911",
+   "addedAt": "2026-12-04T14:20:21Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 111,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Across the Universe",
+    "lead": "Across the Universe, the sung line of the sheet written straight through in E♭ with its 6/4 bars: three verses, 'Jai guru deva om' and 'Nothing's gonna change my world' twice after the first two, then the coda verse and the last refrain. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon and Paul McCartney"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Eb4 to F5 (F4 to G5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), pp. 176–177"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-the-fool-on-the-hill",
+   "file": "songs/Arrangements/The Fool on the Hill.musicxml.locked",
+   "title": "The Fool on the Hill",
+   "kind": "MusicXML",
+   "sha1": "c424b63b2412fe6cba4a9d64298d58ee04f9ffc8",
+   "addedAt": "2026-12-04T14:21:21Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 55,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "The Fool on the Hill",
+    "lead": "The Fool on the Hill, the sung line of the sheet written straight through in C: four verses, each with 'But the fool on the hill' in C minor and the organ's bar between them. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon and Paul McCartney"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to D5 (E4 to E5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 144"
      ]
     ]
    }

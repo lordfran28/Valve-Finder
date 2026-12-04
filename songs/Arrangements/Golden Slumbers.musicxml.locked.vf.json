@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-golden-slumbers",
+ "title": "Golden Slumbers",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T14:18:12Z",
+ "updatedAt": "2026-12-04T14:18:12.000Z",
+ "units": {
+  "count": 32,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 72,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Golden Slumbers",
+  "lead": "Golden Slumbers, the sung line of the sheet written straight through in B♭ with its 2/4 bars: 'Once there was a way', 'Golden slumbers', then the first part again to the Fine. A long note gives its last eighth to a breath.",
+  "facts": [
+   [
+    "Song",
+    "John Lennon and Paul McCartney"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "B♭ major concert (C major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert Eb4 to Gb5 (F4 to G#5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 242"
+   ]
+  ]
+ }
+}
