@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T14:38:52Z",
+ "generatedAt": "2026-12-04T14:41:37Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -62361,6 +62361,86 @@
      [
       "Source",
       "The Beatles – All Songs 1962–1974 (organ/piano/vocal), pp. 48–49"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-a-hard-day-s-night",
+   "file": "songs/Arrangements/A Hard Day's Night.musicxml.locked",
+   "title": "A Hard Day's Night",
+   "kind": "MusicXML",
+   "sha1": "4b593d194ce39d249eec0c3d1559a0b436d18332",
+   "addedAt": "2026-12-04T14:39:50Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 75,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "A Hard Day's Night",
+    "lead": "A Hard Day's Night, the sung line of the sheet written straight through in C in the record's order: the verses, the 'When I'm home' middle twice, and the coda. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon and Paul McCartney"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to C5 (D4 to D5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 55"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-i-want-to-hold-your-hand",
+   "file": "songs/Arrangements/I Want to Hold Your Hand.musicxml.locked",
+   "title": "I Want to Hold Your Hand",
+   "kind": "MusicXML",
+   "sha1": "7f08cd2043b8d26afcee128340997bdd3c0b724f",
+   "addedAt": "2026-12-04T14:40:50Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 75,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "I Want to Hold Your Hand",
+    "lead": "I Want to Hold Your Hand, the sung line of the sheet written straight through in C in the record's order: the verses, 'And when I touch you' twice, and the coda. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon and Paul McCartney"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert A3 to C5 (B3 to D5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), pp. 24–25"
      ]
     ]
    }

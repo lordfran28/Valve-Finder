@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-i-want-to-hold-your-hand",
+ "title": "I Want to Hold Your Hand",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T14:40:50Z",
+ "updatedAt": "2026-12-04T14:41:29.000Z",
+ "units": {
+  "count": 75,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 130,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "I Want to Hold Your Hand",
+  "lead": "I Want to Hold Your Hand, the sung line of the sheet written straight through in C in the record's order: the verses, 'And when I touch you' twice, and the coda. A long note gives its last eighth to a breath.",
+  "facts": [
+   [
+    "Song",
+    "John Lennon and Paul McCartney"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "C major concert (D major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert A3 to C5 (B3 to D5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Beatles – All Songs 1962–1974 (organ/piano/vocal), pp. 24–25"
+   ]
+  ]
+ }
+}
