@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T14:21:34Z",
+ "generatedAt": "2026-12-04T14:26:00Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -62001,6 +62001,86 @@
      [
       "Source",
       "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 144"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-for-no-one",
+   "file": "songs/Arrangements/For No One.musicxml.locked",
+   "title": "For No One",
+   "kind": "MusicXML",
+   "sha1": "692e92e72ca340c7b116b9ad5fe96a0cde402395",
+   "addedAt": "2026-12-04T14:24:12Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 53,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "For No One",
+    "lead": "For No One, the sung line of the sheet written straight through in C: the verses in pairs, each pair followed by the D minor refrain, as the book's repeats and D.S. unfold. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon and Paul McCartney"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert G4 to F5 (A4 to G5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), pp. 126–127"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-oh-darling",
+   "file": "songs/Arrangements/Oh! Darling.musicxml.locked",
+   "title": "Oh! Darling",
+   "kind": "MusicXML",
+   "sha1": "723cf542ec9bab94250698e846dca9ea57b5a4ff",
+   "addedAt": "2026-12-04T14:25:50Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 50,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Oh! Darling",
+    "lead": "Oh! Darling, the sung line of the sheet written straight through in C, in 12/8: four verses with the two bridges between them, as the book's repeats lay them out. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "John Lennon and Paul McCartney"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to F5 (D4 to G5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 251"
      ]
     ]
    }

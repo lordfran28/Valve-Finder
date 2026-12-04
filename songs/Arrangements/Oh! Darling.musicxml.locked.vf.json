@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-oh-darling",
+ "title": "Oh! Darling",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T14:25:50Z",
+ "updatedAt": "2026-12-04T14:26:00.000Z",
+ "units": {
+  "count": 50,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 60,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Oh! Darling",
+  "lead": "Oh! Darling, the sung line of the sheet written straight through in C, in 12/8: four verses with the two bridges between them, as the book's repeats lay them out. A long note gives its last eighth to a breath.",
+  "facts": [
+   [
+    "Song",
+    "John Lennon and Paul McCartney"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "C major concert (D major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert C4 to F5 (D4 to G5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 251"
+   ]
+  ]
+ }
+}
