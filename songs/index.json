@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-04T19:56:32Z",
+ "generatedAt": "2026-12-04T19:59:49Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -64096,6 +64096,88 @@
      [
       "Source",
       "Зимний сон (из реп. Алсу), piano sheet from melodyforever.ru (the one you sent)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-the-one",
+   "file": "songs/Arrangements/The One.musicxml.locked",
+   "title": "The One",
+   "kind": "MusicXML",
+   "sha1": "d5dbf3b1c39e06e428a472e22db2a7d2ea4ffd1f",
+   "addedAt": "2026-12-04T19:58:29Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 74,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "The One",
+    "lead": "The One, the sung line of the score written straight through: the verses in G, 'In the instant that you love someone' and the chorus in B♭, the piano's turn, and the chorus again; the piano's intro figure in blue. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "Elton John and Bernie Taupin"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to G5 (E4 to A5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "The One (Elton John), piano/vocal score (the one you sent)"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-lay-all-your-love-on-me",
+   "file": "songs/Arrangements/Lay All Your Love on Me.musicxml.locked",
+   "title": "Lay All Your Love on Me",
+   "kind": "MusicXML",
+   "sha1": "f935093a8fd8dfc12628efd05f02e80fd6a30f6f",
+   "addedAt": "2026-12-04T19:59:36Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 113,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "Lay All Your Love on Me",
+    "lead": "Lay All Your Love on Me, the sung line of the sheet written straight through in D minor: the organ's intro and the synth riff in blue, three verses with 'I beg of you', and the chorus after each. A long note gives its last eighth to a breath.",
+    "facts": [
+     [
+      "Song",
+      "Benny Andersson and Björn Ulvaeus"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "D minor concert (E minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to F5 (D4 to G5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "ABBA – Lay All Your Love on Me, piano/vocal sheet (the one you sent)"
      ]
     ]
    }
