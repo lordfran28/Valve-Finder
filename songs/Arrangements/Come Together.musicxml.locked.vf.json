@@ -1,0 +1,52 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-come-together",
+ "title": "Come Together",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T19:43:22Z",
+ "updatedAt": "2026-12-04T19:43:28.000Z",
+ "units": {
+  "count": 53,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 82,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Come Together",
+  "lead": "Come Together, the sung line of the sheet written straight through in C minor: the 'Here comes old flat top' opening and three verses each ending 'Come together, right now, over me', with the bass riff in blue wherever the voice rests. A long note gives its last eighth to a breath.",
+  "facts": [
+   [
+    "Song",
+    "John Lennon and Paul McCartney"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "C minor concert (D minor for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert C4 to Bb5 (D4 to C6 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Beatles – All Songs 1962–1974 (organ/piano/vocal), p. 237"
+   ]
+  ]
+ },
+ "group": "Beatles"
+}
