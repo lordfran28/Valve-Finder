@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-11-29T01:20:29Z",
+ "generatedAt": "2026-12-04T01:06:03Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -15325,6 +15325,50 @@
      [
       "Plays with",
       "The guitar track on the Fret Finder page (tvt-guitar.mp3), 4:33"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-bach-prelude-bwv-867-a-minor",
+   "file": "songs/Arrangements/Bach – Prelude, BWV 867, in A minor.musicxml.locked",
+   "title": "Bach – Prelude, BWV 867, in A minor, on the Fret Finder guitar",
+   "kind": "MusicXML",
+   "sha1": "63ae86d047549b605a229f73ec22816552fbb5c1",
+   "addedAt": "2026-12-04T01:05:18Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 24,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Bach – Prelude, BWV 867, in A minor",
+    "lead": "Bach’s top voice, the soprano of the prelude from the Well-Tempered Clavier, book one, a half step down in A minor, the key of the Fret Finder guitar page, and in his register: concert A4 to B5 (B4 to C-sharp 6 for the trumpet). It plays in that guitar track’s time, your recording’s, about 31 to the quarter, and holds where Bach holds. The two climbs, bars 4 to 6 and 16 to 17, sit high; the guitar page plays them an octave down, and the octave button here takes the whole line down if you want it there.",
+    "facts": [
+     [
+      "Piece",
+      "J. S. Bach, Prelude in B-flat minor, BWV 867, from the Well-Tempered Clavier, book one (1722)"
+     ],
+     [
+      "Line",
+      "The top voice as the edition gives it, every repeated note struck, a half step down"
+     ],
+     [
+      "Key",
+      "A minor concert (B minor for the trumpet), the key of the Fret Finder guitar"
+     ],
+     [
+      "Form",
+      "Twenty-four bars straight through"
+     ],
+     [
+      "Plays with",
+      "The guitar track on the Fret Finder page (prelude-guitar.mp3), 3:07"
+     ],
+     [
+      "Bars",
+      "Numbered as on the Fret Finder page"
      ]
     ]
    }
