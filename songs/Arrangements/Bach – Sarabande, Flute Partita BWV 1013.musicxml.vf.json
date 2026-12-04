@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-bach-sarabande-bwv-1013",
+ "title": "Bach – Sarabande, Flute Partita BWV 1013",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T01:55:50Z",
+ "updatedAt": "2026-12-04T01:55:50.000Z",
+ "units": {
+  "count": 46,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 66,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Bach – Sarabande, Flute Partita BWV 1013",
+  "lead": "The Sarabande of the Partita in A minor for flute alone, as written, a slow 3/4 that leans on the second beat. Both halves once through.",
+  "facts": [
+   [
+    "Piece",
+    "J. S. Bach, Partita in A minor for solo flute, BWV 1013, Sarabande"
+   ],
+   [
+    "Line",
+    "The flute, straight"
+   ],
+   [
+    "Key",
+    "A minor concert (B minor for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert D4 to D6 (E4 to E6 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}

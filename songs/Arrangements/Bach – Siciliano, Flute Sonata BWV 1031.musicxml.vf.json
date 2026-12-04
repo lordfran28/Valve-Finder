@@ -1,0 +1,51 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-bach-siciliano-bwv-1031",
+ "title": "Bach – Siciliano, Flute Sonata BWV 1031",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T01:55:39Z",
+ "updatedAt": "2026-12-04T01:55:39.000Z",
+ "units": {
+  "count": 33,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 46,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Bach – Siciliano, Flute Sonata BWV 1031",
+  "lead": "The Siciliano from the E-flat flute sonata, the flute line as written, in G minor, 6/8.",
+  "facts": [
+   [
+    "Piece",
+    "J. S. Bach (attributed), Sonata in E-flat for flute and harpsichord, BWV 1031, second movement (Siciliano)"
+   ],
+   [
+    "Line",
+    "The flute, straight"
+   ],
+   [
+    "Key",
+    "G minor concert (A minor for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert D4 to D6 (E4 to E6 for the trumpet)"
+   ],
+   [
+    "Source",
+    "The Mutopia Project edition, public domain"
+   ]
+  ]
+ }
+}
