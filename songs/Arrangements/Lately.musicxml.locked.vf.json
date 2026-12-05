@@ -1,0 +1,52 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-lately",
+ "title": "Lately",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-05T05:08:03Z",
+ "updatedAt": "2026-12-05T05:08:03.000Z",
+ "units": {
+  "count": 100,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 66,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Lately",
+  "lead": "Lead sheet read note for note from the engraved score: the top line of the arrangement, which carries the tune.",
+  "facts": [
+   [
+    "Song",
+    "Stevie Wonder (1980)"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "G♭ major concert (A♭ major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert Gb3 to Ab5 (Ab3 to Bb5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "Engraved score (vector PDF), melody read note for note from the top voice"
+   ]
+  ]
+ },
+ "group": "Modern popular"
+}
