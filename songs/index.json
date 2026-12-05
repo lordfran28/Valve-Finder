@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-05T03:35:10Z",
+ "generatedAt": "2026-12-05T03:38:06Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -64515,12 +64515,12 @@
    "file": "songs/Arrangements/Sacrifice.musicxml.locked",
    "title": "Sacrifice",
    "kind": "MusicXML",
-   "sha1": "cc70fc8db499bf24b70c49019cca0b289786cbd4",
+   "sha1": "2d5f854671f03dd6498ba9f257e706d68dea3c2b",
    "addedAt": "2026-12-05T01:58:20Z",
    "locked": true,
    "category": "arrangements",
    "units": {
-    "count": 67,
+    "count": 69,
     "unit": "Bar"
    },
    "group": "Modern popular",
@@ -64542,11 +64542,11 @@
      ],
      [
       "Range",
-      "concert Db4 to Gb5 (Eb4 to Ab5 for the trumpet)"
+      "concert Db4 to F5 (Eb4 to G5 for the trumpet)"
      ],
      [
       "Source",
-      "Piano/vocal sheet (D♭ major), melody from the vocal staff; the piano's opening four bars in blue"
+      "Piano/vocal sheet (D♭ major), melody read from the vocal staff; the piano's opening four bars in blue"
      ]
     ]
    }
