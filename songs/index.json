@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-05T01:55:08Z",
+ "generatedAt": "2026-12-05T02:01:41Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -64506,6 +64506,88 @@
      [
       "Source",
       "Piano/vocal transcription of the Honky Château recording (F major, swung sixteenths); the vocal staff is written an octave high, so the melody here is at the pitch it sounds, with the piano's opening four bars in blue"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-sacrifice",
+   "file": "songs/Arrangements/Sacrifice.musicxml.locked",
+   "title": "Sacrifice",
+   "kind": "MusicXML",
+   "sha1": "cc70fc8db499bf24b70c49019cca0b289786cbd4",
+   "addedAt": "2026-12-05T01:58:20Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 67,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "Sacrifice",
+    "lead": "Lead sheet of Elton John's record: the verse, the 'and it's no sacrifice' chorus, and round again.",
+    "facts": [
+     [
+      "Song",
+      "Elton John and Bernie Taupin (1989)"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "D♭ major concert (E♭ major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Db4 to Gb5 (Eb4 to Ab5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet (D♭ major), melody from the vocal staff; the piano's opening four bars in blue"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-don-t-go-breaking-my-heart",
+   "file": "songs/Arrangements/Don't Go Breaking My Heart.musicxml.locked",
+   "title": "Don't Go Breaking My Heart",
+   "kind": "MusicXML",
+   "sha1": "eb724e1035992b7cb7868b31994177f2091a1320",
+   "addedAt": "2026-12-05T02:01:35Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 67,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "Don't Go Breaking My Heart",
+    "lead": "Lead sheet of the Elton John and Kiki Dee record: verse, refrain and the 'nobody knows it' chorus, round twice.",
+    "facts": [
+     [
+      "Song",
+      "Elton John and Bernie Taupin, as Ann Orson and Carte Blanche (1976)"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert F4 to F5 (G4 to G5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet (F major); the duet written as one line, the high phrases his and the lower ones hers, with the piano's opening bars in blue"
      ]
     ]
    }
