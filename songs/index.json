@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-05T05:08:30Z",
+ "generatedAt": "2026-12-05T05:14:45Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -64953,6 +64953,47 @@
      [
       "Range",
       "concert Gb3 to Ab5 (Ab3 to Bb5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Engraved score (vector PDF), melody read note for note from the top voice"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-faur-nocturne-no-6-op-63",
+   "file": "songs/Arrangements/Fauré – Nocturne No. 6, Op. 63.musicxml.locked",
+   "title": "Fauré – Nocturne No. 6, Op. 63",
+   "kind": "MusicXML",
+   "sha1": "8e32f405059c51df0f20b02efa2b73e0842c3346",
+   "addedAt": "2026-12-05T05:14:44Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 270,
+    "unit": "Bar"
+   },
+   "group": "Classical melodies",
+   "details": {
+    "title": "Fauré – Nocturne No. 6, Op. 63",
+    "lead": "The top line of the piano score, read note for note from the engraved music.",
+    "facts": [
+     [
+      "Song",
+      "Gabriel Fauré (1894)"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "D♭ major concert (E♭ major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert Gb3 to Bb5 (Ab3 to C6 for the trumpet)"
      ],
      [
       "Source",
