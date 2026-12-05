@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-05T03:38:06Z",
+ "generatedAt": "2026-12-05T03:40:48Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -64597,18 +64597,18 @@
    "file": "songs/Arrangements/Someone Saved My Life Tonight.musicxml.locked",
    "title": "Someone Saved My Life Tonight",
    "kind": "MusicXML",
-   "sha1": "98964f56df62e99fd30b9eac07982941f5346a8a",
+   "sha1": "4d6138997bcb60fb26c8fba188c7eda33b194850",
    "addedAt": "2026-12-05T02:03:12Z",
    "locked": true,
    "category": "arrangements",
    "units": {
-    "count": 59,
+    "count": 47,
     "unit": "Bar"
    },
    "group": "Modern popular",
    "details": {
     "title": "Someone Saved My Life Tonight",
-    "lead": "Lead sheet of Elton John's record: the long verse and the 'someone saved my life tonight' chorus, round twice.",
+    "lead": "Lead sheet of Elton John's record: the verse and the 'someone saved my life tonight' chorus, round twice.",
     "facts": [
      [
       "Song",
@@ -64624,11 +64624,11 @@
      ],
      [
       "Range",
-      "concert G4 to G5 (A4 to A5 for the trumpet)"
+      "concert E4 to G5 (F#4 to A5 for the trumpet)"
      ],
      [
       "Source",
-      "Piano/vocal sheet (G major), melody from the vocal staff; the piano's opening bars in blue"
+      "Piano/vocal sheet (G major), melody read from the vocal staff; the piano's opening bars in blue"
      ]
     ]
    }
