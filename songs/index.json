@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-05T01:42:40Z",
+ "generatedAt": "2026-12-05T01:49:51Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -64342,6 +64342,88 @@
      [
       "Source",
       "Piano/vocal sheet (E major), melody from the vocal staff; the piano's opening figure in blue"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-love-so-right",
+   "file": "songs/Arrangements/Love So Right.musicxml.locked",
+   "title": "Love So Right",
+   "kind": "MusicXML",
+   "sha1": "211df03bf7dfba435153149f9b9222b5cfe2b88c",
+   "addedAt": "2026-12-05T01:47:12Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 71,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "Love So Right",
+    "lead": "Lead sheet of the Bee Gees record: two verses with the chorus after each, the bridge, and the chorus to the fade.",
+    "facts": [
+     [
+      "Song",
+      "Barry, Robin and Maurice Gibb (Bee Gees, 1976)"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "E major concert (F♯ major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert E4 to C#5 (F#4 to D#5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet (E major), melody from the vocal staff; the piano's opening figure in blue"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-love-you-inside-out",
+   "file": "songs/Arrangements/Love You Inside Out.musicxml.locked",
+   "title": "Love You Inside Out",
+   "kind": "MusicXML",
+   "sha1": "3f7e380d044c1eed8d66f824af542fb59b0e1233",
+   "addedAt": "2026-12-05T01:49:44Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 61,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "Love You Inside Out",
+    "lead": "Lead sheet of the Bee Gees record: the verse over the Em9 vamp, the pre-chorus, the chorus, and round again to the fade.",
+    "facts": [
+     [
+      "Song",
+      "Barry, Robin and Maurice Gibb (Bee Gees, 1979)"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "D major concert (E major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert B3 to C5 (C#4 to D5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet (D major, over the Em9 vamp), melody from the vocal staff; the keyboard's figure in blue"
      ]
     ]
    }
