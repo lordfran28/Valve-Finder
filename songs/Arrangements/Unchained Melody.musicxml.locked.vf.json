@@ -1,0 +1,52 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-unchained-melody",
+ "title": "Unchained Melody",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-05T07:11:54Z",
+ "updatedAt": "2026-12-05T07:11:54.000Z",
+ "units": {
+  "count": 43,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 64,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Unchained Melody",
+  "lead": "Alex North's 1955 theme, the sung line straight through in G: the long rising phrases of the verse, the quarter-note triplets that carry the middle, and the held G at the close.",
+  "facts": [
+   [
+    "Song",
+    "Alex North (1955), words by Hy Zaret"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "G major concert (A major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert A3 to D5 (B3 to E5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "Piano/vocal sheet in G (“It’s Easy To Play Love Songs”), melody read from the vocal staff"
+   ]
+  ]
+ },
+ "group": "Standards"
+}

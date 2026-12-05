@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-05T05:28:59Z",
+ "generatedAt": "2026-12-05T07:11:56Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -65039,6 +65039,88 @@
      [
       "Source",
       "Piano/vocal sheet (C major, the original 3/4 waltz), melody from the vocal staff"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-this-guy-s-in-love-with-you",
+   "file": "songs/Arrangements/This Guy's in Love with You.musicxml.locked",
+   "title": "This Guy's in Love with You",
+   "kind": "MusicXML",
+   "sha1": "92f0e50d844c14feffa6b65a34b316b295003370",
+   "addedAt": "2026-12-05T06:06:33Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 42,
+    "unit": "Bar"
+   },
+   "group": "Standards",
+   "details": {
+    "title": "This Guy's in Love with You",
+    "lead": "Bacharach's 1968 ballad, the sung line straight through in E♭: the opening phrase on one repeated note, the octave drop that answers it, the chromatic climb under the second strain, both verses with their first and second endings, and the slower close.",
+    "facts": [
+     [
+      "Song",
+      "Burt Bacharach (1968), words by Hal David"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "E♭ major concert (F major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to G5 (D4 to A5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet in E♭ (“It’s Easy To Play Love Songs”), melody read from the vocal staff"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-unchained-melody",
+   "file": "songs/Arrangements/Unchained Melody.musicxml.locked",
+   "title": "Unchained Melody",
+   "kind": "MusicXML",
+   "sha1": "15e1c5864573b703b0f8b75c2efcf1f047e309e7",
+   "addedAt": "2026-12-05T07:11:54Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 43,
+    "unit": "Bar"
+   },
+   "group": "Standards",
+   "details": {
+    "title": "Unchained Melody",
+    "lead": "Alex North's 1955 theme, the sung line straight through in G: the long rising phrases of the verse, the quarter-note triplets that carry the middle, and the held G at the close.",
+    "facts": [
+     [
+      "Song",
+      "Alex North (1955), words by Hy Zaret"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert A3 to D5 (B3 to E5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet in G (“It’s Easy To Play Love Songs”), melody read from the vocal staff"
      ]
     ]
    }
