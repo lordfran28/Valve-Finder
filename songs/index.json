@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-05T07:11:56Z",
+ "generatedAt": "2026-12-05T20:25:56Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -65117,6 +65117,47 @@
      [
       "Range",
       "concert A3 to D5 (B3 to E5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet in G (“It’s Easy To Play Love Songs”), melody read from the vocal staff"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-words",
+   "file": "songs/Arrangements/Words.musicxml.locked",
+   "title": "Words",
+   "kind": "MusicXML",
+   "sha1": "0f4bcbdce91571db492abe292baaa4b01560f8d5",
+   "addedAt": "2026-12-05T20:23:04Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 40,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "Words",
+    "lead": "The Bee Gees' 1968 ballad, the sung line straight through in G: the falling phrase that opens it, the same shape carried up to D with its flattened colour notes, and the three closing turns that settle on G.",
+    "facts": [
+     [
+      "Song",
+      "Barry, Robin and Maurice Gibb (1968)"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert D4 to D#5 (E4 to F5 for the trumpet)"
      ],
      [
       "Source",
