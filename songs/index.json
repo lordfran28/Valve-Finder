@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-05T02:01:41Z",
+ "generatedAt": "2026-12-05T02:04:41Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -64588,6 +64588,88 @@
      [
       "Source",
       "Piano/vocal sheet (F major); the duet written as one line, the high phrases his and the lower ones hers, with the piano's opening bars in blue"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-someone-saved-my-life-tonight",
+   "file": "songs/Arrangements/Someone Saved My Life Tonight.musicxml.locked",
+   "title": "Someone Saved My Life Tonight",
+   "kind": "MusicXML",
+   "sha1": "98964f56df62e99fd30b9eac07982941f5346a8a",
+   "addedAt": "2026-12-05T02:03:12Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 59,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "Someone Saved My Life Tonight",
+    "lead": "Lead sheet of Elton John's record: the long verse and the 'someone saved my life tonight' chorus, round twice.",
+    "facts": [
+     [
+      "Song",
+      "Elton John and Bernie Taupin (1975)"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert G4 to G5 (A4 to A5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet (G major), melody from the vocal staff; the piano's opening bars in blue"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-philadelphia-freedom",
+   "file": "songs/Arrangements/Philadelphia Freedom.musicxml.locked",
+   "title": "Philadelphia Freedom",
+   "kind": "MusicXML",
+   "sha1": "4c123a26e29681a4724ca5e020409adf3c117d15",
+   "addedAt": "2026-12-05T02:04:36Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 51,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "Philadelphia Freedom",
+    "lead": "Lead sheet of Elton John's record: the low bluesy verse and the 'Philadelphia freedom' chorus, round twice.",
+    "facts": [
+     [
+      "Song",
+      "Elton John and Bernie Taupin (1975)"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "F major concert (G major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to Eb5 (D4 to F5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet (F major), melody from the vocal staff; the piano's opening bars in blue"
      ]
     ]
    }
