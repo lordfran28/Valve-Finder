@@ -1,0 +1,52 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-waterloo",
+ "title": "Waterloo",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T20:04:38Z",
+ "updatedAt": "2026-12-04T20:04:38.000Z",
+ "units": {
+  "count": 106,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 144,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Waterloo",
+  "lead": "Lead sheet of the ABBA record: verse, chorus, verse, chorus, bridge, chorus and the repeated coda, as sung.",
+  "facts": [
+   [
+    "Song",
+    "Benny Andersson, Björn Ulvaeus, Stig Anderson (ABBA, 1974)"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "D major concert (E major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert B3 to D5 (C#4 to E5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "Piano/vocal sheet (D major), melody from the vocal staff, written out in record order"
+   ]
+  ]
+ },
+ "group": "Modern popular"
+}
