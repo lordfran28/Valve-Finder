@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-05T05:14:45Z",
+ "generatedAt": "2026-12-05T05:28:59Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -64998,6 +64998,47 @@
      [
       "Source",
       "Engraved score (vector PDF), melody read note for note from the top voice"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-fly-me-to-the-moon-in-other-words",
+   "file": "songs/Arrangements/Fly Me to the Moon (In Other Words).musicxml.locked",
+   "title": "Fly Me to the Moon (In Other Words)",
+   "kind": "MusicXML",
+   "sha1": "5cf76b0eebfd0761755f2740ef3ad522213d3aeb",
+   "addedAt": "2026-12-05T05:28:46Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "group": "Standards",
+   "details": {
+    "title": "Fly Me to the Moon (In Other Words)",
+    "lead": "Lead sheet of Bart Howard's waltz as Sinatra sang it, straight through.",
+    "facts": [
+     [
+      "Song",
+      "Bart Howard (1954)"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "C major concert (D major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert C4 to F5 (D4 to G5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet (C major, the original 3/4 waltz), melody from the vocal staff"
      ]
     ]
    }
