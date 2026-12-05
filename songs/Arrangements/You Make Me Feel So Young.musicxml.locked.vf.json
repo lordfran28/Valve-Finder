@@ -1,1 +1,52 @@
-{"app": "Valve Finder", "version": 2, "id": "arr-you-make-me-feel-so-young", "title": "You Make Me Feel So Young", "category": "arrangements", "kind": "MusicXML", "addedAt": "2026-12-04T02:22:21Z", "updatedAt": "2026-12-04T02:22:21.000Z", "units": {"count": 40, "unit": "Bar"}, "settings": {"part": 0, "pitch": "auto", "oct": "0", "tempo": 120, "repeats": true, "join": false, "alts": false}, "notes": null, "timing": null, "details": {"title": "You Make Me Feel So Young", "lead": "You Make Me Feel So Young, the tune as the lead sheet has it, in B♭ major, for the trumpet to read straight through: concert Db4 to F5 (Eb4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase.", "facts": [["Song", "Josef Myrow, words by Mack Gordon"], ["Line", "The melody of the lead sheet, straight"], ["Key", "B♭ major concert (C major for the trumpet)"], ["Tempo", "Jazz"], ["Bars", "40, as written, both endings in turn"]]}, "group": "Standards"}
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-you-make-me-feel-so-young",
+ "title": "You Make Me Feel So Young",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-04T02:22:21Z",
+ "updatedAt": "2026-12-05T21:03:23.000Z",
+ "units": {
+  "count": 61,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 132,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "You Make Me Feel So Young",
+  "lead": "The 1946 Myrow and Gordon standard in B♭, the tune straight through as the saxophone takes it: the lilting verse, the chromatic turns that lift each phrase, and the quarter-note triplets through the last chorus.",
+  "facts": [
+   [
+    "Song",
+    "Josef Myrow (1946), words by Mack Gordon"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "B♭ major concert (C major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert Db4 to F5 (D#4 to G5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "Tenor saxophone and piano arrangement in B♭, melody read from the saxophone staff"
+   ]
+  ]
+ },
+ "group": "Standards"
+}
