@@ -157,6 +157,12 @@ button.addlink{border:0;background-color:transparent;margin:0}
 .cat[aria-pressed="true"]{color:var(--brass);opacity:1;background-size:100% 1px}
 .cat .n{font:400 .88rem/1 var(--body);color:var(--muted);font-variant-numeric:lining-nums}
 @media (max-width:520px){.cat .n{display:none}}
+.sortwrap{display:flex;align-items:baseline;gap:0 18px;flex-wrap:wrap;margin:7px 0 0}
+.srt{border:0;padding:2px 0 3px;background:linear-gradient(currentColor,currentColor) left bottom/0 1px no-repeat;
+  cursor:pointer;color:var(--muted);font:400 .95rem/1.2 var(--body);opacity:.75;-webkit-tap-highlight-color:transparent;
+  transition:opacity .4s ease,background-size .4s ease,color .4s ease}
+.srt:hover{opacity:1}
+.srt[aria-pressed="true"]{color:var(--brass);opacity:1;background-size:100% 1px}
 @media (min-width:1180px){
   .shelf{display:grid;grid-template-columns:11rem minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:24px;row-gap:12px;margin-left:calc(-11rem - 24px)}
   .shelf > #searchwrap{grid-column:2;grid-row:1}
@@ -167,7 +173,8 @@ button.addlink{border:0;background-color:transparent;margin:0}
   .cat{justify-content:space-between}
 }
 .songlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.songlist .grp{font-family:var(--display);font-size:1.2rem;color:var(--brass);margin:18px 2px 0;padding-bottom:4px;border-bottom:1px solid var(--line)}
+.songlist .grp{font-family:var(--display);font-size:1.2rem;color:var(--brass);margin:18px 2px 0;padding-bottom:4px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.songlist .grp .gn{font:400 .85rem/1 var(--body);color:var(--muted);font-variant-numeric:lining-nums}
 .songlist .grp:first-child{margin-top:4px}
 .song{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:12px 14px;color:var(--ink);text-decoration:none}
 .song:hover{border-color:var(--brass)}
@@ -360,7 +367,7 @@ input[type=text].annot.longer{font-size:.7rem;letter-spacing:-.015em}
     <p class="syncline"><span id="syncdot" class="dot" aria-hidden="true" hidden></span><span id="synctext" hidden></span></p>
     <p id="libmsg" class="error" role="alert" hidden></p>
     <div class="shelf">
-      <div id="searchwrap" class="field" hidden><label for="search" class="vh">Search the songs</label><input id="search" type="search" placeholder="Search" autocomplete="off"></div>
+      <div id="searchwrap" class="field" hidden><label for="search" class="vh">Search the songs</label><input id="search" type="search" placeholder="Search a title, or a date" autocomplete="off"><div id="sortwrap" class="sortwrap"><button type="button" class="srt" data-sort="az" aria-pressed="true">A to Z</button><button type="button" class="srt" data-sort="new" aria-pressed="false">Newest first</button></div></div>
       <nav id="cats" class="cats" aria-label="Categories" hidden></nav>
       <ul id="songlist" class="songlist"></ul>
       <p id="nomatch" class="small" hidden>No songs match that search.</p>
@@ -2045,6 +2052,56 @@ var ORDERED = {warmup: 1, arban: 1, clarke: 1};
 var ARR_GROUPS = ["Beatles", "Standards", "Lesser-known standards", "Showtunes", "Latin and bossa nova", "Modern popular", "Jazz instrumentals", "Christmas and traditional", "Classical melodies", "From the song pages", "From the records"];
 var CAT_LABEL = {}; CATS.forEach(function(c){ CAT_LABEL[c.id] = c.label; });
 var libCat = (function(){ try { var c = localStorage.getItem("vf.cat"); return CAT_LABEL[c] ? c : "all"; } catch(e){ return "all"; } })();
+var libSort = (function(){ try { return localStorage.getItem("vf.sort") === "new" ? "new" : "az"; } catch(e){ return "az"; } })();
+var MONTHS = ["january", "february", "march", "april", "may", "june",
+              "july", "august", "september", "october", "november", "december"];
+function dayLabel(iso){
+  var d = new Date(iso);
+  return isNaN(d) ? "No date" : d.toLocaleDateString(undefined, {year: "numeric", month: "long", day: "numeric"});
+}
+/* the day as this device reads it, so the heading and the grouping always agree */
+function dayKey(iso){
+  var d = new Date(iso);
+  return isNaN(d) ? "" : d.getFullYear() + "-" + ("0" + (d.getMonth() + 1)).slice(-2) + "-" + ("0" + d.getDate()).slice(-2);
+}
+/* A date typed into the search box is read as a date, not as words: "dec 6", "6 december",
+   "december 2026", "2026-12-06", "12/6/2026". Whatever is left over is still searched for
+   as text, so "dec 6 waltz" works. Nothing date-like, and the box behaves as it always did. */
+function parseDateQuery(raw){
+  var s = String(raw || "").toLowerCase().trim();
+  if (!s) return null;
+  var iso = /(^|\s)(\d{4})-(\d{1,2})-(\d{1,2})(\s|$)/.exec(s);
+  if (iso) return {y: +iso[2], m: +iso[3], d: +iso[4], rest: s.replace(iso[0], " ")};
+  var slash = /(^|\s)(\d{1,2})\/(\d{1,2})(?:\/(\d{2,4}))?(\s|$)/.exec(s);
+  if (slash){
+    var yy = slash[4] ? +slash[4] : 0;
+    if (yy && yy < 100) yy += 2000;
+    return {y: yy, m: +slash[2], d: +slash[3], rest: s.replace(slash[0], " ")};
+  }
+  var mi = -1, mtok = "";
+  s.split(/[\s,]+/).forEach(function(w){
+    if (mi >= 0 || w.length < 3) return;
+    for (var i = 0; i < 12; i++) if (MONTHS[i].indexOf(w) === 0){ mi = i; mtok = w; return; }
+  });
+  if (mi < 0) return null;
+  var rest = s.replace(new RegExp("(^|[\\s,])" + mtok + "([\\s,]|$)"), " ");
+  var day = 0, year = 0;
+  rest = rest.replace(/\b(\d{1,4})\b/g, function(all, n){
+    var v = +n;
+    if (n.length === 4 && v > 1900 && !year){ year = v; return " "; }
+    if (n.length <= 2 && v >= 1 && v <= 31 && !day){ day = v; return " "; }
+    return all;
+  });
+  return {y: year, m: mi + 1, d: day, rest: rest};
+}
+function dateHit(dq, ts){
+  if (!ts) return false;
+  var d = new Date(ts);
+  if (dq.y && d.getFullYear() !== dq.y) return false;
+  if (dq.m && d.getMonth() + 1 !== dq.m) return false;
+  if (dq.d && d.getDate() !== dq.d) return false;
+  return true;
+}
 function catOf(x){
   var c = String((x.site && x.site.category) || x.meta.category || "").toLowerCase();
   return CAT_LABEL[c] ? c : (x.old ? "classical" : "contemporary");
@@ -2084,21 +2141,38 @@ function renderLibrary(){
     if (ORDERED[x.cat]) x.key = "\uffff" + (ORDERED[x.cat] ? CATS.map(function(c){ return c.id; }).indexOf(x.cat) : 0) + ("00000" + (typeof ord === "number" ? ord : 99999)).slice(-5) + " " + x.key;
     /* Arrangements fall into groups (Beatles, Standards, Lesser-known standards…): in that category they sit under their headings, in a set order; in All they mix A to Z */
     else if (x.cat === "arrangements" && libCat === "arrangements"){ var gi = ARR_GROUPS.indexOf(x.group); x.key = "\ufffe" + ("00" + (gi < 0 ? 99 : gi)).slice(-2) + " " + x.key; }
-    else if (x.cat === "arrangements") x.group = ""; });
-  list.sort(function(a, b){ return a.key < b.key ? -1 : a.key > b.key ? 1 : 0; });
+    else if (x.cat === "arrangements") x.group = "";
+    x.ts = Date.parse(x.meta.addedAt) || 0;
+    /* newest first: the day itself is the heading, so a day's songs sit together */
+    if (libSort === "new"){ x.group = dayLabel(x.meta.addedAt); x.day = dayKey(x.meta.addedAt); } });
+  /* newest first: the days in order, and inside a day the songs A to Z */
+  if (libSort === "new") list.sort(function(a, b){
+    return (a.day < b.day ? 1 : a.day > b.day ? -1 : 0) || (a.key < b.key ? -1 : a.key > b.key ? 1 : 0);
+  });
+  else list.sort(function(a, b){ return a.key < b.key ? -1 : a.key > b.key ? 1 : 0; });
   var cat = renderCats(list);
-  var q = sortKey($("search").value).split(" ").filter(Boolean);
+  var dq = parseDateQuery($("search").value);
+  var q = sortKey(dq ? dq.rest : $("search").value).split(" ").filter(Boolean);
   $("searchwrap").hidden = !list.length;
+  Array.prototype.forEach.call($("sortwrap").querySelectorAll("[data-sort]"), function(b){
+    b.setAttribute("aria-pressed", b.getAttribute("data-sort") === libSort);
+  });
   var shown = list.filter(function(x){
     if (cat !== "all" && x.cat !== cat) return false;
+    if (dq && !dateHit(dq, x.ts)) return false;
     var hay = x.key + " " + sortKey(String(x.meta.file || "").split("/").pop()) + " " + sortKey(CAT_LABEL[x.cat]) + " " + sortKey(x.group);
     return q.every(function(w){ return hay.indexOf(w) >= 0; });
   });
-  var owner = isOwner(), lastGroup = "";
+  var owner = isOwner(), lastGroup = "", groupN = {};
+  shown.forEach(function(x){ groupN[x.group] = (groupN[x.group] || 0) + 1; });
   $("songlist").innerHTML = shown.map(function(x){
     /* a book's sections, and the scales below the warm-ups, get a heading line */
     var head = "";
-    if (x.group !== lastGroup){ if (x.group) head = '<li class="grp" role="presentation">' + esc(x.group) + "</li>"; lastGroup = x.group; }
+    if (x.group !== lastGroup){
+      if (x.group) head = '<li class="grp" role="presentation">' + esc(x.group) +
+        (libSort === "new" ? '<span class="gn">' + groupN[x.group] + "</span>" : "") + "</li>";
+      lastGroup = x.group;
+    }
     /* a song added on a device without the key stays on that device: say so, or it looks lost on the other devices */
     var st = x.rec && !x.rec.inArchive ? (owner ? ["warn", "Not on the site yet"] : ["plain", "Only on this device"]) : owner && x.rec && x.rec.dirty ? ["busy", "Saving"] : null;
     var u = x.meta.units, bits = [];
@@ -2118,6 +2192,13 @@ function renderLibrary(){
   $("empty").hidden = list.length > 0;
   $("nomatch").hidden = !(list.length && !shown.length);
 }
+$("sortwrap").addEventListener("click", function(e){
+  var b = e.target.closest("[data-sort]"); if (!b) return;
+  libSort = b.getAttribute("data-sort") === "new" ? "new" : "az";
+  try { localStorage.setItem("vf.sort", libSort); } catch(err){}
+  renderLibrary();
+  var again = $("sortwrap").querySelector('[data-sort="' + libSort + '"]'); if (again) again.focus();
+});
 $("cats").addEventListener("click", function(e){
   var b = e.target.closest("[data-cat]"); if (!b) return;
   libCat = b.getAttribute("data-cat");
