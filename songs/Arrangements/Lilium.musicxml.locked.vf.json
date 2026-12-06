@@ -1,0 +1,52 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-lilium",
+ "title": "Lilium",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-06T09:55:35Z",
+ "updatedAt": "2026-12-06T09:55:35.000Z",
+ "units": {
+  "count": 76,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 76,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "Lilium",
+  "lead": "The opening of Elfen Lied, written like a Gregorian chant in Latin. In A, 75 bars: the same falling phrase keeps coming back, lifted a little higher each time, and the last line walks down to a held F♯. Nothing hidden — it plays straight through, with the two-beat pickup written in.",
+  "facts": [
+   [
+    "Song",
+    "Kayo Konishi and Yukio Kondo (MOKA), 2004"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "A major concert (B major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert C#4 to F#5 (D#4 to G#5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "Violin sheet arranged by Sondagger, read from the PDF bar by bar"
+   ]
+  ]
+ },
+ "group": "Modern popular"
+}
