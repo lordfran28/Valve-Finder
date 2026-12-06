@@ -17,14 +17,21 @@ def run(pdf, pages, fifths, metre=4.0, ts_first=True, dpi=300, thr=0.62, treble=
                 lo = max([e for e in edges if e <= fx] or [x['x0']])
                 hi = min([e for e in edges if e >= lx] or [2470])
                 fix = scanread.try_voices(bar, metre) or scanread.try_triplets(bar, metre)
+                mended = False
                 if fix:
-                    bar = fix
+                    bar, mended = fix, True
                 tot = sum(e['dur'] for e in bar)
                 tk = scantok.bars_to_tokens([bar], fifths)[0]
-                flag = 'OK' if abs(tot - metre) < 1e-6 else '**'
+                good = abs(tot - metre) < 1e-6
+                # a bar that only adds up after a repair is a guess: look at it
+                flag = ('~~' if mended else 'OK') if good else '**'
                 print('%3d p%-3d s%-2d %5.2f %s  %s' % (i, pg, si, tot, flag, tk))
-                out.append(dict(i=i, page=pg, staff=si, tot=tot, tok=tk, bar=bar, lo=lo, hi=hi))
+                out.append(dict(i=i, page=pg, staff=si, tot=tot, tok=tk, bar=bar, lo=lo, hi=hi,
+                                mended=mended))
                 i += 1
     bad = [b['i'] for b in out if abs(b['tot'] - metre) > 1e-6]
+    mend = [b['i'] for b in out if b.get('mended') and abs(b['tot'] - metre) < 1e-6]
     print('--- %d bars, %d need a look: %s' % (len(out), len(bad), bad))
+    if mend:
+        print('    %d mended by a guess, check them too: %s' % (len(mend), mend))
     return out

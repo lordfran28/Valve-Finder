@@ -13,6 +13,9 @@ def read_staff(r, si, tmpl, nacc, timesig=False, clef='G', metre=4.0, thr=0.62, 
                    for h in hs):
             hs.append(w)
     hs.sort(key=lambda h: h['x'])
+    # a beam is a long bar of ink and the template will sometimes match on it;
+    # a notehead's ink runs about a space and a half across, never seven
+    hs = [h for h in hs if h.get('rw', 1.4) <= 2.6]
     hs = [dict(h, step=int(round(h['step']))) for h in hs]
     lm, lx, ly = scan3.ledger_mask(nol, s, ledg, x0, None)
     hs = [h for h in hs if -12 <= h['step'] <= 4]

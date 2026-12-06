@@ -88,7 +88,7 @@ def dur(h, st, nb, dot):
     return d
 
 
-def barlines(b, s, minfrac=0.92, join=0.8):
+def barlines(b, s, minfrac=0.92, join=2.0):
     """x of every vertical that runs the staff AND reaches the staff below (or above):
     that is what tells a barline from a stem."""
     top, bot = int(s['top']), int(s['bot'])
@@ -97,7 +97,9 @@ def barlines(b, s, minfrac=0.92, join=0.8):
     for x in range(b.shape[1]):
         for a, c in col_runs(b, x, max(0, top - int(3 * s['sp'])),
                              min(b.shape[0] - 1, bot + int(3 * s['sp']))):
-            if (c - a) >= need and a <= top + 0.4 * s['sp'] and c >= bot - 0.4 * s['sp']:
+            # the top end can sit a line low where the print is thin, so allow that;
+            # what tells a barline from a stem is how far it runs past the staff
+            if (c - a) >= need and a <= top + 1.3 * s['sp'] and c >= bot - 0.4 * s['sp']:
                 if (c - bot) >= join * s['sp'] or (top - a) >= join * s['sp']:
                     xs.append(x)
                 break
