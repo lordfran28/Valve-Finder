@@ -26,7 +26,10 @@ def dname(d):
     k = str(float(d))
     if k in NOTE:
         return NOTE[k]
-    raise ValueError('odd duration %r' % d)
+    # a misread can leave a length no note has; show the nearest one so the bar
+    # still prints and can be looked at, rather than stopping the whole song
+    best = min(NOTE, key=lambda x: abs(float(x) - float(d)))
+    return NOTE[best] + '?'
 
 
 def bars_to_tokens(bars, fifths):

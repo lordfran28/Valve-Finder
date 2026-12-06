@@ -124,7 +124,7 @@ def top_step(nol, s, x, ledg=3.4, lo=-12.0, hi=4.0):
     return hs[0]['step'] if hs else None
 
 
-def lift(nol, s, hs, lm, lx, ly, ledg=3.4):
+def lift(nol, s, hs, lm, lx, ly, ledg=3.4, smax=4, smin=-12):
     """Raise a chord's note to the top of its stack.
 
     Where the tune sits on top of a chord and the upper notehead came out as a
@@ -146,7 +146,7 @@ def lift(nol, s, hs, lm, lx, ly, ledg=3.4):
                 if not stm['up'] and c['y'] > stm['y1'] - 1.2 * sp:
                     continue
             st = int(round(c['step']))
-            if st <= h['step'] or st > 4 or st < -12:
+            if st <= h['step'] or st > smax or st < smin:
                 continue
             if st - h['step'] > 12:           # too far: another voice, not a chord
                 continue
@@ -158,3 +158,10 @@ def lift(nol, s, hs, lm, lx, ly, ledg=3.4):
             break
         out.append(best)
     return out
+
+
+def on_beam(nol, s, h, ledg=3.4, lim=2.6):
+    """True where the ink at a candidate notehead runs wide across its whole
+    height: a beam the template matched on, not a head with a tie through it."""
+    band, raw, y0 = _band(nol, s, ledg)
+    return _wide(raw, h['x'], h['y'] - y0, s['sp'], lim)

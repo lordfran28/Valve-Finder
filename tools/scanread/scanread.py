@@ -14,15 +14,16 @@ def read_staff(r, si, tmpl, nacc, timesig=False, clef='G', metre=4.0, thr=0.62, 
             hs.append(w)
     hs.sort(key=lambda h: h['x'])
     # a beam is a long bar of ink and the template will sometimes match on it;
-    # a notehead's ink runs about a space and a half across, never seven
-    hs = [h for h in hs if h.get('rw', 1.4) <= 2.6]
+    # a notehead's ink runs about a space and a half across, never seven. A tie
+    # or slur through a head makes one row run wide too, so ask its whole height.
+    hs = [h for h in hs if h.get('rw', 1.4) <= 2.6 or not chordtop.on_beam(nol, s, h, ledg)]
     hs = [dict(h, step=int(round(h['step']))) for h in hs]
     lm, lx, ly = scan3.ledger_mask(nol, s, ledg, x0, None)
     hs = [h for h in hs if smin <= h['step'] <= smax]
     hs = [h for h in hs if not scan3.needs_ledger(h['step'])
           or scan3.has_ledger(lm, lx, ly, s['sp'], h['x'], h['y'])]
     hs, grace = scan5.drop_graces(hs, s['sp'])
-    hs = chordtop.lift(nol, s, hs, lm, lx, ly, ledg)
+    hs = chordtop.lift(nol, s, hs, lm, lx, ly, ledg, smax, smin)
     cs = scan5.comps(nol, s, ledg)
     tie = scan5.ties(nol, s, hs, ledg)
     acc = scan5.accidentals(nol, s, hs, ledg)
