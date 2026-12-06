@@ -74,8 +74,30 @@ def show(res, metre=4.0, label=''):
     return ok
 
 
-def page(pdf, pageno, treble, nacc, timesig_on=(), dpi=300, metre=4.0, thr=0.62, ledg=3.4, smax=4, smin=-12):
-    r = scan.read_page(pdf, pageno, dpi)
+def best_ink(pdf, pageno, treble, dpi=300, thr=0.62, ledg=3.4):
+    """Pick how dark to call ink on this page. A pale scan loses half its
+    noteheads under the usual automatic threshold, so try a few and keep the one
+    that finds the most heads on the staves we are reading."""
+    best, bink = None, None
+    for ink in (None, 190, 200, 210, 220):
+        try:
+            r = scan.read_page(pdf, pageno, dpi, ink)
+        except Exception:
+            continue
+        if len(r['staves']) <= max(treble):
+            continue
+        t = scan3.page_template(r, treble)
+        n = 0
+        for si in treble:
+            hs, _ = scan3.heads(r['nol'], r['staves'][si], ledg, 100, None, thr, t)
+            n += len(hs)
+        if best is None or n > best:
+            best, bink = n, ink
+    return bink
+
+
+def page(pdf, pageno, treble, nacc, timesig_on=(), dpi=300, metre=4.0, thr=0.62, ledg=3.4, smax=4, smin=-12, ink=None):
+    r = scan.read_page(pdf, pageno, dpi, ink)
     t = scan3.page_template(r, treble)
     out = []
     for si in treble:

@@ -179,10 +179,23 @@ def pitch(step, clef='G'):
     return LET[i % 7], oc
 
 
-def read_page(pdf, pageno, dpi=300):
+def read_page(pdf, pageno, dpi=300, ink=None):
     g = page_img(pdf, pageno, dpi)
-    b = binar(g)
+    if ink is None:
+        b = binar(g)
+    else:
+        _, b = cv2.threshold(g, int(ink), 255, cv2.THRESH_BINARY_INV)
     b, ang = deskew(b)
     sts = staves(line_rows(b))
+    if not sts:
+        # a pale scan: Otsu keeps only the darkest ink and the staff lines wash
+        # out. Try a few plainer thresholds and take the first that finds staves.
+        for t in (200, 215, 230):
+            _, b2 = cv2.threshold(g, t, 255, cv2.THRESH_BINARY_INV)
+            b2, ang2 = deskew(b2)
+            s2 = staves(line_rows(b2))
+            if s2:
+                b, ang, sts = b2, ang2, s2
+                break
     nol = wipe_lines(b, sts)
     return dict(gray=g, bin=b, nol=nol, staves=sts, skew=ang)
