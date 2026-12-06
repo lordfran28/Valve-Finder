@@ -72,6 +72,35 @@ def line_rows(b, frac=0.35):
     return runs                    # [(y0,y1,peak,thick), ...] inclusive
 
 
+def mend_rows(runs, tol=0.25):
+    """Put back a staff line the profile missed.
+
+    Lyrics or a beam lying along a line can push its row below the threshold,
+    and then the staff has four lines and is thrown away. Where one gap in a
+    run of lines is twice its neighbours, insert the line that belongs there.
+    """
+    if len(runs) < 3:
+        return runs
+    cs = [(float(pk), a, c, tk) for a, c, pk, tk in runs]
+    out = [runs[0]]
+    for i in range(1, len(cs)):
+        g = cs[i][0] - cs[i - 1][0]
+        near = []
+        for j in range(max(1, i - 3), min(len(cs), i + 4)):
+            if j == i:
+                continue
+            near.append(cs[j][0] - cs[j - 1][0])
+        near = [x for x in near if 3 < x < 2.5 * g]
+        if near:
+            m = sorted(near)[len(near) // 2]
+            if 3 < m and abs(g - 2 * m) <= tol * m:
+                y = cs[i - 1][0] + g / 2.0
+                tk = max(1, int(round((cs[i - 1][3] + cs[i][3]) / 2.0)))
+                out.append((int(y), int(y), y, tk))
+        out.append(runs[i])
+    return out
+
+
 def staves(runs, tol=0.22):
     """Group the line rows into 5-line staves with near-equal spacing.
 
@@ -186,14 +215,14 @@ def read_page(pdf, pageno, dpi=300, ink=None):
     else:
         _, b = cv2.threshold(g, int(ink), 255, cv2.THRESH_BINARY_INV)
     b, ang = deskew(b)
-    sts = staves(line_rows(b))
+    sts = staves(mend_rows(line_rows(b)))
     if not sts:
         # a pale scan: Otsu keeps only the darkest ink and the staff lines wash
         # out. Try a few plainer thresholds and take the first that finds staves.
         for t in (200, 215, 230):
             _, b2 = cv2.threshold(g, t, 255, cv2.THRESH_BINARY_INV)
             b2, ang2 = deskew(b2)
-            s2 = staves(line_rows(b2))
+            s2 = staves(mend_rows(line_rows(b2)))
             if s2:
                 b, ang, sts = b2, ang2, s2
                 break
