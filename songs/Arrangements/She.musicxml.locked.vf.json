@@ -1,0 +1,52 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-she",
+ "title": "She",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-06T02:43:40Z",
+ "updatedAt": "2026-12-06T02:43:40.000Z",
+ "units": {
+  "count": 39,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 72,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "She",
+  "lead": "Aznavour's 1974 song, the sung line straight through: the verse figure turning over and over as it falls from C down to the low C, the bridge lifting into A♭ and then into D for “till the day I die”, and the coda left hanging on the word itself.",
+  "facts": [
+   [
+    "Song",
+    "Charles Aznavour and Herbert Kretzmer (1974)"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "C major concert (D major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert G3 to D#5 (A3 to F5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "Piano/vocal sheet in C (“It’s Easy To Play Love Songs”), melody read from the vocal staff and checked bar by bar against the scan"
+   ]
+  ]
+ },
+ "group": "Standards"
+}
