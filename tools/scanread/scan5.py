@@ -42,7 +42,9 @@ def music_start(nol, s, nacc=0, ledg=3.4, timesig=False, b=None):
             # beamed run would otherwise drag this to the end of the staff
             if c['x1'] > e0 + 9.5 * sp:
                 continue
-            if e - 0.2 * sp < c['x0'] < e + 1.5 * sp and c['h'] <= 3.4 * sp and c['x1'] > e:
+            # a sharp, flat or natural is narrow; anything wider is already the music
+            if (e - 0.2 * sp < c['x0'] < e + 1.5 * sp and c['h'] <= 3.4 * sp
+                    and c['w'] <= 1.4 * sp and c['x1'] > e):
                 e, moved = c['x1'], True
     def tsish(c):
         return (c['h'] > 3.0 * sp and 0.9 * sp <= c['w'] <= 2.6 * sp

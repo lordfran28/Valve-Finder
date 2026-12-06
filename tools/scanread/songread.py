@@ -2,14 +2,14 @@
 import sys, scan, scanread, scantok
 
 
-def run(pdf, pages, fifths, metre=4.0, ts_first=True, dpi=300, thr=0.62, treble=None):
+def run(pdf, pages, fifths, metre=4.0, ts_first=True, dpi=300, thr=0.62, treble=None, ledg=3.4, smax=4, smin=-12):
     out = []
     i = 0
     for k, pg in enumerate(pages):
         r = scan.read_page(pdf, pg, dpi)
         tr = treble[k] if treble else list(range(0, len(r['staves']), 2))
         ton = (tr[0],) if (k == 0 and ts_first) else ()
-        _, res = scanread.page(pdf, pg, tr, 0, ton, dpi, metre, thr)
+        _, res = scanread.page(pdf, pg, tr, 0, ton, dpi, metre, thr, ledg, smax, smin)
         for si, x in zip(tr, res):
             edges = [x['x0']] + list(x['bl']) + [2470]
             for j, bar in enumerate(x['bars']):

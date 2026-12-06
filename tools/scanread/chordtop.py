@@ -12,33 +12,78 @@ stem fills almost none. So the rows where the strip is mostly black are the
 noteheads, however their middles came out.
 """
 import numpy as np
+import cv2
 import scan, scan3
 
+_BC = {}
 
-def _wide(band, x, y, sp, lim=2.6):
-    """True where the ink at this spot runs on far wider than a notehead: a beam."""
-    yy = int(round(y))
+
+def _fill_holes(band):
+    """Close the hole in a hollow notehead, so a half or whole note reads as one
+    solid head in the upright strip the way a quarter note does."""
+    inv = (band == 0).astype('uint8')
+    n, lab = cv2.connectedComponents(inv)
+    if n <= 1:
+        return band
+    border = set(lab[0, :].tolist()) | set(lab[-1, :].tolist()) | \
+             set(lab[:, 0].tolist()) | set(lab[:, -1].tolist())
+    out = band.copy()
+    for i in range(1, n):
+        if i in border:
+            continue
+        m = (lab == i)
+        if m.sum() > 4 * band.shape[0]:   # not a notehead's hole
+            continue
+        out[m] = 255
+    return out
+
+
+def _band(nol, s, ledg):
+    k = (id(nol), s['top'], s['bot'], ledg)
+    got = _BC.get(k)
+    if got is None:
+        band, _bx0, y0 = scan3.band_of(nol, s, ledg)
+        band = scan3.wipe_ledgers(band, s['sp'])
+        band = scan3.seal(band, s['sp'], f=0.0)
+        got = (_fill_holes(band), band, y0)
+        _BC[k] = got
+    return got
+
+
+def _runw(band, x, yy):
     if not (0 <= yy < band.shape[0]):
-        return False
+        return None
     row = band[yy] > 0
     xx = int(round(x))
     if not (0 <= xx < len(row)) or not row[xx]:
-        return False
+        return None
     a = xx
     while a - 1 >= 0 and row[a - 1]:
         a -= 1
     c = xx
     while c + 1 < len(row) and row[c + 1]:
         c += 1
-    return (c - a + 1) > lim * sp
+    return c - a + 1
+
+
+def _wide(band, x, y, sp, lim=2.6):
+    """True where the ink at this spot runs on far wider than a notehead: a beam.
+
+    A tie or slur passing through a notehead is wide too, but only across a row
+    or two, so ask three rows of the head and call it a beam only if all of them
+    run wide."""
+    got = []
+    for dy in (-0.35 * sp, 0.0, 0.35 * sp):
+        w = _runw(band, x, int(round(y + dy)))
+        if w is not None:
+            got.append(w > lim * sp)
+    return bool(got) and all(got)
 
 
 def strip_heads(nol, s, x, ledg=3.4, wfrac=0.62, minh=0.55, maxh=1.9):
     """Steps of every notehead sitting at x. Topmost first."""
     sp = s['sp']
-    band, _bx0, y0 = scan3.band_of(nol, s, ledg)
-    band = scan3.wipe_ledgers(band, sp)
-    band = scan3.seal(band, sp, f=0.0)
+    band, raw, y0 = _band(nol, s, ledg)
     half = max(2, int(round(0.80 * sp)))
     c0, c1 = max(0, int(x) - half), min(band.shape[1], int(x) + half + 1)
     if c1 - c0 < 3:
@@ -58,7 +103,7 @@ def strip_heads(nol, s, x, ledg=3.4, wfrac=0.62, minh=0.55, maxh=1.9):
         h = (j - i) / sp
         if minh <= h <= maxh:
             cy = y0 + (i + j - 1) / 2.0
-            if _wide(band, x, (i + j - 1) / 2.0, sp):
+            if _wide(raw, x, (i + j - 1) / 2.0, sp):
                 i = j
                 continue
             out.append(dict(x=x, y=cy, step=(s['top'] - cy) / (sp / 2.0), h=h))

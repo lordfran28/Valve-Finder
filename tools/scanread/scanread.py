@@ -2,7 +2,7 @@
 import numpy as np, cv2, scan, scan2, scan3, scan4, scan5, chordtop
 
 
-def read_staff(r, si, tmpl, nacc, timesig=False, clef='G', metre=4.0, thr=0.62, ledg=3.4):
+def read_staff(r, si, tmpl, nacc, timesig=False, clef='G', metre=4.0, thr=0.62, ledg=3.4, smax=4, smin=-12):
     s = r['staves'][si]
     nol, b = r['nol'], r['bin']
     x0 = scan5.music_start(nol, s, nacc, ledg, timesig, b)
@@ -18,7 +18,7 @@ def read_staff(r, si, tmpl, nacc, timesig=False, clef='G', metre=4.0, thr=0.62, 
     hs = [h for h in hs if h.get('rw', 1.4) <= 2.6]
     hs = [dict(h, step=int(round(h['step']))) for h in hs]
     lm, lx, ly = scan3.ledger_mask(nol, s, ledg, x0, None)
-    hs = [h for h in hs if -12 <= h['step'] <= 4]
+    hs = [h for h in hs if smin <= h['step'] <= smax]
     hs = [h for h in hs if not scan3.needs_ledger(h['step'])
           or scan3.has_ledger(lm, lx, ly, s['sp'], h['x'], h['y'])]
     hs, grace = scan5.drop_graces(hs, s['sp'])
@@ -73,12 +73,12 @@ def show(res, metre=4.0, label=''):
     return ok
 
 
-def page(pdf, pageno, treble, nacc, timesig_on=(), dpi=300, metre=4.0, thr=0.62):
+def page(pdf, pageno, treble, nacc, timesig_on=(), dpi=300, metre=4.0, thr=0.62, ledg=3.4, smax=4, smin=-12):
     r = scan.read_page(pdf, pageno, dpi)
     t = scan3.page_template(r, treble)
     out = []
     for si in treble:
-        res = read_staff(r, si, t, nacc, si in timesig_on, metre=metre, thr=thr)
+        res = read_staff(r, si, t, nacc, si in timesig_on, metre=metre, thr=thr, ledg=ledg, smax=smax, smin=smin)
         out.append(res)
     return r, out
 
