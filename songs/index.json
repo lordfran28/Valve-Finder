@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-05T23:59:24Z",
+ "generatedAt": "2026-12-06T00:16:03Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -65244,6 +65244,47 @@
      [
       "Source",
       "Piano/vocal sheet in C (“It’s Easy To Play Love Songs”), melody read from the vocal staff"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-just-the-two-of-us",
+   "file": "songs/Arrangements/Just the Two of Us.musicxml.locked",
+   "title": "Just the Two of Us",
+   "kind": "MusicXML",
+   "sha1": "c69e18adfd1a47f261a0f161506523471a66d20b",
+   "addedAt": "2026-12-06T00:16:02Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 36,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "Just the Two of Us",
+    "lead": "The 1980 Withers and MacDonald song, the sung line straight through in E minor: the rocking two-bar figure that opens it, the repeated-note verse, and the rise through the bridge.",
+    "facts": [
+     [
+      "Song",
+      "Ralph MacDonald, William Salter and Bill Withers (1980)"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "E minor concert (F♯ minor for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert E4 to E5 (F#4 to F#5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Piano/vocal sheet in E minor (“It’s Easy To Play Love Songs”), melody read from the vocal staff"
      ]
     ]
    }
