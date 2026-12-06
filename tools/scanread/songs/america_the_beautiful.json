@@ -1,0 +1,37 @@
+{
+ "title": "America, the Beautiful",
+ "composer": "Samuel A. Ward (1882), words by Katharine Lee Bates",
+ "fifths": 1,
+ "mode": "major",
+ "time": [
+  4,
+  4
+ ],
+ "tempo": 88,
+ "source": "Lead sheet in G, the melody read bar by bar against the page",
+ "group": "Christmas and traditional",
+ "lead": "Ward's hymn tune Materna, in G. The first half says the same phrase twice, the second time lifting to the high A instead of settling; then the second half climbs to the B and walks home. Sixteen bars with a one-beat pickup, written straight through.",
+ "sections": {
+  "0": "First half",
+  "8": "Second half"
+ },
+ "bars": [
+  "r:2 r:4 D4:4",
+  "D4:4. B3:8 B3:4 D4:4",
+  "D4:4. A3:8 A3:4 B3:4",
+  "C4:4 D4:4 E4:4 F#4:4",
+  "D4:2. D4:4",
+  "D4:4. B3:8 B3:4 D4:4",
+  "D4:4. A3:8 A3:4 A4:4",
+  "G#4:4 A4:4 B4:4 E4:4",
+  "A4:2. D4:4",
+  "B4:4. B4:8 A4:4 G4:4",
+  "G4:4. F#4:8 F#4:4 G4:4",
+  "A4:4 F#4:4 E4:4 D4:4",
+  "G4:2. G4:4",
+  "G4:4. E4:8 E4:4 G4:4",
+  "G4:4. D4:8 D4:4 D4:4",
+  "E4:4 G4:4 D4:4 A4:4",
+  "G4:2. r:4"
+ ]
+}

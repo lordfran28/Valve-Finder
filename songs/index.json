@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-06T10:04:49Z",
+ "generatedAt": "2026-12-06T11:07:12Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -65695,6 +65695,47 @@
      [
       "Source",
       "Violin sheet arranged by Sondagger, read from the PDF bar by bar"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "arr-america-the-beautiful",
+   "file": "songs/Arrangements/America, the Beautiful.musicxml.locked",
+   "title": "America, the Beautiful",
+   "kind": "MusicXML",
+   "sha1": "b291601f731500d1bdf0013431d571b45bdd714d",
+   "addedAt": "2026-12-06T11:04:20Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 17,
+    "unit": "Bar"
+   },
+   "group": "Christmas and traditional",
+   "details": {
+    "title": "America, the Beautiful",
+    "lead": "Ward's hymn tune Materna, in G. The first half says the same phrase twice, the second time lifting to the high A instead of settling; then the second half climbs to the B and walks home. Sixteen bars with a one-beat pickup, written straight through.",
+    "facts": [
+     [
+      "Song",
+      "Samuel A. Ward (1882), words by Katharine Lee Bates"
+     ],
+     [
+      "Line",
+      "The vocal line of the sheet, straight"
+     ],
+     [
+      "Key",
+      "G major concert (A major for the trumpet)"
+     ],
+     [
+      "Range",
+      "concert A3 to B4 (B3 to C#5 for the trumpet)"
+     ],
+     [
+      "Source",
+      "Lead sheet in G, the melody read bar by bar against the page"
      ]
     ]
    }

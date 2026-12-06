@@ -1,0 +1,52 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "arr-america-the-beautiful",
+ "title": "America, the Beautiful",
+ "category": "arrangements",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-06T11:04:20Z",
+ "updatedAt": "2026-12-06T11:04:20.000Z",
+ "units": {
+  "count": 17,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 88,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "timing": null,
+ "details": {
+  "title": "America, the Beautiful",
+  "lead": "Ward's hymn tune Materna, in G. The first half says the same phrase twice, the second time lifting to the high A instead of settling; then the second half climbs to the B and walks home. Sixteen bars with a one-beat pickup, written straight through.",
+  "facts": [
+   [
+    "Song",
+    "Samuel A. Ward (1882), words by Katharine Lee Bates"
+   ],
+   [
+    "Line",
+    "The vocal line of the sheet, straight"
+   ],
+   [
+    "Key",
+    "G major concert (A major for the trumpet)"
+   ],
+   [
+    "Range",
+    "concert A3 to B4 (B3 to C#5 for the trumpet)"
+   ],
+   [
+    "Source",
+    "Lead sheet in G, the melody read bar by bar against the page"
+   ]
+  ]
+ },
+ "group": "Christmas and traditional"
+}
