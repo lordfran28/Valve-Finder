@@ -280,6 +280,10 @@ def main():
             }
             if locked:
                 entry["locked"] = True
+            # a song whose page says its notes were never checked against a source: the
+            # library says so too, so an unconfirmed melody can be told from a read one
+            if side.get("checked") is False:
+                entry["unchecked"] = True
             # the library's side column groups songs by this (classical, contemporary, anthems, arrangements)
             if isinstance(side.get("category"), str) and re.fullmatch(r"[a-z][a-z-]{0,29}", side["category"]):
                 entry["category"] = side["category"]

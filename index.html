@@ -175,6 +175,7 @@ button.addlink{border:0;background-color:transparent;margin:0}
 .songlist{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
 .songlist .grp{font-family:var(--display);font-size:1.2rem;color:var(--brass);margin:18px 2px 0;padding-bottom:4px;border-bottom:1px solid var(--line);display:flex;align-items:baseline;justify-content:space-between;gap:12px}
 .songlist .grp .gn{font:400 .85rem/1 var(--body);color:var(--muted);font-variant-numeric:lining-nums}
+.song-meta .unchk{color:var(--warn,#9a5b2a);opacity:.95}
 .songlist .grp:first-child{margin-top:4px}
 .song{display:flex;align-items:center;gap:12px;background:var(--surface);border:1px solid var(--line);border-radius:3px;padding:12px 14px;color:var(--ink);text-decoration:none}
 .song:hover{border-color:var(--brass)}
@@ -2143,6 +2144,8 @@ function renderLibrary(){
     else if (x.cat === "arrangements" && libCat === "arrangements"){ var gi = ARR_GROUPS.indexOf(x.group); x.key = "\ufffe" + ("00" + (gi < 0 ? 99 : gi)).slice(-2) + " " + x.key; }
     else if (x.cat === "arrangements") x.group = "";
     x.ts = Date.parse(x.meta.addedAt) || 0;
+    /* an arrangement with no source on its page: the notes were never checked against one */
+    x.unchecked = !!(x.site && x.site.unchecked);
     /* newest first: the day itself is the heading, so a day's songs sit together */
     if (libSort === "new"){ x.group = dayLabel(x.meta.addedAt); x.day = dayKey(x.meta.addedAt); } });
   /* newest first: the days in order, and inside a day the songs A to Z */
@@ -2160,7 +2163,8 @@ function renderLibrary(){
   var shown = list.filter(function(x){
     if (cat !== "all" && x.cat !== cat) return false;
     if (dq && !dateHit(dq, x.ts)) return false;
-    var hay = x.key + " " + sortKey(String(x.meta.file || "").split("/").pop()) + " " + sortKey(CAT_LABEL[x.cat]) + " " + sortKey(x.group);
+    var hay = x.key + " " + sortKey(String(x.meta.file || "").split("/").pop()) + " " + sortKey(CAT_LABEL[x.cat]) + " " + sortKey(x.group) +
+      (x.unchecked ? " not checked unchecked" : " checked");
     return q.every(function(w){ return hay.indexOf(w) >= 0; });
   });
   var owner = isOwner(), lastGroup = "", groupN = {};
@@ -2179,6 +2183,8 @@ function renderLibrary(){
     var d = fmtDate(x.meta.addedAt); if (d) bits.push("Added " + d);
     if (u && u.count) bits.push(plural(u.count, String(u.unit).toLowerCase()));
     if (x.meta.kind) bits.push(x.meta.kind);
+    /* an arrangement that records no source: the notes have never been checked against one */
+    var unchk = x.unchecked ? ' · <span class="unchk">not checked</span>' : "";
     // only the composer's name is gold; an old piece with no composer named gets its own name gold instead
     var who = composerOf(x.title), lead = who ? 0 : x.old ? x.title.search(/, | \(|$/) : 0;
     /* "Traditional – …", "France – …": in Classical and Anthems the name before the dash reads like a composer's */
@@ -2187,7 +2193,7 @@ function renderLibrary(){
     var name = who ? '<span class="composer">' + esc(x.title.slice(0, who.length)) + '</span>' + esc(x.title.slice(who.length))
       : lead ? '<span class="lead">' + esc(x.title.slice(0, lead)) + '</span>' + esc(x.title.slice(lead)) : esc(x.title);
     return head + '<li><a class="song" href="#song-' + esc(x.meta.id) + '"><span class="song-main"><span class="song-title">' + name +
-      '</span><span class="song-meta">' + esc(bits.join(" · ")) + '</span></span>' + (st ? '<span class="status st-' + st[0] + '">' + st[1] + "</span>" : "") + "</a></li>";
+      '</span><span class="song-meta">' + esc(bits.join(" · ")) + unchk + '</span></span>' + (st ? '<span class="status st-' + st[0] + '">' + st[1] + "</span>" : "") + "</a></li>";
   }).join("");
   $("empty").hidden = list.length > 0;
   $("nomatch").hidden = !(list.length && !shown.length);
