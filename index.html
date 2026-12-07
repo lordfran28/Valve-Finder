@@ -527,6 +527,10 @@ var SLIDE = {53:1,54:1,55:1,61:1,62:1};
    on the third, and charts usually leave it off because most players lip it. It is marked here because it is
    where his own playing goes sharpest - written E4 at +25 cents, A4 next. Written E3, A3, E4, A4, C#5, A5. */
 var SLIDE1 = {52:1,57:1,64:1,69:1,73:1,81:1};
+/* The other way round: written E5, the top space, is the one note in the middle of the horn that the
+   harmonic series puts flat - about 14 cents - so it wants lifting, not pulling. His own E5 sits ten cents
+   sharp, which means he is already lifting it about a quarter semitone, and it is his deepest scoop. */
+var SHARPEN = {76:1};
 var SPELL = [["C",0],["C",1],["D",0],["D",1],["E",0],["F",0],["F",1],["G",0],["G",1],["A",0],["A",1],["B",0]];
 var SPELL_FLAT = [["C",0],["D",-1],["D",0],["E",-1],["E",0],["F",0],["G",-1],["G",0],["A",-1],["A",0],["B",-1],["B",0]];
 var PLAY_ICON = '<svg viewBox="0 0 12 12" width="11" height="11" aria-hidden="true"><path d="M3 1.8v8.4L10 6z" fill="currentColor"/></svg>';
@@ -932,11 +936,12 @@ function render(){
       /* 1-2 gets no line of its own: there are too many of them, and a mark on half the notes is a mark on
          none. It rides on the fingering label as a small arrow down, with the words in the spoken label. */
       var nudge = !!(f && !SLIDE[wm] && SLIDE1[wm] && !n.tied);
+      var lift = !!(f && SHARPEN[wm] && !n.tied);
       if (showAlt && f && ALT[wm] && ALT[wm] !== f && !n.tied) extras.push("alt " + fingLabel(ALT[wm]));
       var cls = "note" + (n.tied ? " tied" : "") + (f ? "" : " out") + (n.backing ? " backing" : "");
       if (n.backing && !n.tied) extras.push("backing");
       var dots = f ? '<span class="valves" aria-hidden="true">' + [1,2,3].map(function(k){ return '<i class="v' + (f.indexOf(String(k))>=0 ? " on" : "") + '"></i>'; }).join("") + "</span>" : "";
-      var aria = (n.backing ? "Backing line, trumpet " : "Trumpet ") + noteWords(w) + ", concert " + noteWords(cp) + ", " + lab + (nudge ? ", first slide, a nudge out" : "") + (extras.length ? ", " + extras.join(", ") : "") + (n.lyric ? ", sung " + n.lyric : "");
+      var aria = (n.backing ? "Backing line, trumpet " : "Trumpet ") + noteWords(w) + ", concert " + noteWords(cp) + ", " + lab + (nudge ? ", first slide, a nudge out" : "") + (lift ? ", flat on the horn, lift it a little" : "") + (extras.length ? ", " + extras.join(", ") : "") + (n.lyric ? ", sung " + n.lyric : "");
       var key = state.part + ":" + mIndex.get(m) + ":" + ni, ann = anns[key] || "";
       if (n.grace){
         /* a decoration (scoop, passing note, turn): a small box on top of the note it belongs to */
@@ -947,7 +952,7 @@ function render(){
       boxes.push({grace: false, t: n.t, html: '<button type="button" class="' + cls + '" data-b="' + bi + '" data-n="' + notes.length + '" aria-label="' + esc(aria) + '">' +
         '<span class="concert">' + esc(cp.step + accSym(cp.alter) + cp.octave) + '</span>' +
         '<span class="name">' + esc(w.step) + (w.alter ? '<span class="acc">' + accSym(w.alter) + "</span>" : "") + '<span class="oct">' + w.octave + "</span></span>" +
-        dots + '<span class="fing"' + (nudge ? ' title="1-2 is built sharp: nudge the first slide out"' : '') + '>' + esc(lab) + (nudge ? '<i class="nudge" aria-hidden="true">↓</i>' : "") + "</span>" +
+        dots + '<span class="fing"' + (nudge ? ' title="1-2 is built sharp: nudge the first slide out"' : lift ? ' title="This E is about 14 cents flat on the horn: lift it, but only a little"' : '') + '>' + esc(lab) + (nudge ? '<i class="nudge" aria-hidden="true">↓</i>' : lift ? '<i class="nudge" aria-hidden="true">↑</i>' : "") + "</span>" +
         (extras.length ? '<span class="extra">' + esc(extras.join(" · ")) + "</span>" : "") +
         (n.lyric ? '<span class="lyr">' + esc(n.lyric) + "</span>" : "") + "</button>" +
         '<input class="annot' + annClass(ann) + '" title="' + esc(ann) + '" type="text" list="techniques" maxlength="60" autocomplete="off" spellcheck="false" enterkeyhint="done" data-key="' + key + '" value="' + esc(ann) + '" aria-label="How to play ' + esc(noteWords(w)) + '"' + (locked ? " readonly" : "") + ">"});
