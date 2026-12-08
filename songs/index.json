@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-08T02:03:46Z",
+ "generatedAt": "2026-12-08T02:07:03Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71665,18 +71665,6 @@
    }
   },
   {
-   "id": "mxe21m1vysv8a",
-   "file": "songs/Im Chang 2.mid",
-   "title": "Im Chang 2",
-   "kind": "MIDI",
-   "sha1": "86efb7afb0c198fd67884eaf8a392f574dba01e3",
-   "addedAt": "2026-12-08T02:03:08Z",
-   "units": {
-    "count": 59,
-    "unit": "Phrase"
-   }
-  },
-  {
    "id": "mxe21m26k11gd",
    "file": "songs/Im Chang 3.mid",
    "title": "Im Chang 3",
@@ -71723,6 +71711,15 @@
     "count": 58,
     "unit": "Phrase"
    }
+  },
+  {
+   "id": "removed-86efb7afb0c1",
+   "file": "songs/Im Chang 2.mid",
+   "title": "",
+   "kind": "MIDI",
+   "sha1": "86efb7afb0c198fd67884eaf8a392f574dba01e3",
+   "addedAt": "2026-12-08T02:06:40Z",
+   "removed": true
   },
   {
    "id": "removed-fcdc0bd880dc",
@@ -72644,6 +72641,16 @@
   }
  ],
  "removed": [
+  {
+   "file": "songs/Im Chang 2.mid",
+   "sha1": "86efb7afb0c198fd67884eaf8a392f574dba01e3",
+   "at": "2026-12-08T02:06:40Z"
+  },
+  {
+   "file": "songs/Im Chang 2 2.mid",
+   "sha1": "86efb7afb0c198fd67884eaf8a392f574dba01e3",
+   "at": "2026-12-08T02:05:03Z"
+  },
   {
    "file": "songs/Can't Get Started, Back Up Trumpet Rod S.mid",
    "sha1": "fcdc0bd880dc3404f5c6a576365ff49db8fe1f17",
