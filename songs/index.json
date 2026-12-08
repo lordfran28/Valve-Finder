@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-08T05:48:54Z",
+ "generatedAt": "2026-12-08T08:37:09Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -70286,11 +70286,11 @@
      ],
      [
       "Key",
-      "F major concert (G major for the trumpet)"
+      "F major, concert"
      ],
      [
       "Range",
-      "concert A3 to F5 (B3 to G5 for the trumpet)"
+      "A3 to F5, concert"
      ],
      [
       "Tempo",
@@ -71694,6 +71694,55 @@
    "units": {
     "count": 66,
     "unit": "Phrase"
+   }
+  },
+  {
+   "id": "arr-god-only-knows",
+   "file": "songs/Arrangements/God Only Knows.musicxml.locked",
+   "title": "God Only Knows",
+   "kind": "MusicXML",
+   "sha1": "b04d0b35a31cb6c32cdd57bd351747da6284d958",
+   "addedAt": "2026-12-08T08:36:26Z",
+   "locked": true,
+   "category": "arrangements",
+   "units": {
+    "count": 47,
+    "unit": "Bar"
+   },
+   "group": "Modern popular",
+   "details": {
+    "title": "God Only Knows",
+    "lead": "The published trumpet part, written out straight: two verses, the bridge, the third verse and the ending, in B♭, the key of the guitar arrangement on Fret Finder.",
+    "facts": [
+     [
+      "Song",
+      "Brian Wilson and Tony Asher (1966)"
+     ],
+     [
+      "Line",
+      "The melody, from the published trumpet part"
+     ],
+     [
+      "Key",
+      "B♭ major, concert; the bridge in E♭"
+     ],
+     [
+      "Range",
+      "B♭3 to E♭5, concert"
+     ],
+     [
+      "Tempo",
+      "112, eighths swung, as the part asks"
+     ],
+     [
+      "Changed",
+      "One note: the last of the third line of every verse is G♭ as on the record (the C natural of the record's E), where the part has G"
+     ],
+     [
+      "Source",
+      "Hal Leonard's trumpet part for the song, checked against the 1966 tracking date and the record's melody"
+     ]
+    ]
    }
   },
   {
