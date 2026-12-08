@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-08T08:37:09Z",
+ "generatedAt": "2026-12-08T09:47:02Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -7210,10 +7210,9 @@
    "file": "songs/Arrangements/Till There Was You.musicxml.locked",
    "title": "Till There Was You, after Rod Stewart",
    "kind": "MusicXML",
-   "sha1": "e27a3d50578de521d736c2737090887bfc693343",
+   "sha1": "63c357ff3181040cb5cd9d5e3f23dc7a68652482",
    "addedAt": "2026-11-20T21:26:53Z",
    "locked": true,
-   "unchecked": true,
    "category": "arrangements",
    "units": {
     "count": 66,
@@ -7222,7 +7221,7 @@
    "group": "From the song pages",
    "details": {
     "title": "Till There Was You",
-    "lead": "Till There Was You for trumpet in C (D for the trumpet), concert B3 to E5, about 92, set on the bars of the Fret Finder guitar arrangement, which follows Rod Stewart’s record four semitones lower. The line is the song’s own melody from the lead sheet, set where Rod sings it: the intro plays the A’s last four bars, then three A’s and the bridge, a varied A where the record has no voice, the bridge again, and the last A with its high notes. A short closing line goes over the last chord. Going into the bridge the line takes B♭, the note of Rod’s C7. This replaces the earlier version, which followed his voice from the recording. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "Till There Was You as Rod Stewart sings it on his record, four half steps lower, in C, played straight: his scoops, falls and the notes he bends left out. Bar for bar with the Fret Finder page and its tracks (about 92). The intro and the instrumental are the tune as the record's guitar plays it there. A short closing line, ours, goes over the last chord.",
     "facts": [
      [
       "Song",
@@ -7230,27 +7229,31 @@
      ],
      [
       "Line",
-      "Written from memory, not read from a sheet"
+      "Rod Stewart's vocal line, straight; the intro and the instrumental from the record's guitar"
      ],
      [
       "Key",
-      "C major concert (D for the trumpet), four semitones under Rod Stewart’s E"
+      "C major concert (D for the trumpet), four half steps under Rod's E"
+     ],
+     [
+      "Range",
+      "B3 to D5, concert"
      ],
      [
       "Form",
-      "Intro (the A’s last four bars), A, A, bridge, A, A varied, bridge, A, ending"
+      "Intro, A, A, bridge, A, instrumental A, bridge, A, ending: 66 bars"
      ],
      [
       "Plays with",
-      "The guitar track on the Fret Finder page (ttwy-guitar.mp3), 2:56"
+      "The guitar tracks on the Fret Finder page, bar for bar"
      ],
      [
-      "Bars",
-      "Bar for bar with the Fret Finder page"
+      "Changed",
+      "The pickups into the second, third and last A are the tune's E and F; Rod sings them A and G. In the second bridge the long note is G, as he sings it there; in the first it is D."
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "The vocal and guitar stems of Rod Stewart's record you sent, read note by note and checked against the singing"
      ]
     ]
    }
