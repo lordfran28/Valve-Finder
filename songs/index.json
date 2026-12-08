@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-08T02:09:37Z",
+ "generatedAt": "2026-12-08T05:48:54Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -70263,18 +70263,18 @@
    "file": "songs/Arrangements/Blue Eyes.musicxml.locked",
    "title": "Blue Eyes",
    "kind": "MusicXML",
-   "sha1": "d7468b91a0332bcc084286cd5995540d8712c1bf",
+   "sha1": "ff05bff1e07bcbf5f3a9157055d7025801a0c825",
    "addedAt": "2026-12-05T01:53:12Z",
    "locked": true,
    "category": "arrangements",
    "units": {
-    "count": 44,
+    "count": 58,
     "unit": "Bar"
    },
    "group": "Modern popular",
    "details": {
     "title": "Blue Eyes",
-    "lead": "Lead sheet of Elton John's record: the low verse, the high 'blue eyes holding back the tears' bridge, and the coda.",
+    "lead": "Elton John's line as he sings it on the 1982 record, bar for bar with the record: the two verses, each sung twice through, the bridge after each, the bridge once more, and the last falling phrase.",
     "facts": [
      [
       "Song",
@@ -70282,7 +70282,7 @@
      ],
      [
       "Line",
-      "The vocal line of the sheet, straight"
+      "The vocal line of the record, straight"
      ],
      [
       "Key",
@@ -70290,11 +70290,19 @@
      ],
      [
       "Range",
-      "concert Bb3 to F5 (C4 to G5 for the trumpet)"
+      "concert A3 to F5 (B3 to G5 for the trumpet)"
+     ],
+     [
+      "Tempo",
+      "The record's: 71 beats a minute, three eighths to the beat"
+     ],
+     [
+      "Bars",
+      "58, the record's own: a short bar to start and a short bar in the break before the second verse"
      ],
      [
       "Source",
-      "Piano/vocal sheet (F major, written in common time with triplets throughout; set here in 12/8)"
+      "The record's isolated vocal, read note by note and checked against the singing"
      ]
     ]
    }
