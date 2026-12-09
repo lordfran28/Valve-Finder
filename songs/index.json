@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T03:31:13Z",
+ "generatedAt": "2026-12-09T03:43:14Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71956,6 +71956,62 @@
      [
       "Form",
       "Intro, verse, chorus, the band, verse, chorus, bridge, last chorus twice, ending: 77 bars"
+     ],
+     [
+      "Plays with",
+      "Lim Chang Jung's record, bar for bar (the timing is his record's)"
+     ],
+     [
+      "Source",
+      "The voice taken out of the record you sent, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-hwahae",
+   "file": "songs/Exp/Hwahae.musicxml.locked",
+   "title": "04 화해, after Lim Chang Jung",
+   "kind": "MusicXML",
+   "sha1": "a5bc9e8700440d1d4aacd22d9e53771c9102baff",
+   "addedAt": "2026-12-09T03:42:28Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 61,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "04 화해",
+    "lead": "화해 as Lim Chang Jung sings it on his album I'M (2016), in D-flat major, played straight and slurred phrase by phrase. He sings the verses low, down to A-flat 2, so the trumpet takes the verses an octave up; the choruses stay where he sings them. Every sung syllable is there; his scoops, slides and sobs are left out, and where his voice wavers between B-flat and B on a held B-flat the part keeps the B-flat. The C-flats and the D natural in the verse are his, over the band's C-flat and B-flat chords that lead back into the next line.",
+    "facts": [
+     [
+      "Song",
+      "Lim Chang Jung, from his album I'M (2016)"
+     ],
+     [
+      "Line",
+      "Lim Chang Jung's vocal line, straight"
+     ],
+     [
+      "Key",
+      "D-flat major concert, as he sings it"
+     ],
+     [
+      "Range",
+      "A-flat 3 to E-flat 5 concert"
+     ],
+     [
+      "Octaves",
+      "The verses (bars 5 to 20 and 33 to 40) an octave above his voice; the choruses where he sings them"
+     ],
+     [
+      "Meter",
+      "4/4 at 65"
+     ],
+     [
+      "Form",
+      "Intro, verse, chorus, the band, verse, chorus, the chorus line again, last chorus: 61 bars"
      ],
      [
       "Plays with",
