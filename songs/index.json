@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T11:15:26Z",
+ "generatedAt": "2026-12-09T11:20:01Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72615,6 +72615,62 @@
      [
       "Plays with",
       "The recording you sent, bar for bar"
+     ],
+     [
+      "Source",
+      "The recording you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-shout-to-the-lord",
+   "file": "songs/Take 2/Shout to the Lord.musicxml.locked",
+   "title": "Shout to the Lord, after Darlene Zschech",
+   "kind": "MusicXML",
+   "sha1": "30f52320b5b711406317eb29699d041fc6c931e3",
+   "addedAt": "2026-12-09T11:19:28Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 84,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Shout to the Lord",
+    "lead": "Shout to the Lord as Darlene Zschech leads it on the recording you sent, in A major, then up a step to B for the last choruses, where she sings it. The verses move by step around C sharp and E; the chorus sits high, on B, A and G sharp, and climbs to C sharp at the top. In the last choruses the whole room sings with her and she sings around the tune; the part follows the line the voices hold there. Her slides and quick turns are left out.",
+    "facts": [
+     [
+      "Song",
+      "Darlene Zschech (1993)"
+     ],
+     [
+      "Line",
+      "Darlene Zschech's lead line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "A major concert, B major from bar 60, as on the recording"
+     ],
+     [
+      "Range",
+      "G#3 to D#5 concert"
+     ],
+     [
+      "Meter",
+      "4/4, about 72 at the start and 78 by the end"
+     ],
+     [
+      "Form",
+      "Intro; two verses; the chorus; a verse; the chorus; the choruses in B: 84 bars"
+     ],
+     [
+      "Rests",
+      "The intro and the breaths between lines"
+     ],
+     [
+      "Plays with",
+      "The recording you sent (Darlene Zschech, Shout to the Lord), bar for bar"
      ],
      [
       "Source",
