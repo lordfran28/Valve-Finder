@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T00:04:45Z",
+ "generatedAt": "2026-12-09T01:19:15Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71848,6 +71848,62 @@
      [
       "Source",
       "The vocal stem of the record you sent, read note by note; the chords from the Fret Finder page, moved to his key"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-ibyeol-hu",
+   "file": "songs/Exp/Ibyeol Hu.musicxml.locked",
+   "title": "이별 후, after Lim Chang Jung",
+   "kind": "MusicXML",
+   "sha1": "c78136893b686265b0263325901ca909b1a2ba8d",
+   "addedAt": "2026-12-09T01:17:16Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 63,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "이별 후",
+    "lead": "이별 후 as Lim Chang Jung sings it on his album I'M (2016), in G major, played straight and slurred phrase by phrase. He sings it low, down to D3, so the trumpet takes it an octave up. Every sung syllable is there, including the low breathed D he slips in before most verse lines; his scoops, slides and sobs are left out. The record has two bars of 2/4, the first bar and the one before the second verse, and they stay 2/4 here so every bar lines up with the record. After the last chorus the trumpet plays the chorus's last line once more over the band's closing chords.",
+    "facts": [
+     [
+      "Song",
+      "Lim Chang Jung, from his album I'M (2016)"
+     ],
+     [
+      "Line",
+      "Lim Chang Jung's vocal line, straight"
+     ],
+     [
+      "Key",
+      "G major concert, as he sings it"
+     ],
+     [
+      "Range",
+      "D4 to A5 concert: an octave above his voice (he sings D3 to A4)"
+     ],
+     [
+      "Meter",
+      "4/4 at 72, with 2/4 in bars 1 and 21 as on the record"
+     ],
+     [
+      "Form",
+      "Intro, verse, chorus, the band, verse, chorus, bridge, chorus twice, ending: 63 bars"
+     ],
+     [
+      "Ours",
+      "The ending from bar 59: the chorus's last line once more"
+     ],
+     [
+      "Plays with",
+      "Lim Chang Jung's record, bar for bar (the timing is his record's)"
+     ],
+     [
+      "Source",
+      "The voice taken out of the record you sent, read note by note with two pitch trackers and checked against the singing"
      ]
     ]
    }
