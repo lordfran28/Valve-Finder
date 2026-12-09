@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T10:50:04Z",
+ "generatedAt": "2026-12-09T11:03:10Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72507,6 +72507,62 @@
      [
       "Source",
       "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-all-by-myself",
+   "file": "songs/Take 2/All by Myself.musicxml.locked",
+   "title": "All by Myself, after Celine Dion",
+   "kind": "MusicXML",
+   "sha1": "765fc6e6db403ea1574c351d4aac6ecaa22ecde7",
+   "addedAt": "2026-12-09T11:02:19Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 71,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "All by Myself",
+    "lead": "All by Myself as Celine Dion sings it on Falling into You (1996), in A major, then up to D-flat for the end, where she sings it. The verses are quiet and free in time against the piano, mostly on C sharp and B; the part writes them plainly, the way she leans on the words. The chorus climbs E, A, B to C sharp on every \"all by myself\". At the end of the last chorus in A she climbs through D and E to the high F and holds it while the band moves up to D-flat; the part holds it with her. In the D-flat choruses she sings around the tune more than on it, and the part follows her main notes and leaves out the fast runs. Her slides into notes are left out.",
+    "facts": [
+     [
+      "Song",
+      "Eric Carmen (1975), sung by Celine Dion on Falling into You (1996)"
+     ],
+     [
+      "Line",
+      "Celine Dion's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "A major concert, D-flat major from bar 49, as on the record"
+     ],
+     [
+      "Range",
+      "G#3 to F5 concert"
+     ],
+     [
+      "Meter",
+      "4/4, about 56 at the start and 60 from the first chorus"
+     ],
+     [
+      "Form",
+      "Verse; chorus; verse; the chorus twice; the band; a soft verse line; the last chorus in A and the high F into D-flat; the choruses in D-flat: 71 bars"
+     ],
+     [
+      "Rests",
+      "Bar 1, the breaks between sections, and bars 31 to 38 (the band)"
+     ],
+     [
+      "Plays with",
+      "The record you sent (Celine Dion, All by Myself), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing; the loud high notes were checked for the octave by the overtones"
      ]
     ]
    }
