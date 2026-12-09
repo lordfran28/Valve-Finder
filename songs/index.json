@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T10:13:58Z",
+ "generatedAt": "2026-12-09T10:38:41Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72387,6 +72387,66 @@
      [
       "Plays with",
       "The record you sent (Mina, Brucio di te, Piccolino 2011), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-love-comes-to-everyone",
+   "file": "songs/Take 2/Love Comes to Everyone.musicxml.locked",
+   "title": "Love Comes to Everyone, after George Harrison",
+   "kind": "MusicXML",
+   "sha1": "aeddab58ed5075f9b828395ce13a73703269d0ba",
+   "addedAt": "2026-12-09T10:37:42Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 96,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Love Comes to Everyone",
+    "lead": "Love Comes to Everyone as George Harrison sings it on his 1979 album George Harrison, in A major, where he sings it. The record runs nearly a quarter tone above A440, so push the tuning slide in before you play along with it. Each verse climbs from F sharp to E and settles back on A; the bridges sit on C sharp and B. He bends some notes flat the blues way: a G natural before the G sharp in the last bar of every verse, and a C natural for C sharp in the bridges and the later verses. The part writes them where he sings them. The last line of each bridge falls to a low D the trumpet does not have, so that line is written an octave up. Eric Clapton's guitar intro and the two solos are not written; the trumpet rests. Slides into notes and the small lifts at the ends of words are left out. After bar 96 the record fades on his ad-libs over the verse chords, and the part stops there.",
+    "facts": [
+     [
+      "Song",
+      "George Harrison, from his album George Harrison (1979), also a single that year"
+     ],
+     [
+      "Line",
+      "George Harrison's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "A major concert, as on the record, which sounds about 44 cents sharp"
+     ],
+     [
+      "Range",
+      "F#3 to B4 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 108"
+     ],
+     [
+      "Form",
+      "Intro; two verses; the bridge; a verse; the solos; the bridge; a verse; the ending over the verse chords: 96 bars"
+     ],
+     [
+      "Octave",
+      "The last line of each bridge (bars 35 to 37 and 72 to 74) is written an octave above the voice"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 9 (the intro), 18, 27, 46 to 64 (the guitar and synthesizer solos), 83, 88, 94"
+     ],
+     [
+      "Plays with",
+      "The record you sent (George Harrison, Love Comes to Everyone, 2004 remaster), bar for bar"
      ],
      [
       "Source",
