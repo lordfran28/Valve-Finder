@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T06:29:12Z",
+ "generatedAt": "2026-12-09T07:13:48Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72091,6 +72091,70 @@
      [
       "Source",
       "The record you sent: the voice taken apart from the band, then read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-suave",
+   "file": "songs/Take 2/Suave.musicxml.locked",
+   "title": "Suave, after Luis Miguel",
+   "kind": "MusicXML",
+   "sha1": "ae4396c5abfdb0afcb6cd049f3846ca8b36d70db",
+   "addedAt": "2026-12-09T07:12:32Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 122,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Suave",
+    "lead": "Suave as Luis Miguel sings it on Aries (1993), in G major, going up a step to A major for the last chorus, as on the record. The part plays with the vocal track you sent, so it starts where that file starts: the first sixteen bars are the band's intro, with no singing on the file. He sings a little behind the beat all through; the notes are written where the beat is. In the choruses his high answers on 'como siempre te soñé' go up to A5 in falsetto (bars 36, 43 and 70), and the shout before the last chorus (bar 89) is a falsetto A5 too; they are written at that height. The choir's 'suave' calls are in the same file; the part keeps his line and the hook where they cross. Slides into notes and the shakes on long notes are left out.",
+    "facts": [
+     [
+      "Song",
+      "Kiko Cibrián and Orlando Castro, from Luis Miguel's Aries (1993)"
+     ],
+     [
+      "Line",
+      "Luis Miguel's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "G major concert, then A major from bar 89, as on the record"
+     ],
+     [
+      "Range",
+      "E3 to A5 concert; A5 only in the falsetto answers and the shout before the last chorus"
+     ],
+     [
+      "Meter",
+      "4/4 at 104"
+     ],
+     [
+      "Form",
+      "The band; verse, the lead-in and the chorus, twice; the bridge twice, going up a step; the chorus in A; the ending over the choir: 122 bars"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 16, 48 to 50, 84 and 88, where the band plays alone"
+     ],
+     [
+      "High notes",
+      "A5 in bars 36, 43, 70 and 89; G5 and F5 next to them"
+     ],
+     [
+      "Ending",
+      "From bar 106 the record fades over the choir singing \"suave como brisa\"; the part follows his ad libs and the hook to the fade"
+     ],
+     [
+      "Plays with",
+      "The vocal track you sent (Luis_Miguel_-_Suave_vocals_mixed.mp3), bar for bar"
+     ],
+     [
+      "Source",
+      "The vocal track you sent, read note by note with two pitch trackers and checked against the singing"
      ]
     ]
    }
