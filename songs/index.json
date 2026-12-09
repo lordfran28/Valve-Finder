@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T11:03:10Z",
+ "generatedAt": "2026-12-09T11:15:26Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72563,6 +72563,62 @@
      [
       "Source",
       "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing; the loud high notes were checked for the octave by the overtones"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-canzone-per-te",
+   "file": "songs/Take 2/Canzone per te.musicxml.locked",
+   "title": "Canzone per te, the recording you sent",
+   "kind": "MusicXML",
+   "sha1": "20ea997ba87f4393c1c6f4784dd51e0f4c9f4b22",
+   "addedAt": "2026-12-09T11:14:51Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 60,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Canzone per te",
+    "lead": "Canzone per te, the song Sergio Endrigo wrote for Sanremo 1968, as the singer on the recording you sent sings it, in G minor, where he sings it. The words come fast, one to each short note, and the part gives each word its own note so the line moves the way the singing does. The middle part, Chissà, turns to G major and climbs to the high F sharp; the last refrain goes up a half step to G sharp minor and ends on a long G sharp. Slides into notes are left out.",
+    "facts": [
+     [
+      "Song",
+      "Sergio Endrigo, words by Endrigo and Sergio Bardotti (Sanremo 1968)"
+     ],
+     [
+      "Line",
+      "The singer's vocal line on the recording, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "G minor concert, G major in the middle, G sharp minor for the last refrain, as on the recording"
+     ],
+     [
+      "Range",
+      "F#3 to F#4 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 78"
+     ],
+     [
+      "Form",
+      "Intro; two verses; Chissà; the refrain; the band; Chissà again; the refrain up a half step: 60 bars"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 4 (the intro) and 39 to 43 (the band)"
+     ],
+     [
+      "Plays with",
+      "The recording you sent, bar for bar"
+     ],
+     [
+      "Source",
+      "The recording you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
      ]
     ]
    }
