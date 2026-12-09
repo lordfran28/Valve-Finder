@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T05:50:08Z",
+ "generatedAt": "2026-12-09T06:14:22Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71971,6 +71971,62 @@
      [
       "Plays with",
       "The record you sent (Luis_Miguel_-_Dormir_Contigo_Video_Con_Letra.mp3), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent: the voice taken apart from the band, then read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-no-s-t",
+   "file": "songs/Take 2/No Sé Tú.musicxml.locked",
+   "title": "No Sé Tú, after Luis Miguel",
+   "kind": "MusicXML",
+   "sha1": "7dd38d8bf1d9c16fa6b19f139c2e3831200afb34",
+   "addedAt": "2026-12-09T06:13:06Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 72,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "No Sé Tú",
+    "lead": "No sé tú as Luis Miguel sings it on Romance (1991), in A-flat major, then in B major after the band's turn, both where he sings them. He sings it loose against the band, a little behind the beat; the part puts each syllable on the nearest sixteenth and keeps the repeated lines alike where he sings them alike. In the choruses the F-flat is the note he leans on over the borrowed minor chord. His slides into notes and the shakes on long notes are left out. Where the band plays alone, the trumpet rests.",
+    "facts": [
+     [
+      "Song",
+      "Armando Manzanero (1986), from Luis Miguel's Romance (1991)"
+     ],
+     [
+      "Line",
+      "Luis Miguel's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "A-flat major concert, B major from bar 52, as on the record"
+     ],
+     [
+      "Range",
+      "F3 to A-sharp 4 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 76"
+     ],
+     [
+      "Form",
+      "The band, two verses, the chorus twice, the band (the key goes up to B), the chorus once more, the band to the end: 72 bars"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 9, 46 to 52 and 65 to 72, where the band plays alone"
+     ],
+     [
+      "Plays with",
+      "The record you sent (Luis_Miguel_-__No_S__T___Video_Oficial.mp3), bar for bar"
      ],
      [
       "Source",
