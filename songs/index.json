@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T10:38:41Z",
+ "generatedAt": "2026-12-09T10:50:04Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72447,6 +72447,62 @@
      [
       "Plays with",
       "The record you sent (George Harrison, Love Comes to Everyone, 2004 remaster), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-so-i-could-find-my-way",
+   "file": "songs/Take 2/So I Could Find My Way.musicxml.locked",
+   "title": "So I Could Find My Way, after Enya",
+   "kind": "MusicXML",
+   "sha1": "cb3384d2bea544a2960d3b5539d2abe9f1edea1b",
+   "addedAt": "2026-12-09T10:49:14Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 126,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "So I Could Find My Way",
+    "lead": "So I Could Find My Way as Enya sings it on Dark Sky Island (2015), in D major and in three, where she sings it. It is a slow waltz, and the tune is the same in every verse: up from A to D, a turn on C sharp and E, then the climb to G on each \"you held me high\". The part plays it the same way each time, so you can learn it once. In the chorus the line jumps up to the high A and steps down to D. In the middle the choir takes over and she sings the last line twice, low and slow, down to a low E; the trumpet follows her there and holds the long notes with the voices. The long low D the voices hold there is written an octave up. Her slides up into notes are left out, except the small lift from C to D on the second \"you\" of each verse, which she sings every time.",
+    "facts": [
+     [
+      "Song",
+      "Enya, words by Roma Ryan, from Dark Sky Island (2015)"
+     ],
+     [
+      "Line",
+      "Enya's lead vocal, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "D major concert, as on the record"
+     ],
+     [
+      "Range",
+      "E3 to A4 concert"
+     ],
+     [
+      "Meter",
+      "3/4 at 90"
+     ],
+     [
+      "Form",
+      "Intro; two verses; the chorus twice; a verse; the choir with the last line slow; the chorus twice; a verse; the last line again: 126 bars"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 10 (the intro) and the breaths between lines"
+     ],
+     [
+      "Plays with",
+      "The record you sent (Enya, So I Could Find My Way), bar for bar"
      ],
      [
       "Source",
