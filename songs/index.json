@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T03:06:04Z",
+ "generatedAt": "2026-12-09T03:31:13Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71900,6 +71900,62 @@
      [
       "Form",
       "Verse, chorus, verse, chorus, bridge, last chorus: 57 bars"
+     ],
+     [
+      "Plays with",
+      "Lim Chang Jung's record, bar for bar (the timing is his record's)"
+     ],
+     [
+      "Source",
+      "The voice taken out of the record you sent, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-geu-gose-meomchwoseo",
+   "file": "songs/Exp/Geu Gose Meomchwoseo.musicxml.locked",
+   "title": "03 그 곳에 멈춰서, after Lim Chang Jung",
+   "kind": "MusicXML",
+   "sha1": "144f0e005e5252ea226235db2030bb6d99c15d57",
+   "addedAt": "2026-12-09T03:30:15Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 77,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "03 그 곳에 멈춰서",
+    "lead": "그 곳에 멈춰서 as Lim Chang Jung sings it on his album I'M (2016), in D-flat major, played straight and slurred phrase by phrase. He sings the verses very low, down to A-flat 2, so the trumpet takes the verses an octave up, and the first few notes of each chorus with them; from the first rest in each chorus the line is where he sings it, up to the C5 near the end. His slides, scoops and sobs are left out, and where his voice drifts between two notes the part takes the one in the key; the few notes outside the key (the A before a B-flat, the G, the C-flat, and the B in the verse's climb, which the band plays too) are ones he holds over the band's chords.",
+    "facts": [
+     [
+      "Song",
+      "Lim Chang Jung, from his album I'M (2016)"
+     ],
+     [
+      "Line",
+      "Lim Chang Jung's vocal line, straight"
+     ],
+     [
+      "Key",
+      "D-flat major concert, as he sings it"
+     ],
+     [
+      "Range",
+      "G-flat 3 to D-flat 5 concert"
+     ],
+     [
+      "Octaves",
+      "The verses (bars 4 to 24 and 40 to 44) and the first notes of each chorus an octave above his voice; the rest where he sings it"
+     ],
+     [
+      "Meter",
+      "4/4 at 72"
+     ],
+     [
+      "Form",
+      "Intro, verse, chorus, the band, verse, chorus, bridge, last chorus twice, ending: 77 bars"
      ],
      [
       "Plays with",
