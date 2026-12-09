@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T03:43:14Z",
+ "generatedAt": "2026-12-09T04:18:23Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72020,6 +72020,62 @@
      [
       "Source",
       "The voice taken out of the record you sent, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-contigo-aprendi",
+   "file": "songs/Take 2/Contigo Aprendi.musicxml.locked",
+   "title": "Voy a Apagar la Luz / Contigo Aprendí, after Luis Miguel",
+   "kind": "MusicXML",
+   "sha1": "dad916b6187d2a6d95458dc92a3886dcfc84fde7",
+   "addedAt": "2026-12-09T04:17:04Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 85,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Voy a Apagar la Luz / Contigo Aprendí",
+    "lead": "Voy a apagar la luz and Contigo aprendí, the two Armando Manzanero songs Luis Miguel sings as one at the start of Romances (1997). The part is in the key of your file pitched down five semitones, A major and then G major for Contigo aprendí, and an octave above his voice so it sits well on the trumpet. His line is played straight: a note for each syllable he sings, with his slides into notes and the shakes on long notes left out.",
+    "facts": [
+     [
+      "Song",
+      "Armando Manzanero: Voy a apagar la luz and Contigo aprendí, from Luis Miguel's Romances (1997)"
+     ],
+     [
+      "Line",
+      "Luis Miguel's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "A major concert, G major from bar 34 (the record pitched down five semitones)"
+     ],
+     [
+      "Octaves",
+      "An octave above his voice the whole way"
+     ],
+     [
+      "Range",
+      "A3 to E5 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 80"
+     ],
+     [
+      "Form",
+      "The band, Voy a apagar la luz (bars 10 to 32), Contigo aprendí (bars 34 to 79), the band: 85 bars"
+     ],
+     [
+      "Plays with",
+      "Your file pitched down five semitones, bar for bar (the timing is the record’s)"
+     ],
+     [
+      "Source",
+      "The vocal stem you sent, read note by note with two pitch trackers and checked against the singing"
      ]
     ]
    }
