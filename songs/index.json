@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T16:10:49Z",
+ "generatedAt": "2026-12-09T23:48:28Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72164,7 +72164,7 @@
    "file": "songs/Take 2/Close to You.musicxml.locked",
    "title": "(They Long to Be) Close to You, after Karen Carpenter",
    "kind": "MusicXML",
-   "sha1": "87bb03e7e93324bb633a00a6d3a8cf57f9825004",
+   "sha1": "b63ce335dc6952c723bd28c476002985cf0d13ee",
    "addedAt": "2026-12-09T07:36:14Z",
    "locked": true,
    "category": "take-two",
@@ -72179,6 +72179,10 @@
      [
       "Song",
       "Burt Bacharach and Hal David, as the Carpenters recorded it (Close to You, 1970)"
+     ],
+     [
+      "Melody",
+      "The tune as the sheet music has it, plain, in the record's key and on the record's bars. 25 bars the sheet music does not have (endings, ad-libs) are from the singing"
      ],
      [
       "Line",
@@ -72218,7 +72222,7 @@
      ],
      [
       "Slides",
-      "A slide up into a note is one note with scoop under it; a quick note from above sits in a small box over the note it falls to"
+      "A slide up into a note is one note with scoop under it"
      ]
     ]
    }
