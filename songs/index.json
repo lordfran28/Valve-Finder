@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T11:51:01Z",
+ "generatedAt": "2026-12-09T12:03:51Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72731,6 +72731,62 @@
      [
       "Plays with",
       "The record you sent (NewSong, When God Made You), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-fukai-mori",
+   "file": "songs/Take 2/Fukai Mori.musicxml.locked",
+   "title": "Fukai Mori, the recording you sent",
+   "kind": "MusicXML",
+   "sha1": "4203a72f234f02ff7240b34561e0811a2afb46b4",
+   "addedAt": "2026-12-09T12:03:04Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 80,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Fukai Mori",
+    "lead": "Fukai Mori as Do As Infinity recorded it in 2001, the second closing song of InuYasha. Tomiko Van sings the verses in B flat, over E flat, B flat, F and G minor, and the choruses in G, so the key changes at each chorus and changes back for the second verse. The verse lines are quick, close to a syllable on every sixteenth. In the middle of each verse line she rocks between F and E natural over the G minor chord, and the part writes the E naturals where she holds them. Her slides into notes and the wide shake on her long B flats are left out. Bars 52 to 59 are the guitar solo, and the trumpet rests. The last chorus goes round its closing lines again and again to the end, and the part follows each time she sings them.",
+    "facts": [
+     [
+      "Song",
+      "Do As Infinity, a single in June 2001 and on the album Deep Forest; the second closing theme of InuYasha; words and music by D.A.I. (Dai Nagao)"
+     ],
+     [
+      "Line",
+      "Tomiko Van's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "B-flat major in the verses, G major in the choruses, concert, as on the record"
+     ],
+     [
+      "Range",
+      "G3 to C5 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 81"
+     ],
+     [
+      "Form",
+      "Intro; verse; chorus; a short interlude; verse; chorus; the guitar solo; the last chorus with its closing lines repeated: 80 bars"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 3 (the intro), 17, 27 to 28, and 52 to 59 (the guitar solo)"
+     ],
+     [
+      "Plays with",
+      "The record you sent (InuYasha, Fukai Mori), bar for bar"
      ],
      [
       "Source",
