@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T05:22:22Z",
+ "generatedAt": "2026-12-09T05:50:08Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71919,6 +71919,62 @@
      [
       "Source",
       "The vocal stem you sent, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-dormir-contigo",
+   "file": "songs/Take 2/Dormir Contigo.musicxml.locked",
+   "title": "Dormir Contigo, after Luis Miguel",
+   "kind": "MusicXML",
+   "sha1": "8cd0bdc62332ee098b8b8d2cc64ee050fc6050ab",
+   "addedAt": "2026-12-09T05:49:05Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 73,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Dormir Contigo",
+    "lead": "Dormir contigo as Luis Miguel sings it on Amarte Es un Placer (1999), in D major, where he sings it. Three quiet verses, then the chorus, which he sings a second time with new words. After the band's break he calls out high, B down to a long A, and sings the chorus twice more, the second time ending on a long, soft D. His slides into notes and the shakes on long notes are left out. Where the band plays alone, the trumpet rests.",
+    "facts": [
+     [
+      "Song",
+      "Armando Manzanero, from Luis Miguel's Amarte Es un Placer (1999)"
+     ],
+     [
+      "Line",
+      "Luis Miguel's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "D major concert, as on the record"
+     ],
+     [
+      "Range",
+      "F-sharp 3 to B4 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 69"
+     ],
+     [
+      "Form",
+      "The band, three verses, the chorus, the chorus with new words, the band, a high call, the chorus twice, the ending: 73 bars"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 7, 49 to 51 and 70 to 73, where the band plays alone"
+     ],
+     [
+      "Plays with",
+      "The record you sent (Luis_Miguel_-_Dormir_Contigo_Video_Con_Letra.mp3), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent: the voice taken apart from the band, then read note by note with two pitch trackers and checked against the singing"
      ]
     ]
    }
