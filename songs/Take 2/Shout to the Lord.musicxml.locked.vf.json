@@ -6,7 +6,7 @@
  "category": "take-two",
  "kind": "MusicXML",
  "addedAt": "2026-12-09T11:19:28Z",
- "updatedAt": "2026-12-09T15:54:23Z",
+ "updatedAt": "2026-12-09T16:09:07Z",
  "units": {
   "count": 84,
   "unit": "Bar"
@@ -20,12 +20,17 @@
   "join": false,
   "alts": false
  },
- "notes": null,
+ "notes": {
+  "0:9:2": "scoop",
+  "0:11:2": "scoop",
+  "0:65:1": "scoop",
+  "0:75:5": "scoop"
+ },
  "timing": {
   "v": 1,
   "name": "aaf99b1c-Darlene_Zschech_-_Shout_to_the_Lord_1.mp3",
   "seconds": 277.6,
-  "sig": "0|1|344",
+  "sig": "0|1|340",
   "at": [
    [
     16.674,
@@ -100,16 +105,12 @@
     0.8
    ],
    [
+    31.193,
+    0.08
+   ],
+   [
     31.283,
-    0.2
-   ],
-   [
-    31.494,
-    0.2
-   ],
-   [
-    31.704,
-    0.6
+    1.0
    ],
    [
     32.335,
@@ -141,11 +142,7 @@
    ],
    [
     39.335,
-    0.19
-   ],
-   [
-    39.535,
-    0.758
+    0.948
    ],
    [
     40.333,
@@ -1073,11 +1070,7 @@
    ],
    [
     210.406,
-    0.185
-   ],
-   [
-    210.601,
-    1.669
+    1.854
    ],
    [
     212.358,
@@ -1192,12 +1185,12 @@
     0.917
    ],
    [
-    233.969,
-    0.183
+    233.879,
+    0.08
    ],
    [
-    234.162,
-    0.92
+    233.969,
+    1.104
    ],
    [
     235.13,
@@ -1253,11 +1246,7 @@
    ],
    [
     243.264,
-    0.188
-   ],
-   [
-    243.461,
-    0.368
+    0.556
    ],
    [
     243.849,
@@ -1404,7 +1393,7 @@
     0.195
    ]
   ],
-  "madeAt": "2026-12-09T15:54:23.000Z"
+  "madeAt": "2026-12-09T16:09:07.000Z"
  },
  "details": {
   "title": "Shout to the Lord",
@@ -1445,6 +1434,10 @@
    [
     "Source",
     "The recording you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+   ],
+   [
+    "Slides",
+    "A slide up into a note is one note with scoop under it; a quick note from above sits in a small box over the note it falls to"
    ]
   ]
  }

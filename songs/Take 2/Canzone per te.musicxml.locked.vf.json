@@ -6,7 +6,7 @@
  "category": "take-two",
  "kind": "MusicXML",
  "addedAt": "2026-12-09T11:14:51Z",
- "updatedAt": "2026-12-09T15:54:23Z",
+ "updatedAt": "2026-12-09T16:09:07Z",
  "units": {
   "count": 60,
   "unit": "Bar"
@@ -20,12 +20,18 @@
   "join": false,
   "alts": false
  },
- "notes": null,
+ "notes": {
+  "0:5:7": "scoop",
+  "0:34:6": "scoop",
+  "0:46:1": "scoop",
+  "0:47:4": "scoop",
+  "0:57:0": "scoop"
+ },
  "timing": {
   "v": 1,
   "name": "65fdf32c-Canzone_per_te.mp3",
-  "seconds": 206.9,
-  "sig": "0|1|303",
+  "seconds": 206.8,
+  "sig": "0|1|287",
   "at": [
    [
     14.142,
@@ -73,11 +79,7 @@
    ],
    [
     18.411,
-    0.184
-   ],
-   [
-    18.605,
-    0.369
+    0.553
    ],
    [
     18.993,
@@ -233,11 +235,7 @@
    ],
    [
     41.234,
-    0.181
-   ],
-   [
-    41.425,
-    0.181
+    0.362
    ],
    [
     41.615,
@@ -316,12 +314,12 @@
     0.543
    ],
    [
-    55.731,
-    0.181
+    55.641,
+    0.08
    ],
    [
-    55.922,
-    0.362
+    55.731,
+    0.543
    ],
    [
     56.303,
@@ -357,11 +355,7 @@
    ],
    [
     57.833,
-    0.182
-   ],
-   [
-    58.024,
-    0.182
+    0.363
    ],
    [
     58.215,
@@ -405,23 +399,11 @@
    ],
    [
     64.32,
-    0.543
-   ],
-   [
-    64.891,
-    0.181
+    0.724
    ],
    [
     66.794,
-    0.181
-   ],
-   [
-    66.984,
-    0.181
-   ],
-   [
-    67.175,
-    0.361
+    0.723
    ],
    [
     67.555,
@@ -592,12 +574,12 @@
     2.926
    ],
    [
-    91.611,
-    0.183
+    91.521,
+    0.08
    ],
    [
-    91.803,
-    0.366
+    91.611,
+    0.549
    ],
    [
     92.188,
@@ -680,16 +662,12 @@
     0.183
    ],
    [
+    101.927,
+    0.08
+   ],
+   [
     102.017,
-    0.183
-   ],
-   [
-    102.21,
-    0.182
-   ],
-   [
-    102.402,
-    0.182
+    0.548
    ],
    [
     102.594,
@@ -729,11 +707,7 @@
    ],
    [
     107.781,
-    0.183
-   ],
-   [
-    107.973,
-    0.365
+    0.548
    ],
    [
     108.358,
@@ -789,15 +763,7 @@
    ],
    [
     113.325,
-    0.181
-   ],
-   [
-    113.515,
-    0.181
-   ],
-   [
-    113.706,
-    0.181
+    0.544
    ],
    [
     114.66,
@@ -821,15 +787,7 @@
    ],
    [
     132.908,
-    0.359
-   ],
-   [
-    133.287,
-    0.18
-   ],
-   [
-    133.476,
-    0.539
+    1.078
    ],
    [
     134.043,
@@ -872,12 +830,12 @@
     0.179
    ],
    [
-    138.959,
-    0.179
+    138.869,
+    0.08
    ],
    [
-    139.148,
-    0.358
+    138.959,
+    0.538
    ],
    [
     139.525,
@@ -909,11 +867,7 @@
    ],
    [
     142.165,
-    0.179
-   ],
-   [
-    142.353,
-    0.358
+    0.537
    ],
    [
     142.73,
@@ -933,15 +887,7 @@
    ],
    [
     146.305,
-    0.179
-   ],
-   [
-    146.493,
-    0.357
-   ],
-   [
-    146.869,
-    0.179
+    0.715
    ],
    [
     147.057,
@@ -1160,12 +1106,12 @@
     0.184
    ],
    [
-    174.677,
-    0.184
+    174.587,
+    0.08
    ],
    [
-    174.871,
-    0.368
+    174.677,
+    0.552
    ],
    [
     175.258,
@@ -1173,11 +1119,7 @@
    ],
    [
     175.451,
-    0.183
-   ],
-   [
-    175.644,
-    0.366
+    0.549
    ],
    [
     176.029,
@@ -1240,11 +1182,11 @@
     2.384
    ]
   ],
-  "madeAt": "2026-12-09T15:54:23.000Z"
+  "madeAt": "2026-12-09T16:09:07.000Z"
  },
  "details": {
   "title": "Canzone per te",
-  "lead": "Canzone per te, the song Sergio Endrigo wrote for Sanremo 1968, as the singer on the recording you sent sings it, in G minor, where he sings it. The words come fast, one to each short note, and the part gives each word its own note so the line moves the way the singing does. The middle part, Chissà, turns to G major and climbs to the high F sharp; the last refrain goes up a half step to G sharp minor and ends on a long G sharp. Slides into notes are left out.",
+  "lead": "Canzone per te, the song Sergio Endrigo wrote for Sanremo 1968, as the singer on the recording you sent sings it, in G minor, where he sings it. The words come fast, one to each short note, and the part gives each word its own note so the line moves the way the singing does. The middle part, Chissà, turns to G major and climbs to the high F sharp; the last refrain goes up a half step to G sharp minor and ends on a long G sharp.",
   "facts": [
    [
     "Song",
@@ -1285,6 +1227,10 @@
    [
     "Source",
     "The recording you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+   ],
+   [
+    "Slides",
+    "A slide up into a note is one note with scoop under it; a quick note from above sits in a small box over the note it falls to"
    ]
   ]
  }
