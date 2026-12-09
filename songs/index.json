@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T04:59:39Z",
+ "generatedAt": "2026-12-09T05:22:22Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71859,6 +71859,62 @@
      [
       "Plays with",
       "The record you sent, bar for bar (the timing is the record’s)"
+     ],
+     [
+      "Source",
+      "The vocal stem you sent, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-por-debajo-de-la-mesa",
+   "file": "songs/Take 2/Por Debajo de la Mesa.musicxml.locked",
+   "title": "Por Debajo de la Mesa, after Luis Miguel",
+   "kind": "MusicXML",
+   "sha1": "19f1c3eca58968bcfc55cae67cabc962c4dd75a1",
+   "addedAt": "2026-12-09T05:21:31Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 54,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Por Debajo de la Mesa",
+    "lead": "Por debajo de la mesa as Luis Miguel sings it on Romances (1997), in C major, where he sings it. The verses are half spoken, many syllables on one note (G, then C), so the part has many repeated notes there; the choruses carry the tune. His slides into notes and the shakes on long notes are left out. Where the band plays alone, the trumpet rests.",
+    "facts": [
+     [
+      "Song",
+      "Armando Manzanero, from Luis Miguel's Romances (1997)"
+     ],
+     [
+      "Line",
+      "Luis Miguel's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "C major concert, as on the record"
+     ],
+     [
+      "Range",
+      "E3 to B-flat 4 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 72"
+     ],
+     [
+      "Form",
+      "The band, verse, verse, chorus, chorus, the band, ending (the chorus’s last lines again): 54 bars"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 8 and 43 to 44, where the band plays alone"
+     ],
+     [
+      "Plays with",
+      "The record you sent (Luis_Miguel_-_Por_Debajo_De_La_Mesa_Letra__.mp3), bar for bar; your other copy is the same recording about a second later"
      ],
      [
       "Source",
