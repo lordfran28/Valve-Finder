@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T11:20:01Z",
+ "generatedAt": "2026-12-09T11:51:01Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72675,6 +72675,66 @@
      [
       "Source",
       "The recording you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-when-god-made-you",
+   "file": "songs/Take 2/When God Made You.musicxml.locked",
+   "title": "When God Made You, the recording you sent",
+   "kind": "MusicXML",
+   "sha1": "bb71b9701bf4fc122a70fea93fd8a56582b45b48",
+   "addedAt": "2026-12-09T11:50:05Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 82,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "When God Made You",
+    "lead": "When God Made You as NewSong recorded it with Natalie Grant on More Life (2003). Michael O'Brien sings the first verse and chorus in C. The song steps up to D for her verse and the chorus they share, and up again to E for the last chorus. The part follows whoever has the tune: his line where he sings, hers where she answers him, and the top voice in the last chorus. A few of his notes go below the trumpet: the end of bar 12, the low echo at the end of bar 19 and his long low D in bars 50 and 51 are written an octave up. The low run-ups into bars 19 and 21 are left out, and the line starts on the note they land on. Slides, the quiet echoes behind the lead and the fastest turns are left out. In the last chorus she bends a few notes the blues way, a D natural in bars 67, 74 and 76 and a G natural in bar 74, and the part writes them where she sings them. The record slows at the end; bars 80 to 82 carry the last held line.",
+    "facts": [
+     [
+      "Song",
+      "NewSong with Natalie Grant, from More Life (2003), a single in 2004; written by Eddie Carswell and Michael O'Brien"
+     ],
+     [
+      "Line",
+      "The lead voice, his and hers, read by hand note by note"
+     ],
+     [
+      "Key",
+      "C major, D major from bar 28 and E major from bar 67, concert, as on the record"
+     ],
+     [
+      "Range",
+      "E3 to C#5 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at about 72, slowing at the end"
+     ],
+     [
+      "Form",
+      "Intro; his verse; chorus; her verse in D; the chorus together; bridge; a quiet chorus; the last chorus in E; the held ending: 82 bars"
+     ],
+     [
+      "Octave",
+      "Bar 12 (the last three notes), bar 19 (the echo after the phrase) and bars 50 to 51 (his low D) are written an octave above the voice"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 4 (the intro) and 20"
+     ],
+     [
+      "Plays with",
+      "The record you sent (NewSong, When God Made You), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
      ]
     ]
    }
