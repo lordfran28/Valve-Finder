@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T10:05:54Z",
+ "generatedAt": "2026-12-09T10:13:37Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72335,6 +72335,58 @@
      [
       "Plays with",
       "The record you sent (Paul McCartney, My Love, 1973), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-brucio-di-te",
+   "file": "songs/Take 2/Brucio di te.musicxml.locked",
+   "title": "Brucio di te, after Mina",
+   "kind": "MusicXML",
+   "sha1": "433f26974a94e5d870b6edc1196355e796c93bea",
+   "addedAt": "2026-12-09T10:12:51Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 76,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Brucio di te",
+    "lead": "Brucio di te as Mina sings it on Piccolino (2011), in G minor, where she sings it. Her line keeps close to D and E-flat for long stretches and turns on small steps, with a wide vibrato; the part writes the note she is centred on, not the swing of the vibrato. Where she sings quick repeated syllables on one note, each syllable is its own note. Near the end she speaks a phrase far below the trumpet's range; those bars rest. Her slides into notes and down from them are left out.",
+    "facts": [
+     [
+      "Song",
+      "Brucio di te, sung by Mina on Piccolino (2011)"
+     ],
+     [
+      "Line",
+      "Mina's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "G minor concert, as on the record"
+     ],
+     [
+      "Range",
+      "G3 to C5 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 75"
+     ],
+     [
+      "Rests",
+      "Bar 21 (the band) and the low spoken phrase in bar 71"
+     ],
+     [
+      "Plays with",
+      "The record you sent (Mina, Brucio di te, Piccolino 2011), bar for bar"
      ],
      [
       "Source",
