@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T06:14:22Z",
+ "generatedAt": "2026-12-09T06:29:12Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72027,6 +72027,66 @@
      [
       "Plays with",
       "The record you sent (Luis_Miguel_-__No_S__T___Video_Oficial.mp3), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent: the voice taken apart from the band, then read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-nos-hizo-falta-tiempo",
+   "file": "songs/Take 2/Nos Hizo Falta Tiempo.musicxml.locked",
+   "title": "Nos Hizo Falta Tiempo, after Luis Miguel",
+   "kind": "MusicXML",
+   "sha1": "3e0ee9acbf66dfa3492442af1b5d6f4aa7bac181",
+   "addedAt": "2026-12-09T06:28:24Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 70,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Nos Hizo Falta Tiempo",
+    "lead": "Nos hizo falta tiempo as Luis Miguel sings it on 33 (2003), in B-flat major, where he sings it. The first verse is free, with the band following him; its bars are measured against the second verse, which he sings the same way in time. Twice in the verses his line drops to a low D under the trumpet's range, so those two phrases (bars 10 to 11 and 18 to 19) are an octave up. His slides into notes and the shakes on long notes are left out. Where the band plays alone, the trumpet rests.",
+    "facts": [
+     [
+      "Song",
+      "Armando Manzanero, from Luis Miguel's 33 (2003)"
+     ],
+     [
+      "Line",
+      "Luis Miguel's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "B-flat major concert, as on the record"
+     ],
+     [
+      "Range",
+      "F3 to B-flat 4 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 76"
+     ],
+     [
+      "Form",
+      "The band, two verses, the chorus twice, the band, the chorus twice more, the ending: 70 bars"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 7 and 43 to 47, where the band plays alone"
+     ],
+     [
+      "Octave",
+      "Bars 10 to 11 and 18 to 19 are an octave above the singing, which goes down to D3 there"
+     ],
+     [
+      "Plays with",
+      "The record you sent (NOS_HIZO_FALTA_TIEMPO_-_LUIS_MIGUEL.mp3), bar for bar"
      ],
      [
       "Source",
