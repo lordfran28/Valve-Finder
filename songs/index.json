@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T12:03:51Z",
+ "generatedAt": "2026-12-09T12:13:13Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72787,6 +72787,62 @@
      [
       "Plays with",
       "The record you sent (InuYasha, Fukai Mori), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-anche-un-uomo",
+   "file": "songs/Take 2/Anche un uomo.musicxml.locked",
+   "title": "Anche un uomo, after Mina",
+   "kind": "MusicXML",
+   "sha1": "e8809119336039b66f214693dc26363de927a7f6",
+   "addedAt": "2026-12-09T12:12:21Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 98,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Anche un uomo",
+    "lead": "Anche un uomo as Mina recorded it on Attila in 1979, a single that spring, with music by Anselmo Genovese. She sings it in E minor, low and close in the verses, from the bottom E up to D, and opens up in the choruses around G and F sharp, building to the long G and the high B near the end. Her vibrato is wide, close to a half step each way on the long notes; the part writes the note it centres on and leaves out her slides into notes. In bar 60 she slides up from a low D the trumpet does not have, and the part starts on the F sharp she lands on. The band plays bars 67 to 73 without her and the trumpet rests. After the last chorus she closes with the line from bars 62 to 66 again, ending on E.",
+    "facts": [
+     [
+      "Song",
+      "Mina, from Attila (1979), a single in March 1979; music by Anselmo Genovese, words by Mike Bongiorno, Ludovico Peregrini and Alberto Testa"
+     ],
+     [
+      "Line",
+      "Mina's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "E minor, concert, as on the record"
+     ],
+     [
+      "Range",
+      "E3 to B4 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at about 88"
+     ],
+     [
+      "Form",
+      "Intro; verse; chorus; verse; chorus; bridge; verse; interlude; the last chorus; the ending: 98 bars"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 8 (the intro), 67 to 73 (the interlude) and 91 to 93"
+     ],
+     [
+      "Plays with",
+      "The record you sent (Mina, Anche un uomo), bar for bar"
      ],
      [
       "Source",
