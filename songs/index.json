@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T01:19:41Z",
+ "generatedAt": "2026-12-09T01:42:03Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71948,6 +71948,62 @@
      [
       "Ours",
       "The ending from bar 59: the chorus's last line once more"
+     ],
+     [
+      "Plays with",
+      "Lim Chang Jung's record, bar for bar (the timing is his record's)"
+     ],
+     [
+      "Source",
+      "The voice taken out of the record you sent, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-naega-jeojireun-sarang",
+   "file": "songs/Exp/Naega Jeojireun Sarang.musicxml.locked",
+   "title": "내가 저지른 사랑, after Lim Chang Jung",
+   "kind": "MusicXML",
+   "sha1": "b00d283d859eddabc07276184d70576c1e202e50",
+   "addedAt": "2026-12-09T01:41:17Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 57,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "내가 저지른 사랑",
+    "lead": "내가 저지른 사랑, the title song of Lim Chang Jung's album I'M (2016), in G major, played straight and slurred phrase by phrase. He sings the verses very low, down to a B2, so the trumpet takes the verses an octave up; the choruses and the bridge stay where he sings them, up to the D5 that opens the last chorus. Every sung syllable is there; his scoops, slides and sobs are left out. The record opens with a few seconds of free strings, so the part starts with his first pickup, and it lines up with the record bar for bar from there.",
+    "facts": [
+     [
+      "Song",
+      "Lim Chang Jung and Metdwaeji: the title song of his album I'M (2016)"
+     ],
+     [
+      "Line",
+      "Lim Chang Jung's vocal line, straight"
+     ],
+     [
+      "Key",
+      "G major concert, as he sings it"
+     ],
+     [
+      "Range",
+      "G3 to D5 concert"
+     ],
+     [
+      "Octaves",
+      "The verses an octave above his voice (bars 1 to 13 and 23 to 35); the choruses, bridge and last chorus where he sings them"
+     ],
+     [
+      "Meter",
+      "4/4 at 64, with a 2/4 pickup bar"
+     ],
+     [
+      "Form",
+      "Verse, chorus, verse, chorus, bridge, last chorus: 57 bars"
      ],
      [
       "Plays with",
