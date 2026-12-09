@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T07:13:48Z",
+ "generatedAt": "2026-12-09T07:37:12Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72155,6 +72155,66 @@
      [
       "Source",
       "The vocal track you sent, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-close-to-you",
+   "file": "songs/Take 2/Close to You.musicxml.locked",
+   "title": "(They Long to Be) Close to You, after Karen Carpenter",
+   "kind": "MusicXML",
+   "sha1": "930b418a97da2da213d372dfba7c55749c4b3aea",
+   "addedAt": "2026-12-09T07:36:14Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 82,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "(They Long to Be) Close to You",
+    "lead": "Close to You as Karen Carpenter sings it on the Carpenters' record (1970), in G major, going up a half step to A-flat with the brass and the flugelhorn solo, as on the record. Her line is low and quiet, and the part keeps it at her pitch, so it sits in the trumpet's low register: each verse starts on E3 concert, the trumpet's lowest note. The flugelhorn solo is not written: on this file it is under the strings and the brass, and it could not be read note for note with certainty, so those bars rest. The ending is sung in stacked harmony; the part follows the top line until the record fades. Her slides into notes are left out.",
+    "facts": [
+     [
+      "Song",
+      "Burt Bacharach and Hal David, as the Carpenters recorded it (Close to You, 1970)"
+     ],
+     [
+      "Line",
+      "Karen Carpenter's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "G major concert, then A-flat major from bar 37, as on the record"
+     ],
+     [
+      "Range",
+      "E3 to B-flat 4 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 89, a slow shuffle"
+     ],
+     [
+      "Form",
+      "Piano; verse and refrain twice; the bridge; verse and refrain; the band up a half step with the flugelhorn; the bridge; verse and the refrain twice; the ending: 82 bars"
+     ],
+     [
+      "Rests",
+      "Bars 1 to 3 (piano) and 37 to 44 (the key change and the flugelhorn solo)"
+     ],
+     [
+      "Ending",
+      "Bars 67 to 82: \"wah, close to you\" four times as the record fades; the top line of the stacked voices"
+     ],
+     [
+      "Plays with",
+      "The record you sent (They_Long_To_Be_Close_To_You.mp3), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent and the vocal track with it, read note by note with two pitch trackers and checked against the singing"
      ]
     ]
    }
