@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T02:05:06Z",
+ "generatedAt": "2026-12-09T02:51:05Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71800,6 +71800,58 @@
      [
       "Source",
       "The voice taken out of the record you sent, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-fly-me-to-the-moon",
+   "file": "songs/Take 2/Fly Me to the Moon.musicxml.locked",
+   "title": "Fly Me to the Moon, after Rod Stewart",
+   "kind": "MusicXML",
+   "sha1": "b458d8a20872ff7388330189bc7511711e5e6bd6",
+   "addedAt": "2026-12-09T02:50:12Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 71,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Fly Me to the Moon",
+    "lead": "Fly Me to the Moon as Rod Stewart sings it on his record, in D minor, where he sings it. The first chorus is in free time, as he sings it; then the band comes in. Where the band plays alone, the trumpet rests.",
+    "facts": [
+     [
+      "Song",
+      "Bart Howard (1954)"
+     ],
+     [
+      "Line",
+      "Rod Stewart's vocal line, note by note, straight: his scoops, falls and vibrato left out; his swing written as straight eighths"
+     ],
+     [
+      "Key",
+      "D minor concert, as Rod sings it"
+     ],
+     [
+      "Range",
+      "F3 to A4, concert"
+     ],
+     [
+      "Form",
+      "Free-time chorus, then A, B, the band, B, A, B, the band: 71 bars"
+     ],
+     [
+      "Rests",
+      "Bars 34 to 41 and 66 to 71, where the band plays alone"
+     ],
+     [
+      "Plays with",
+      "Rod's record, bar for bar (the timing is his record's)"
+     ],
+     [
+      "Source",
+      "The vocal stem of the record you sent, read by hand note by note and checked against two pitch trackers"
      ]
     ]
    }
