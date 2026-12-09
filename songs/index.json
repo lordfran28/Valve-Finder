@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T04:18:23Z",
+ "generatedAt": "2026-12-09T04:55:46Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72072,6 +72072,62 @@
      [
       "Plays with",
       "Your file pitched down five semitones, bar for bar (the timing is the record’s)"
+     ],
+     [
+      "Source",
+      "The vocal stem you sent, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-somos-novios",
+   "file": "songs/Take 2/Somos Novios.musicxml.locked",
+   "title": "Somos Novios, after Luis Miguel",
+   "kind": "MusicXML",
+   "sha1": "c12d3c1723ab7fc24736b22ee8ed2b8c4fe0c02a",
+   "addedAt": "2026-12-09T04:54:35Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 64,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Somos Novios",
+    "lead": "Somos novios as Luis Miguel sings it on Segundo Romance (1994), in A-flat major and in his key, where he sings it; the ending, where he sings the verse’s last lines again, moves to B-flat major as the record does. His line is played straight: a note for each syllable, his slides into notes and the shakes on long notes left out. Where the band plays alone, the trumpet rests.",
+    "facts": [
+     [
+      "Song",
+      "Armando Manzanero, from Luis Miguel's Segundo Romance (1994)"
+     ],
+     [
+      "Line",
+      "Luis Miguel's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "A-flat major concert, B-flat major for the ending (bar 50 on), as on the record"
+     ],
+     [
+      "Range",
+      "G3 to G4 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 82"
+     ],
+     [
+      "Form",
+      "The band, verse, verse, the band, ending (the verse’s last lines again, in B-flat)"
+     ],
+     [
+      "Rests",
+      "Bars 41 to 49, where the band plays alone"
+     ],
+     [
+      "Plays with",
+      "The record you sent, bar for bar (the timing is the record’s)"
      ],
      [
       "Source",
