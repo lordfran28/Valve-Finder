@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-08T09:47:02Z",
+ "generatedAt": "2026-12-09T00:04:45Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71744,6 +71744,110 @@
      [
       "Source",
       "Hal Leonard's trumpet part for the song, checked against the 1966 tracking date and the record's melody"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-fly-me-to-the-moon",
+   "file": "songs/Take 2/Fly Me to the Moon.musicxml.locked",
+   "title": "Fly Me to the Moon, after Rod Stewart",
+   "kind": "MusicXML",
+   "sha1": "6edee76828f17cbbd527fbc48552456abb4884a4",
+   "addedAt": "2026-12-08T23:51:16Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 71,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Fly Me to the Moon",
+    "lead": "Fly Me to the Moon as Rod Stewart sings it on his record, in D minor, where he sings it, played straight and slurred phrase by phrase. The first chorus is in free time, as he sings it. Where the band plays alone the trumpet sings too: a short rise into each A, the tune an octave up through the instrumental, and a closing line of its own over the last chords, built from the opening phrase.",
+    "facts": [
+     [
+      "Song",
+      "Bart Howard (1954)"
+     ],
+     [
+      "Line",
+      "Rod Stewart's vocal line, straight: his scoops, falls and turns left out"
+     ],
+     [
+      "Key",
+      "D minor concert, as Rod sings it"
+     ],
+     [
+      "Range",
+      "F3 to F5, concert; F5 only in the instrumental"
+     ],
+     [
+      "Form",
+      "Free-time chorus, the band in, A, B, instrumental A, B, A, B, outro: 71 bars"
+     ],
+     [
+      "Ours",
+      "The rises into bars 18 and 34, the instrumental an octave up, and the closing line from bar 66"
+     ],
+     [
+      "Plays with",
+      "Rod's record, bar for bar (the timing is his record's)"
+     ],
+     [
+      "Source",
+      "The vocal stem of the record you sent, read note by note and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-what-a-difference-a-day-makes",
+   "file": "songs/Take 2/What a Difference a Day Makes.musicxml.locked",
+   "title": "What a Difference a Day Makes, after Rod Stewart",
+   "kind": "MusicXML",
+   "sha1": "8fc4e029b17e1121d12e62e8ddff321e4b9faa1c",
+   "addedAt": "2026-12-09T00:01:40Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 73,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "What a Difference a Day Makes",
+    "lead": "What a Difference a Day Makes as Rod Stewart sings it on his record, in B-flat, played straight and slurred phrase by phrase. Where the band plays the A section alone, the trumpet takes it an octave up. For the last A the record goes up a half step to B, and Rod takes the first phrase up high; the part does the same. A short closing line of ours goes over the last chord, after his last word.",
+    "facts": [
+     [
+      "Song",
+      "María Grever (1934), English words by Stanley Adams"
+     ],
+     [
+      "Line",
+      "Rod Stewart's vocal line, straight: his scoops, falls and runs on one word left out"
+     ],
+     [
+      "Key",
+      "B-flat major concert, then B major from bar 53, as on the record"
+     ],
+     [
+      "Range",
+      "F3 to F5, concert; F5 only in the instrumental"
+     ],
+     [
+      "Form",
+      "Intro, A, bridge, A, last part; instrumental A, bridge, A in B, last part, the last word three times: 73 bars"
+     ],
+     [
+      "Ours",
+      "The instrumental A an octave up (bars 37 to 44) and the closing line (bars 72 and 73)"
+     ],
+     [
+      "Plays with",
+      "Rod's record, bar for bar, about 88; he slows down for the last word, so the timing there is approximate"
+     ],
+     [
+      "Source",
+      "The vocal stem of the record you sent, read note by note; the chords from the Fret Finder page, moved to his key"
      ]
     ]
    }
