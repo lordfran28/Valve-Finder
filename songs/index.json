@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T01:19:15Z",
+ "generatedAt": "2026-12-09T01:19:41Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -71848,6 +71848,58 @@
      [
       "Source",
       "The vocal stem of the record you sent, read note by note; the chords from the Fret Finder page, moved to his key"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-that-old-black-magic",
+   "file": "songs/Take 2/That Old Black Magic.musicxml.locked",
+   "title": "That Old Black Magic, after Rod Stewart",
+   "kind": "MusicXML",
+   "sha1": "b6e356917fe0761ef3674a7ff1a0329c0af5ed10",
+   "addedAt": "2026-12-09T00:08:05Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 157,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "That Old Black Magic",
+    "lead": "That Old Black Magic as Rod Stewart sings it on his record, on the file you sent five half steps down, in E-flat. The trumpet plays his line an octave above where he sings it, one note to a syllable: his scoops and bends left out, the swing written as plain eighths. Three choruses, the second a fourth higher and stretched out at the end, then the last line three times and a short closing line of ours over the band.",
+    "facts": [
+     [
+      "Song",
+      "Harold Arlen, words by Johnny Mercer (1942)"
+     ],
+     [
+      "Line",
+      "Rod Stewart's vocal line, straight, an octave up"
+     ],
+     [
+      "Key",
+      "E-flat major concert, the second and third choruses a fourth higher, as on the file"
+     ],
+     [
+      "Range",
+      "B-flat 3 to F5, concert"
+     ],
+     [
+      "Form",
+      "Intro, three choruses (each A, the middle, the last part), the last line three times, a closing line: 157 bars"
+     ],
+     [
+      "Ours",
+      "The closing line, bars 156 and 157"
+     ],
+     [
+      "Plays with",
+      "The file you sent (pitch down five), bar for bar, about 137"
+     ],
+     [
+      "Source",
+      "The vocal line taken off that file and read syllable by syllable, then checked note by note against the singing"
      ]
     ]
    }
