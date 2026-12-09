@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T09:48:19Z",
+ "generatedAt": "2026-12-09T10:05:54Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72275,6 +72275,66 @@
      [
       "Plays with",
       "The record you sent (Glenn Medeiros, Nothing's Gonna Change My Love For You), bar for bar"
+     ],
+     [
+      "Source",
+      "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "take2-my-love",
+   "file": "songs/Take 2/My Love.musicxml.locked",
+   "title": "My Love, after Paul McCartney",
+   "kind": "MusicXML",
+   "sha1": "ef5ccd92eab0a7bbfa6bb660b973ca3aaf9688c4",
+   "addedAt": "2026-12-09T10:04:53Z",
+   "locked": true,
+   "category": "take-two",
+   "units": {
+    "count": 60,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "My Love",
+    "lead": "My Love as Paul McCartney sings it with Wings on the 1973 single, in F major, where he sings it. The part follows his line note by note: the slow climb of each verse, the long held notes on \"wo\" with the drop down for \"my love\" after them, and the jump up to a high C in the bridge, which he sings in falsetto. Henry McCullough's guitar solo is not written; the trumpet rests until the voice comes back near the end of it. The last \"me\" is a long run down and back up to F, as on the record. Slides into notes and the backing voices are left out.",
+    "facts": [
+     [
+      "Song",
+      "Paul and Linda McCartney, recorded by Paul McCartney and Wings (single, 1973; Red Rose Speedway)"
+     ],
+     [
+      "Line",
+      "Paul McCartney's vocal line, straight, read by hand note by note"
+     ],
+     [
+      "Key",
+      "F major concert, as on the record"
+     ],
+     [
+      "Range",
+      "E3 to C5 concert"
+     ],
+     [
+      "Meter",
+      "4/4 at 60"
+     ],
+     [
+      "Form",
+      "Intro; two verses; the bridge; the guitar solo, with the voice back for its last bars; a verse; the ending, on the tune of the bridge: 60 bars"
+     ],
+     [
+      "Rests",
+      "Bar 1 and bars 32 to 37 (the guitar solo)"
+     ],
+     [
+      "Ending",
+      "The long last \"me\", running down and back up to F, then down to the low F"
+     ],
+     [
+      "Plays with",
+      "The record you sent (Paul McCartney, My Love, 1973), bar for bar"
      ],
      [
       "Source",
