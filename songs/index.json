@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-10T22:53:52Z",
+ "generatedAt": "2026-12-10T23:46:53Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -97740,6 +97740,314 @@
      [
       "Source",
       "The recording; the same line as the Fret Finder page"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-heart-of-me",
+   "file": "songs/Exp/From the Heart of Me (D major).musicxml.locked",
+   "title": "From the Heart of Me",
+   "kind": "MusicXML",
+   "sha1": "f39e3dc472a3312bae5ce147b087d2bd50c39d70",
+   "addedAt": "2026-12-10T23:46:06Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 41,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "From the Heart of Me",
+    "lead": "From the Heart of Me for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+    "facts": [
+     [
+      "Song",
+      "Donna Jean Godchaux · Grateful Dead"
+     ],
+     [
+      "Melody",
+      "The same line as the Fret Finder arrangement of this song, where its source is given"
+     ],
+     [
+      "Key",
+      "D major concert"
+     ],
+     [
+      "Range",
+      "C♯4 to E5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "41 bars as printed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-amarilli",
+   "file": "songs/Exp/Caccini – Amarilli, mia bella (E minor).musicxml.locked",
+   "title": "Amarilli, mia bella",
+   "kind": "MusicXML",
+   "sha1": "4e56038c6edac2d93833fa60fa6a3629011800ae",
+   "addedAt": "2026-12-10T23:46:15Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 49,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Amarilli, mia bella",
+    "lead": "Amarilli, mia bella for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+    "facts": [
+     [
+      "Song",
+      "Giulio Caccini, 1602"
+     ],
+     [
+      "Melody",
+      "The same line as the Fret Finder arrangement of this song, where its source is given"
+     ],
+     [
+      "Key",
+      "E minor concert"
+     ],
+     [
+      "Range",
+      "B3 to C♯5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "49 bars as printed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-glinka-ya-pomnyu",
+   "file": "songs/Exp/Glinka – Я помню чудное мгновенье (E♭ major).musicxml.locked",
+   "title": "Я помню чудное мгновенье",
+   "kind": "MusicXML",
+   "sha1": "83697c0d2dab28fb04f6ed1d018ad986a6cefb43",
+   "addedAt": "2026-12-10T23:46:15Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 67,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Я помню чудное мгновенье",
+    "lead": "Я помню чудное мгновенье for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+    "facts": [
+     [
+      "Song",
+      "Mikhail Glinka, 1840"
+     ],
+     [
+      "Melody",
+      "The same line as the Fret Finder arrangement of this song, where its source is given"
+     ],
+     [
+      "Key",
+      "E♭ major concert"
+     ],
+     [
+      "Range",
+      "D4 to E♭5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "67 bars as printed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-kak-molody",
+   "file": "songs/Exp/Как молоды мы были (F minor).musicxml.locked",
+   "title": "Как молоды мы были",
+   "kind": "MusicXML",
+   "sha1": "729d0f2e45bdf17f6f022f27c044ae1003be45c1",
+   "addedAt": "2026-12-10T23:46:15Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 18,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Как молоды мы были",
+    "lead": "Как молоды мы были for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+    "facts": [
+     [
+      "Song",
+      "Aleksandra Pakhmutova, 1976"
+     ],
+     [
+      "Melody",
+      "The same line as the Fret Finder arrangement of this song, where its source is given"
+     ],
+     [
+      "Key",
+      "F minor concert"
+     ],
+     [
+      "Range",
+      "B♭3 to E♭5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "18 bars as printed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-si-mantiene",
+   "file": "songs/Exp/Cesti – Si mantiene il mio amor (B minor).musicxml.locked",
+   "title": "Si mantiene il mio amor",
+   "kind": "MusicXML",
+   "sha1": "a573496fce2eb374360d4172a21e27bae6c6631c",
+   "addedAt": "2026-12-10T23:46:16Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 53,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Si mantiene il mio amor",
+    "lead": "Si mantiene il mio amor for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+    "facts": [
+     [
+      "Song",
+      "Antonio Cesti"
+     ],
+     [
+      "Melody",
+      "The same line as the Fret Finder arrangement of this song, where its source is given"
+     ],
+     [
+      "Key",
+      "B minor concert"
+     ],
+     [
+      "Range",
+      "B3 to D5 concert"
+     ],
+     [
+      "Meter",
+      "3/4"
+     ],
+     [
+      "Form",
+      "53 bars as printed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-lamento-ninfa",
+   "file": "songs/Exp/Monteverdi – Lamento della Ninfa (G minor).musicxml.locked",
+   "title": "Lamento della Ninfa",
+   "kind": "MusicXML",
+   "sha1": "bca797d060353acb4f4faf8cf7f3ff94d89c8211",
+   "addedAt": "2026-12-10T23:46:16Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 140,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Lamento della Ninfa",
+    "lead": "Lamento della Ninfa for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+    "facts": [
+     [
+      "Song",
+      "Claudio Monteverdi, 1638"
+     ],
+     [
+      "Melody",
+      "The same line as the Fret Finder arrangement of this song, where its source is given"
+     ],
+     [
+      "Key",
+      "G minor concert"
+     ],
+     [
+      "Range",
+      "D4 to E♭5 concert"
+     ],
+     [
+      "Meter",
+      "3/4"
+     ],
+     [
+      "Form",
+      "140 bars as printed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-someday-tune",
+   "file": "songs/Exp/Someday My Prince Will Come (D major).musicxml.locked",
+   "title": "Someday My Prince Will Come",
+   "kind": "MusicXML",
+   "sha1": "d198efb54c853c83cd1f65577b1e952dd2d30aae",
+   "addedAt": "2026-12-10T23:46:16Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Someday My Prince Will Come",
+    "lead": "Someday My Prince Will Come for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+    "facts": [
+     [
+      "Song",
+      "Frank Churchill, 1937"
+     ],
+     [
+      "Melody",
+      "The same line as the Fret Finder arrangement of this song, where its source is given"
+     ],
+     [
+      "Key",
+      "D major concert"
+     ],
+     [
+      "Range",
+      "A3 to E5 concert"
+     ],
+     [
+      "Meter",
+      "3/4"
+     ],
+     [
+      "Form",
+      "32 bars as printed"
      ]
     ]
    }
