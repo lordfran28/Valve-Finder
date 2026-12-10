@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-09T23:48:28Z",
+ "generatedAt": "2026-12-10T00:04:54Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -72232,7 +72232,7 @@
    "file": "songs/Take 2/Nothing's Gonna Change My Love for You.musicxml.locked",
    "title": "Nothing's Gonna Change My Love for You, after Glenn Medeiros",
    "kind": "MusicXML",
-   "sha1": "90d0bd953a48527d85d1c53d57e300f3a32c6045",
+   "sha1": "b9f4f8f9938276bfe6c7f2f3e5d0bb6f05deb3b2",
    "addedAt": "2026-12-09T09:47:13Z",
    "locked": true,
    "category": "take-two",
@@ -72249,8 +72249,8 @@
       "Michael Masser and Gerry Goffin; first recorded by George Benson (1984), here as Glenn Medeiros recorded it (1987)"
      ],
      [
-      "Line",
-      "Glenn Medeiros's vocal line, straight, read by hand note by note"
+      "Melody",
+      "The tune as the sheet music has it, plain, in the record's key and on the record's bars"
      ],
      [
       "Key",
@@ -72287,10 +72287,6 @@
      [
       "Source",
       "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
-     ],
-     [
-      "Slides",
-      "A slide up into a note is one note with scoop under it; a quick note from above sits in a small box over the note it falls to"
      ]
     ]
    }
@@ -72300,7 +72296,7 @@
    "file": "songs/Take 2/My Love.musicxml.locked",
    "title": "My Love, after Paul McCartney",
    "kind": "MusicXML",
-   "sha1": "3c37803be6467bdf8fabdfc5ad82b67b2e3a707c",
+   "sha1": "a6d96c1b90ef9930d3cfa1ab2be5169a23cce74e",
    "addedAt": "2026-12-09T10:04:53Z",
    "locked": true,
    "category": "take-two",
@@ -72317,8 +72313,8 @@
       "Paul and Linda McCartney, recorded by Paul McCartney and Wings (single, 1973; Red Rose Speedway)"
      ],
      [
-      "Line",
-      "Paul McCartney's vocal line, straight, read by hand note by note"
+      "Melody",
+      "The tune as the sheet music has it, plain, in the record's key and on the record's bars. 2 bars the sheet music does not have (endings, ad-libs) are from the singing"
      ],
      [
       "Key",
@@ -72351,10 +72347,6 @@
      [
       "Source",
       "The record you sent and the vocal track taken from it, read note by note with two pitch trackers and checked against the singing"
-     ],
-     [
-      "Slides",
-      "A quick note from above sits in a small box over the note it falls to"
      ]
     ]
    }
@@ -72540,7 +72532,7 @@
    "file": "songs/Take 2/All by Myself.musicxml.locked",
    "title": "All by Myself, after Celine Dion",
    "kind": "MusicXML",
-   "sha1": "7d0e2738b5c86fae25286631df384ea34f5eb9c4",
+   "sha1": "d1413c1383bddf49898b186974a064aa135481fa",
    "addedAt": "2026-12-09T11:02:19Z",
    "locked": true,
    "category": "take-two",
@@ -72555,6 +72547,10 @@
      [
       "Song",
       "Eric Carmen (1975), sung by Celine Dion on Falling into You (1996)"
+     ],
+     [
+      "Melody",
+      "The tune as the sheet music has it, plain, in the record's key and on the record's bars. 21 bars the sheet music does not have (endings, ad-libs) are from the singing"
      ],
      [
       "Line",
