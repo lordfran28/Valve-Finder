@@ -1,0 +1,62 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-sheet-deborahs-theme",
+ "title": "Deborah’s Theme",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T06:57:10Z",
+ "updatedAt": "2026-12-10T06:57:10Z",
+ "units": {
+  "count": 45,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Deborah’s Theme",
+  "lead": "Deborah’s Theme, the tune as the published lead sheet has it: the melody alone, plain, in E major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Ennio Morricone, from Once Upon a Time in America"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Why this key",
+    "E major, the key of the guitar page: the trumpet can be recorded over it."
+   ],
+   [
+    "Key",
+    "E major concert"
+   ],
+   [
+    "Range",
+    "B3 to E5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "45 bars as printed"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}
