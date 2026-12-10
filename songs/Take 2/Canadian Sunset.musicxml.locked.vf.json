@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-canadian-sunset",
+ "title": "Canadian Sunset",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:29Z",
+ "updatedAt": "2026-12-10T00:06:29Z",
+ "units": {
+  "count": 50,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 60,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Canadian Sunset",
+  "lead": "Canadian Sunset, the tune as the published lead sheet has it: the melody alone, plain, in F major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Eddie Heywood, Norman Gimbel, words by Norman Gimbel"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "F major concert"
+   ],
+   [
+    "Range",
+    "D4 to D5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "50 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

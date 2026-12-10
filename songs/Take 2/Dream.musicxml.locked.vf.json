@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-dream",
+ "title": "Dream",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:29Z",
+ "updatedAt": "2026-12-10T00:06:29Z",
+ "units": {
+  "count": 32,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Dream",
+  "lead": "Dream, the tune as the published lead sheet has it: the melody alone, plain, in B♭ major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Johnny Mercer"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "B♭ major concert"
+   ],
+   [
+    "Range",
+    "D4 to D5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "32 bars as printed"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

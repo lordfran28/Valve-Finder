@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-nobody-else-but-me",
+ "title": "Nobody Else but Me",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:33Z",
+ "updatedAt": "2026-12-10T00:06:33Z",
+ "units": {
+  "count": 37,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Nobody Else but Me",
+  "lead": "Nobody Else but Me, the tune as the published lead sheet has it: the melody alone, plain, in C major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Jerome Kern, words by Oscar Hammerstein II"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "C major concert"
+   ],
+   [
+    "Range",
+    "B3 to E5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "37 bars as printed"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

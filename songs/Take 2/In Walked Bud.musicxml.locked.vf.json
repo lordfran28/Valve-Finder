@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-in-walked-bud",
+ "title": "In Walked Bud",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:31Z",
+ "updatedAt": "2026-12-10T00:06:31Z",
+ "units": {
+  "count": 25,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "In Walked Bud",
+  "lead": "In Walked Bud, the tune as the published lead sheet has it: the melody alone, plain, in A♭ major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Thelonious Monk, words by Jon Hendricks"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "A♭ major concert"
+   ],
+   [
+    "Range",
+    "A♭3 to C5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "25 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

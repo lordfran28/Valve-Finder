@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-by-strauss",
+ "title": "By Strauss",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:29Z",
+ "updatedAt": "2026-12-10T00:06:29Z",
+ "units": {
+  "count": 39,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "By Strauss",
+  "lead": "By Strauss, the tune as the published lead sheet has it: the melody alone, plain, in F major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "George Gershwin, words by Ira Gershwin"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "F major concert"
+   ],
+   [
+    "Range",
+    "C4 to F5 concert"
+   ],
+   [
+    "Meter",
+    "3/4"
+   ],
+   [
+    "Form",
+    "39 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

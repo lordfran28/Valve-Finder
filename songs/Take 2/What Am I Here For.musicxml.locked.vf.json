@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-what-am-i-here-for",
+ "title": "What Am I Here For",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:35Z",
+ "updatedAt": "2026-12-10T00:06:35Z",
+ "units": {
+  "count": 40,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "What Am I Here For",
+  "lead": "What Am I Here For, the tune as the published lead sheet has it: the melody alone, plain, in B♭ major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Duke Ellington, words by Jon Hendricks"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "B♭ major concert"
+   ],
+   [
+    "Range",
+    "B♭3 to A♭5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "40 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-minor-swing",
+ "title": "Minor Swing",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:32Z",
+ "updatedAt": "2026-12-10T00:06:32Z",
+ "units": {
+  "count": 48,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 120,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Minor Swing",
+  "lead": "Minor Swing, the tune as the published lead sheet has it: the melody alone, plain, in C major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Django Reinhardt, Stephane Grappelli"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "C major concert"
+   ],
+   [
+    "Range",
+    "E4 to C6 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "48 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

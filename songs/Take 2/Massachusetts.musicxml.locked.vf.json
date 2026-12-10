@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-massachusetts",
+ "title": "Massachusetts",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:32Z",
+ "updatedAt": "2026-12-10T00:06:32Z",
+ "units": {
+  "count": 25,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Massachusetts",
+  "lead": "Massachusetts, the tune as the published lead sheet has it: the melody alone, plain, in G major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Barry, Robin and Maurice Gibb (Bee Gees, 1967)"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "G major concert"
+   ],
+   [
+    "Range",
+    "D4 to B5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "25 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

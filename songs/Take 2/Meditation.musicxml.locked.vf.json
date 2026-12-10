@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-meditation",
+ "title": "Meditation",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:32Z",
+ "updatedAt": "2026-12-10T00:06:32Z",
+ "units": {
+  "count": 56,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Meditation",
+  "lead": "Meditation, the tune as the published lead sheet has it: the melody alone, plain, in B♭ major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Antonio Carlos Jobim, words by Newton Mendonca, Norman Gimbel"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "B♭ major concert"
+   ],
+   [
+    "Range",
+    "B♭3 to C5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "56 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

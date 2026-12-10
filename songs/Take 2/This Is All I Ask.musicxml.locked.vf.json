@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-this-is-all-i-ask",
+ "title": "This Is All I Ask",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:34Z",
+ "updatedAt": "2026-12-10T00:06:34Z",
+ "units": {
+  "count": 49,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "This Is All I Ask",
+  "lead": "This Is All I Ask, the tune as the published lead sheet has it: the melody alone, plain, in F major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Gordon Jenkins"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "F major concert"
+   ],
+   [
+    "Range",
+    "C4 to G5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "49 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

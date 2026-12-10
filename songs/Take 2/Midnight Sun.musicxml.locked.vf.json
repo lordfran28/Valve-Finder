@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-midnight-sun",
+ "title": "Midnight Sun",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:32Z",
+ "updatedAt": "2026-12-10T00:06:32Z",
+ "units": {
+  "count": 53,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Midnight Sun",
+  "lead": "Midnight Sun, the tune as the published lead sheet has it: the melody alone, plain, in C major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Lionel Hampton, Sonny Burke, Johnny Mercer, words by Johnny Mercer"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "C major concert"
+   ],
+   [
+    "Range",
+    "C4 to D5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "53 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-june-night",
+ "title": "June Night",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:31Z",
+ "updatedAt": "2026-12-10T00:06:31Z",
+ "units": {
+  "count": 50,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "June Night",
+  "lead": "June Night, the tune as the published lead sheet has it: the melody alone, plain, in C major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Abel Baer, words by Cliff Friend"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "C major concert"
+   ],
+   [
+    "Range",
+    "D4 to F5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "50 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

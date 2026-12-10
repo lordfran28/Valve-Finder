@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-mack-the-knife",
+ "title": "Mack The Knife",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:32Z",
+ "updatedAt": "2026-12-10T00:06:32Z",
+ "units": {
+  "count": 64,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Mack The Knife",
+  "lead": "Mack The Knife, the tune as the published lead sheet has it: the melody alone, plain, in B♭ major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Kurt Weill, words by Bertolt Brecht, Marc Blitzstein"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "B♭ major concert, then C major, D♭ major, E♭ major"
+   ],
+   [
+    "Range",
+    "C4 to F5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "64 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

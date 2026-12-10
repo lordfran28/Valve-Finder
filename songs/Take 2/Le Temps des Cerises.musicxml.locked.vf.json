@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-le-temps-des-cerises",
+ "title": "Le Temps des Cerises",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:32Z",
+ "updatedAt": "2026-12-10T00:06:32Z",
+ "units": {
+  "count": 31,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Le Temps des Cerises",
+  "lead": "Le Temps des Cerises, the tune as the published lead sheet has it: the melody alone, plain, in G major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Antoine Renard, words by Jean-Baptiste Clément"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "G major concert"
+   ],
+   [
+    "Range",
+    "D4 to E5 concert"
+   ],
+   [
+    "Meter",
+    "3/4"
+   ],
+   [
+    "Form",
+    "31 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

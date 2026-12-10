@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-just-a-gigolo",
+ "title": "Just A Gigolo",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T00:06:31Z",
+ "updatedAt": "2026-12-10T00:06:31Z",
+ "units": {
+  "count": 17,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Just A Gigolo",
+  "lead": "Just A Gigolo, the tune as the published lead sheet has it: the melody alone, plain, in G major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Leonello Casucci, words by Julius Brammer, Irving Caesar"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "G major concert"
+   ],
+   [
+    "Range",
+    "D4 to D5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "17 bars as printed, with repeats written out by the page"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}
