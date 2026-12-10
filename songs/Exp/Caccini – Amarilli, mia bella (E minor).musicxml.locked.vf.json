@@ -1,0 +1,54 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-amarilli",
+ "title": "Amarilli, mia bella",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T23:46:15Z",
+ "updatedAt": "2026-12-10T23:46:15Z",
+ "units": {
+  "count": 49,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 66,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Amarilli, mia bella",
+  "lead": "Amarilli, mia bella for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+  "facts": [
+   [
+    "Song",
+    "Giulio Caccini, 1602"
+   ],
+   [
+    "Melody",
+    "The same line as the Fret Finder arrangement of this song, where its source is given"
+   ],
+   [
+    "Key",
+    "E minor concert"
+   ],
+   [
+    "Range",
+    "B3 to C♯5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "49 bars as printed"
+   ]
+  ]
+ }
+}

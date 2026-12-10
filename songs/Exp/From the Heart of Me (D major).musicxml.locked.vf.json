@@ -1,0 +1,54 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-heart-of-me",
+ "title": "From the Heart of Me",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-10T23:46:06Z",
+ "updatedAt": "2026-12-10T23:46:06Z",
+ "units": {
+  "count": 41,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 112,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "From the Heart of Me",
+  "lead": "From the Heart of Me for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+  "facts": [
+   [
+    "Song",
+    "Donna Jean Godchaux · Grateful Dead"
+   ],
+   [
+    "Melody",
+    "The same line as the Fret Finder arrangement of this song, where its source is given"
+   ],
+   [
+    "Key",
+    "D major concert"
+   ],
+   [
+    "Range",
+    "C♯4 to E5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "41 bars as printed"
+   ]
+  ]
+ }
+}
