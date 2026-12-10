@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-10T04:53:38Z",
+ "generatedAt": "2026-12-10T06:58:00Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -97324,6 +97324,318 @@
      [
       "Form",
       "33 bars, written out in playing order: the repeats, the D.S. and the coda are unfolded"
+     ],
+     [
+      "Source",
+      "Lead sheet from the Wikifonia collection"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-sheet-deborahs-theme",
+   "file": "songs/Exp/Deborah’s Theme.musicxml.locked",
+   "title": "Deborah’s Theme",
+   "kind": "MusicXML",
+   "sha1": "bb60cd37fd3c4878a858ce926ea5f76131ee4311",
+   "addedAt": "2026-12-10T06:57:10Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 45,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Deborah’s Theme",
+    "lead": "Deborah’s Theme, the tune as the published lead sheet has it: the melody alone, plain, in E major. Nothing is added and nothing is read from a record.",
+    "facts": [
+     [
+      "Song",
+      "Ennio Morricone, from Once Upon a Time in America"
+     ],
+     [
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
+     ],
+     [
+      "Why this key",
+      "E major, the key of the guitar page: the trumpet can be recorded over it."
+     ],
+     [
+      "Key",
+      "E major concert"
+     ],
+     [
+      "Range",
+      "B3 to E5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "45 bars as printed"
+     ],
+     [
+      "Source",
+      "Lead sheet from the Wikifonia collection"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-sheet-i-dont-want-to-set-the-world-on-fire-d-major",
+   "file": "songs/Exp/I Don’t Want to Set the World on Fire (D major).musicxml.locked",
+   "title": "I Don’t Want to Set the World on Fire (D major)",
+   "kind": "MusicXML",
+   "sha1": "1c456e1997d10c137e6028f3d42ecf7b6b4f30c8",
+   "addedAt": "2026-12-10T06:57:10Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 32,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "I Don’t Want to Set the World on Fire (D major)",
+    "lead": "I Don’t Want to Set the World on Fire (D major), the tune as the published lead sheet has it: the melody alone, plain, in D major. Nothing is added and nothing is read from a record.",
+    "facts": [
+     [
+      "Song",
+      "Benjamin, Seiler, Marcus and Durham, 1941; the Ink Spots’ record"
+     ],
+     [
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
+     ],
+     [
+      "Why this key",
+      "The key of tonight’s guitar page: D major, a minor third below the sheet."
+     ],
+     [
+      "Key",
+      "D major concert"
+     ],
+     [
+      "Range",
+      "A3 to D5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "32 bars as printed"
+     ],
+     [
+      "Source",
+      "Lead sheet from the Wikifonia collection"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-sheet-ill-get-by-b-major",
+   "file": "songs/Exp/I’ll Get By (B♭ major).musicxml.locked",
+   "title": "I’ll Get By (B♭ major)",
+   "kind": "MusicXML",
+   "sha1": "3a6560b5e9a53dca463dca35682531f2a44106c5",
+   "addedAt": "2026-12-10T06:57:10Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 65,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "I’ll Get By (B♭ major)",
+    "lead": "I’ll Get By (B♭ major), the tune as the published lead sheet has it: the melody alone, plain, in B♭ major. Nothing is added and nothing is read from a record.",
+    "facts": [
+     [
+      "Song",
+      "Fred E. Ahlert and Roy Turk, 1928"
+     ],
+     [
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
+     ],
+     [
+      "Why this key",
+      "The key of the guitar page: B flat, a whole step below the sheet. The verse comes first, then the chorus twice."
+     ],
+     [
+      "Key",
+      "B♭ major concert"
+     ],
+     [
+      "Range",
+      "B♭3 to D5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "65 bars, written out in playing order: the repeats, the D.S. and the coda are unfolded"
+     ],
+     [
+      "Source",
+      "Lead sheet from the Wikifonia collection"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-sheet-my-funny-valentine-d-minor",
+   "file": "songs/Exp/My Funny Valentine (D minor).musicxml.locked",
+   "title": "My Funny Valentine (D minor)",
+   "kind": "MusicXML",
+   "sha1": "f0545f52696340c2bb682c95c9c3ad8f8f2520d3",
+   "addedAt": "2026-12-10T06:57:10Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 36,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "My Funny Valentine (D minor)",
+    "lead": "My Funny Valentine (D minor), the tune as the published lead sheet has it: the melody alone, plain, in D minor. Nothing is added and nothing is read from a record.",
+    "facts": [
+     [
+      "Song",
+      "Richard Rodgers and Lorenz Hart, 1937"
+     ],
+     [
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
+     ],
+     [
+      "Why this key",
+      "The key of tonight’s guitar page: D minor, a whole step above the sheet."
+     ],
+     [
+      "Key",
+      "D minor concert"
+     ],
+     [
+      "Range",
+      "D4 to F5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "36 bars as printed, with repeats written out by the page"
+     ],
+     [
+      "Source",
+      "Lead sheet from the Wikifonia collection"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-sheet-we-three-my-echo-my-shadow-and-me",
+   "file": "songs/Exp/We Three (My Echo, My Shadow and Me).musicxml.locked",
+   "title": "We Three (My Echo, My Shadow and Me)",
+   "kind": "MusicXML",
+   "sha1": "be23b732dd950f5ca19c91160ae1f2fd80ffea6b",
+   "addedAt": "2026-12-10T06:57:10Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 66,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "We Three (My Echo, My Shadow and Me)",
+    "lead": "We Three (My Echo, My Shadow and Me), the tune as the published lead sheet has it: the melody alone, plain, in F major. Nothing is added and nothing is read from a record.",
+    "facts": [
+     [
+      "Song",
+      "Robertson, Cogane and Mysels, 1940; the Ink Spots’ record"
+     ],
+     [
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
+     ],
+     [
+      "Why this key",
+      "F major, the sheet’s key and the guitar page’s."
+     ],
+     [
+      "Key",
+      "F major concert"
+     ],
+     [
+      "Range",
+      "C4 to D5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "66 bars, written out in playing order: the repeats, the D.S. and the coda are unfolded"
+     ],
+     [
+      "Source",
+      "Lead sheet from the Wikifonia collection"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-sheet-it-had-to-be-you-d-major",
+   "file": "songs/Exp/It Had to Be You (D♭ major).musicxml.locked",
+   "title": "It Had to Be You (D♭ major)",
+   "kind": "MusicXML",
+   "sha1": "538c6e5c49a78125d59e138496313cdd8fdfc35f",
+   "addedAt": "2026-12-10T06:57:19Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 66,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "It Had to Be You (D♭ major)",
+    "lead": "It Had to Be You (D♭ major), the tune as the published lead sheet has it: the melody alone, plain, in D♭ major. Nothing is added and nothing is read from a record.",
+    "facts": [
+     [
+      "Song",
+      "Isham Jones and Gus Kahn, 1924"
+     ],
+     [
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
+     ],
+     [
+      "Why this key",
+      "The key of the guitar page and of the Haymes and Forrest record: D flat."
+     ],
+     [
+      "Key",
+      "D♭ major concert"
+     ],
+     [
+      "Range",
+      "A♭3 to B♭4 concert"
+     ],
+     [
+      "Meter",
+      "2/2"
+     ],
+     [
+      "Form",
+      "66 bars, written out in playing order: the repeats, the D.S. and the coda are unfolded"
      ],
      [
       "Source",
