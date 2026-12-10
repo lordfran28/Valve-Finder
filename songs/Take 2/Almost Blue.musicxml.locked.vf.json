@@ -6,7 +6,7 @@
  "category": "take-two",
  "kind": "MusicXML",
  "addedAt": "2026-12-10T00:06:36Z",
- "updatedAt": "2026-12-10T00:06:36Z",
+ "updatedAt": "2026-12-10T00:28:35.512Z",
  "units": {
   "count": 37,
   "unit": "Bar"
@@ -15,12 +15,14 @@
   "part": 0,
   "pitch": "auto",
   "oct": "0",
-  "tempo": 120,
+  "tempo": 70,
+  "tempoOwn": true,
   "repeats": true,
   "join": false,
   "alts": false
  },
  "notes": null,
+ "timing": null,
  "details": {
   "title": "Almost Blue",
   "lead": "Almost Blue, the tune as the published lead sheet has it: the melody alone, plain, in C major. Nothing is added and nothing is read from a record.",
