@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-11T03:42:32Z",
+ "generatedAt": "2026-12-11T03:45:32Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -97697,50 +97697,6 @@
    }
   },
   {
-   "id": "exp-heart-of-me",
-   "file": "songs/Exp/From the Heart of Me (D major).musicxml.locked",
-   "title": "From the Heart of Me",
-   "kind": "MusicXML",
-   "sha1": "f39e3dc472a3312bae5ce147b087d2bd50c39d70",
-   "addedAt": "2026-12-10T23:46:06Z",
-   "locked": true,
-   "category": "exp",
-   "units": {
-    "count": 41,
-    "unit": "Bar"
-   },
-   "details": {
-    "title": "From the Heart of Me",
-    "lead": "From the Heart of Me for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
-    "facts": [
-     [
-      "Song",
-      "Donna Jean Godchaux · Grateful Dead"
-     ],
-     [
-      "Melody",
-      "The same line as the Fret Finder arrangement of this song, where its source is given"
-     ],
-     [
-      "Key",
-      "D major concert"
-     ],
-     [
-      "Range",
-      "C♯4 to E5 concert"
-     ],
-     [
-      "Meter",
-      "4/4"
-     ],
-     [
-      "Form",
-      "41 bars as printed"
-     ]
-    ]
-   }
-  },
-  {
    "id": "exp-amarilli",
    "file": "songs/Exp/Caccini – Amarilli, mia bella (E minor).musicxml.locked",
    "title": "Amarilli, mia bella",
@@ -98044,6 +98000,50 @@
      [
       "Form",
       "45 bars as printed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-heart-of-me",
+   "file": "songs/Exp/From the Heart of Me (D major).musicxml.locked",
+   "title": "From the Heart of Me",
+   "kind": "MusicXML",
+   "sha1": "e8c241c3742b57fcee15d039ad46a3a121557bb9",
+   "addedAt": "2026-12-11T03:45:13Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 41,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "From the Heart of Me",
+    "lead": "From the Heart of Me for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+    "facts": [
+     [
+      "Song",
+      "Donna Jean Godchaux · Grateful Dead"
+     ],
+     [
+      "Melody",
+      "The same line as the Fret Finder arrangement of this song, where its source is given"
+     ],
+     [
+      "Key",
+      "D major concert"
+     ],
+     [
+      "Range",
+      "C♯4 to E5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "41 bars as printed"
      ]
     ]
    }
