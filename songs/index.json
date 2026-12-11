@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-11T03:45:32Z",
+ "generatedAt": "2026-12-11T04:06:34Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -98044,6 +98044,50 @@
      [
       "Form",
       "41 bars as printed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-stay-with-me-matsubara",
+   "file": "songs/Exp/Stay With Me – Miki Matsubara (D minor).musicxml.locked",
+   "title": "Stay With Me (真夜中のドア)",
+   "kind": "MusicXML",
+   "sha1": "2a1f6da3540e5912ed17226b31df33ebbc4581b9",
+   "addedAt": "2026-12-11T04:05:39Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 35,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Stay With Me (真夜中のドア)",
+    "lead": "Stay With Me for the horn, in the record’s D minor and at the pitch she sings it: the verse, the lines that climb to the chorus, and the chorus twice, with the band’s rising figure between the lines (D, F, A, B flat, C) left in for the horn.",
+    "facts": [
+     [
+      "Song",
+      "Miki Matsubara, 1979 · music by Tetsuji Hayashi"
+     ],
+     [
+      "Melody",
+      "Read from the record: her voice separated and its pitch tracked, eight readings to a bar on the record’s own beat, then evened to half beats; scoops and slides left out. Not from a printed sheet"
+     ],
+     [
+      "Key",
+      "D minor concert"
+     ],
+     [
+      "Range",
+      "C4 to C5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "35 bars as printed"
      ]
     ]
    }
