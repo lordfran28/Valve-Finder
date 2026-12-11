@@ -1,0 +1,54 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-roses",
+ "title": "It Must Have Been the Roses",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-11T03:42:14Z",
+ "updatedAt": "2026-12-11T03:42:14Z",
+ "units": {
+  "count": 45,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 80,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "It Must Have Been the Roses",
+  "lead": "It Must Have Been the Roses for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+  "facts": [
+   [
+    "Song",
+    "Robert Hunter · Grateful Dead"
+   ],
+   [
+    "Melody",
+    "The same line as the Fret Finder arrangement of this song, where its source is given"
+   ],
+   [
+    "Key",
+    "F major concert"
+   ],
+   [
+    "Range",
+    "B♭3 to D5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "45 bars as printed"
+   ]
+  ]
+ }
+}
