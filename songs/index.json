@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-10T23:46:53Z",
+ "generatedAt": "2026-12-11T03:42:32Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -97697,54 +97697,6 @@
    }
   },
   {
-   "id": "exp-roses",
-   "file": "songs/Exp/It Must Have Been the Roses (A major).musicxml.locked",
-   "title": "It Must Have Been the Roses",
-   "kind": "MusicXML",
-   "sha1": "1516ba61993780f0b1d72a90fb62959d76395a4e",
-   "addedAt": "2026-12-10T22:53:31Z",
-   "locked": true,
-   "category": "exp",
-   "units": {
-    "count": 29,
-    "unit": "Bar"
-   },
-   "details": {
-    "title": "It Must Have Been the Roses",
-    "lead": "It Must Have Been the Roses for the horn: the tune of one verse and the chorus, played straight, in A, an octave above where Garcia sings it. It goes with the guitar arrangement on Fret Finder.",
-    "facts": [
-     [
-      "Song",
-      "Robert Hunter · Grateful Dead"
-     ],
-     [
-      "Melody",
-      "Taken down by hand from the record: the lead voice, with its rhythm evened to the nearest half beat. Where three voices sing, the lowest is taken as the lead"
-     ],
-     [
-      "Key",
-      "A major concert"
-     ],
-     [
-      "Range",
-      "D4 to E5 concert"
-     ],
-     [
-      "Meter",
-      "4/4"
-     ],
-     [
-      "Form",
-      "29 bars as printed"
-     ],
-     [
-      "Source",
-      "The recording; the same line as the Fret Finder page"
-     ]
-    ]
-   }
-  },
-  {
    "id": "exp-heart-of-me",
    "file": "songs/Exp/From the Heart of Me (D major).musicxml.locked",
    "title": "From the Heart of Me",
@@ -98048,6 +98000,50 @@
      [
       "Form",
       "32 bars as printed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-roses",
+   "file": "songs/Exp/It Must Have Been the Roses (F major).musicxml.locked",
+   "title": "It Must Have Been the Roses",
+   "kind": "MusicXML",
+   "sha1": "8fe16236ef9fc439b272e48ab3aef52302d330e6",
+   "addedAt": "2026-12-11T03:42:14Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 45,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "It Must Have Been the Roses",
+    "lead": "It Must Have Been the Roses for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
+    "facts": [
+     [
+      "Song",
+      "Robert Hunter · Grateful Dead"
+     ],
+     [
+      "Melody",
+      "The same line as the Fret Finder arrangement of this song, where its source is given"
+     ],
+     [
+      "Key",
+      "F major concert"
+     ],
+     [
+      "Range",
+      "B♭3 to D5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "45 bars as printed"
      ]
     ]
    }
