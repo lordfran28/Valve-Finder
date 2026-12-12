@@ -2066,7 +2066,16 @@ var CATS = [{id: "classical", label: "Classical"}, {id: "contemporary", label: "
 var ORDERED = {warmup: 1, arban: 1, clarke: 1};
 var ARR_GROUPS = ["Beatles", "Standards", "Lesser-known standards", "Showtunes", "Latin and bossa nova", "Modern popular", "Jazz instrumentals", "Christmas and traditional", "Classical melodies", "From the song pages", "From the records"];
 var CAT_LABEL = {}; CATS.forEach(function(c){ CAT_LABEL[c.id] = c.label; });
-var libCat = (function(){ try { var c = localStorage.getItem("vf.cat"); return CAT_LABEL[c] ? c : "all"; } catch(e){ return "all"; } })();
+var libCat = (function(){ try { var c = localStorage.getItem("vf.cat"); return CAT_LABEL[c] || c === "played" ? c : "all"; } catch(e){ return "all"; } })();
+/* Most played: how often each song has been opened on this device (the site has no server to count on), so the few he practises sit together, most opened first.
+   Opening the same song again within ten minutes is the same sitting and counts once. */
+function playsAll(){ try { return JSON.parse(localStorage.getItem("vf.plays") || "{}") || {}; } catch(e){ return {}; } }
+function playsBump(id){
+  if (!id) return;
+  try { var p = playsAll(), r = p[id] || {n: 0, t: 0}, now = Date.now();
+    if (now - r.t > 600000) r.n++;
+    r.t = now; p[id] = r; localStorage.setItem("vf.plays", JSON.stringify(p)); } catch(e){}
+}
 var libSort = (function(){ try { return localStorage.getItem("vf.sort") === "new" ? "new" : "az"; } catch(e){ return "az"; } })();
 var MONTHS = ["january", "february", "march", "april", "may", "june",
               "july", "august", "september", "october", "november", "december"];
@@ -2122,13 +2131,13 @@ function catOf(x){
   return CAT_LABEL[c] ? c : (x.old ? "classical" : "contemporary");
 }
 function renderCats(list){
-  var n = {all: list.length}; CATS.forEach(function(c){ n[c.id] = 0; });
-  list.forEach(function(x){ n[x.cat]++; });
+  var n = {all: list.length, played: 0}; CATS.forEach(function(c){ n[c.id] = 0; });
+  list.forEach(function(x){ n[x.cat]++; if (x.plays) n.played++; });
   /* a category with no songs (yet: the list may still be loading) shows everything, without forgetting the choice */
   var cur = n[libCat] ? libCat : "all";
   var nav = $("cats");
   nav.hidden = !list.length;
-  nav.innerHTML = [{id: "all", label: "All"}].concat(CATS).filter(function(c){ return c.id === "all" || n[c.id]; }).map(function(c){
+  nav.innerHTML = [{id: "all", label: "All"}, {id: "played", label: "Most played"}].concat(CATS).filter(function(c){ return c.id === "all" || n[c.id]; }).map(function(c){
     return '<button type="button" class="cat" data-cat="' + c.id + '" aria-pressed="' + (c.id === cur) + '">' + esc(c.label) + '<span class="n">' + n[c.id] + "</span></button>";
   }).join("");
   return cur;
@@ -2142,7 +2151,7 @@ function shaOf(rec){
   }).catch(function(){ return null; });
 }
 function renderLibrary(){
-  var list = [], seen = {}, twins = {}, claimed = {};
+  var list = [], seen = {}, twins = {}, claimed = {}, PLAYS = playsAll();
   Object.keys(cache).forEach(function(id){ var r = cache[id]; if (r.dupOf) twins[r.dupOf] = 1; if (r.inArchive && r.file) claimed[r.file] = id; });
   archive.forEach(function(m){
     seen[m.id] = 1;
@@ -2158,6 +2167,7 @@ function renderLibrary(){
     else if (x.cat === "arrangements" && libCat === "arrangements"){ var gi = ARR_GROUPS.indexOf(x.group); x.key = "\ufffe" + ("00" + (gi < 0 ? 99 : gi)).slice(-2) + " " + x.key; }
     else if (x.cat === "arrangements") x.group = "";
     x.ts = Date.parse(x.meta.addedAt) || 0;
+    var pl = PLAYS[(x.site && x.site.id) || x.meta.id] || (x.rec && x.rec.dupOf && PLAYS[x.rec.dupOf]); x.plays = pl ? pl.n : 0; x.played = pl ? pl.t : 0;
     /* an arrangement with no source on its page: the notes were never checked against one */
     x.unchecked = !!(x.site && x.site.unchecked);
     /* newest first: the day itself is the heading, so a day's songs sit together */
@@ -2175,12 +2185,14 @@ function renderLibrary(){
     b.setAttribute("aria-pressed", b.getAttribute("data-sort") === libSort);
   });
   var shown = list.filter(function(x){
-    if (cat !== "all" && x.cat !== cat) return false;
+    if (cat === "played" ? !x.plays : cat !== "all" && x.cat !== cat) return false;
     if (dq && !dateHit(dq, x.ts)) return false;
     var hay = x.key + " " + sortKey(String(x.meta.file || "").split("/").pop()) + " " + sortKey(CAT_LABEL[x.cat]) + " " + sortKey(x.group) +
       (x.unchecked ? " not checked unchecked" : " checked");
     return q.every(function(w){ return hay.indexOf(w) >= 0; });
   });
+  /* most played: most opened first, the one opened latest first among equals; no headings */
+  if (cat === "played"){ shown.sort(function(a, b){ return b.plays - a.plays || b.played - a.played || (a.key < b.key ? -1 : 1); }); shown.forEach(function(x){ x.group = ""; }); }
   var owner = isOwner(), lastGroup = "", groupN = {};
   shown.forEach(function(x){ groupN[x.group] = (groupN[x.group] || 0) + 1; });
   $("songlist").innerHTML = shown.map(function(x){
@@ -2197,6 +2209,7 @@ function renderLibrary(){
     var d = fmtDate(x.meta.addedAt); if (d) bits.push("Added " + d);
     if (u && u.count) bits.push(plural(u.count, String(u.unit).toLowerCase()));
     if (x.meta.kind) bits.push(x.meta.kind);
+    if (cat === "played") bits.unshift("Opened " + (x.plays === 1 ? "once" : x.plays + " times"));
     /* an arrangement that records no source: the notes have never been checked against one */
     var unchk = x.unchecked ? ' · <span class="unchk">not checked</span>' : "";
     // only the composer's name is gold; an old piece with no composer named gets its own name gold instead
@@ -2402,6 +2415,7 @@ function showRecord(rec){
   }).catch(function(e){ var m = $("error"); m.textContent = e.user ? e.message : "This song's file couldn't be read."; m.hidden = false; });
 }
 function openSong(id){
+  playsBump(id);
   showView("song");
   setSave(""); $("error").hidden = true;
   if (cache[id] && cache[id].data) return showRecord(cache[id]);
