@@ -6,7 +6,7 @@
  "category": "exp",
  "kind": "MusicXML",
  "addedAt": "2026-12-10T23:46:16Z",
- "updatedAt": "2026-12-10T23:46:16Z",
+ "updatedAt": "2026-12-20T22:45:21.611Z",
  "units": {
   "count": 32,
   "unit": "Bar"
@@ -15,12 +15,14 @@
   "part": 0,
   "pitch": "auto",
   "oct": "0",
-  "tempo": 108,
+  "tempo": 70,
+  "tempoOwn": true,
   "repeats": true,
   "join": false,
   "alts": false
  },
  "notes": null,
+ "timing": null,
  "details": {
   "title": "Someday My Prince Will Come",
   "lead": "Someday My Prince Will Come for the horn: the sung line of the Fret Finder page, played straight, an octave above the voice.",
