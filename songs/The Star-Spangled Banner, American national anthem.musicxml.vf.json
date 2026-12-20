@@ -6,12 +6,21 @@
  "category": "anthems",
  "kind": "MusicXML",
  "addedAt": "2026-11-02T12:00:00Z",
- "updatedAt": "2026-11-02T12:00:00Z",
+ "updatedAt": "2026-12-20T22:49:46.735Z",
  "units": {
   "count": 33,
   "unit": "Bar"
  },
- "settings": null,
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 70,
+  "tempoOwn": true,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
  "notes": null,
  "timing": null,
  "details": {
