@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-11T04:34:41Z",
+ "generatedAt": "2026-12-26T23:19:50Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -98132,6 +98132,54 @@
      [
       "Form",
       "32 bars as printed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-ive-got-my-love",
+   "file": "songs/Exp/I’ve Got My Love to Keep Me Warm (E♭ major).musicxml.locked",
+   "title": "I’ve Got My Love to Keep Me Warm (E♭ major)",
+   "kind": "MusicXML",
+   "sha1": "ec50485b00b6fb280dec416a4b79d5c29dc04a5f",
+   "addedAt": "2026-12-26T23:50:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 66,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "I’ve Got My Love to Keep Me Warm",
+    "lead": "The tune for the horn, played straight, from the solo piano recording. It is a ballad here, slow and free. The bars are numbered the same as on the Fret Finder page.",
+    "facts": [
+     [
+      "Song",
+      "Irving Berlin, 1937"
+     ],
+     [
+      "Melody",
+      "Read from the piano recording note by note; the three verses agree"
+     ],
+     [
+      "Key",
+      "E♭ major concert, the recording’s own"
+     ],
+     [
+      "Range",
+      "B♭3 to E♭5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "66 bars in playing order: intro, two verses, bridge, last verse, ending"
+     ],
+     [
+      "Added",
+      "The intro is the song’s last line. The ending is the first line again, very slowly, with one more half step down, B natural to B♭. Under the long F in verses 2 and 3 (bars 31 and 56) the horn goes on with the pianist’s own answer: E♭, C, F."
      ]
     ]
    }
