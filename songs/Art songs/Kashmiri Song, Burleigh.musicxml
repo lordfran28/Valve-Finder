@@ -660,23 +660,6 @@
           <text>Be</text>
           </lyric>
         </note>
-      <backup>
-        <duration>16</duration>
-        </backup>
-      <note>
-        <pitch>
-          <step>D</step>
-          <octave>5</octave>
-          </pitch>
-        <duration>12</duration>
-        <voice>2</voice>
-        <type size="cue">half</type>
-        <dot />
-        <stem>down</stem>
-        </note>
-      <forward>
-        <duration>4</duration>
-        </forward>
       </measure>
     <measure number="16">
       <note>
@@ -3212,27 +3195,6 @@
         <voice>1</voice>
         <type>quarter</type>
         </note>
-      <backup>
-        <duration>16</duration>
-        </backup>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>4</octave>
-          </pitch>
-        <duration>8</duration>
-        <tie type="stop" />
-        <voice>2</voice>
-        <type size="cue">half</type>
-        <stem>up</stem>
-        <notations>
-          <tied type="stop" />
-          </notations>
-        </note>
-      <forward>
-        <duration>8</duration>
-        </forward>
       </measure>
     <measure number="67">
       <note>

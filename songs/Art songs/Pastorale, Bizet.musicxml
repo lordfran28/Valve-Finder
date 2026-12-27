@@ -2425,6 +2425,21 @@
           <wedge type="crescendo" number="1" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="diminuendo" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
       <note>
         <pitch>
           <step>F</step>
@@ -2465,16 +2480,6 @@
           <tuplet type="start" bracket="yes" placement="below" />
           </notations>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="diminuendo" number="1" />
-          </direction-type>
-        </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -2512,11 +2517,6 @@
           <tuplet type="stop" />
           </notations>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
       <note>
         <grace />
         <pitch>
@@ -2582,25 +2582,6 @@
           <text>bai</text>
           </lyric>
         </note>
-      <backup>
-        <duration>72</duration>
-        </backup>
-      <note>
-        <pitch>
-          <step>G</step>
-          <alter>1</alter>
-          <octave>4</octave>
-          </pitch>
-        <duration>24</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <accidental>sharp</accidental>
-        <stem>down</stem>
-        <notehead>none</notehead>
-        </note>
-      <forward>
-        <duration>48</duration>
-        </forward>
       </measure>
     <measure number="30">
       <direction placement="above">

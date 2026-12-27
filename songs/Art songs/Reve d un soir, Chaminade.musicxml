@@ -243,6 +243,24 @@
         </note>
       </measure>
     <measure number="5">
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <mf />
+            </dynamics>
+          </direction-type>
+        <sound dynamics="88.89" />
+        </direction>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="crescendo" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -285,25 +303,12 @@
           <text>re,</text>
           </lyric>
         </note>
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <mf />
-            </dynamics>
-          </direction-type>
-        <sound dynamics="88.89" />
-        </direction>
       <note>
         <rest />
         <duration>1</duration>
         <voice>1</voice>
         <type>eighth</type>
         </note>
-      <direction placement="below">
-        <direction-type>
-          <wedge type="crescendo" number="1" />
-          </direction-type>
-        </direction>
       <note>
         <pitch>
           <step>D</step>
@@ -359,39 +364,6 @@
           <text font-style="italic">thou</text>
           </lyric>
         </note>
-      <direction placement="below">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <backup>
-        <duration>8</duration>
-        </backup>
-      <note>
-        <pitch>
-          <step>E</step>
-          <alter>1</alter>
-          <octave>4</octave>
-          </pitch>
-        <duration>2</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        </note>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>4</octave>
-          </pitch>
-        <duration>2</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        </note>
-      <forward>
-        <duration>4</duration>
-        </forward>
       </measure>
     <measure number="6">
       <direction placement="below">
@@ -401,6 +373,11 @@
             </dynamics>
           </direction-type>
         <sound dynamics="106.67" />
+        </direction>
+      <direction placement="below">
+        <direction-type>
+          <words font-family="FreeSerif" font-size="12" font-style="italic">dim.</words>
+          </direction-type>
         </direction>
       <note>
         <pitch>
@@ -456,11 +433,6 @@
           <text font-style="italic">on</text>
           </lyric>
         </note>
-      <direction placement="below">
-        <direction-type>
-          <words font-family="FreeSerif" font-size="12" font-style="italic">dim.</words>
-          </direction-type>
-        </direction>
       <note>
         <pitch>
           <step>A</step>
@@ -529,35 +501,6 @@
           <text font-style="italic">de</text>
           </lyric>
         </note>
-      <backup>
-        <duration>8</duration>
-        </backup>
-      <forward>
-        <duration>4</duration>
-        </forward>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-          </pitch>
-        <duration>2</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        </note>
-      <note>
-        <pitch>
-          <step>G</step>
-          <octave>4</octave>
-          </pitch>
-        <duration>1</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        </note>
-      <forward>
-        <duration>1</duration>
-        </forward>
       </measure>
     <measure number="7">
       <direction placement="below">
@@ -1101,38 +1044,16 @@
           <text font-style="italic">in</text>
           </lyric>
         </note>
-      <backup>
-        <duration>8</duration>
-        </backup>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-          </pitch>
-        <duration>2</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>4</octave>
-          </pitch>
-        <duration>3</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <dot />
-        <stem>down</stem>
-        </note>
-      <forward>
-        <duration>1</duration>
-        </forward>
-      <forward>
-        <duration>2</duration>
-        </forward>
       </measure>
     <measure number="12">
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <p />
+            </dynamics>
+          </direction-type>
+        <sound dynamics="54.44" />
+        </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -1264,58 +1185,6 @@
           <text font-style="italic">t'in</text>
           </lyric>
         </note>
-      <backup>
-        <duration>8</duration>
-        </backup>
-      <forward>
-        <duration>2</duration>
-        </forward>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>3</octave>
-          </pitch>
-        <duration>2</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        </note>
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <p />
-            </dynamics>
-          </direction-type>
-        <sound dynamics="54.44" />
-        </direction>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>3</octave>
-          </pitch>
-        <duration>1</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        <lyric number="2">
-          <syllabic>single</syllabic>
-          <text font-style="italic">with</text>
-          </lyric>
-        </note>
-      <note>
-        <pitch>
-          <step>C</step>
-          <alter>1</alter>
-          <octave>4</octave>
-          </pitch>
-        <duration>1</duration>
-        <voice>2</voice>
-        <type>eighth</type>
-        <stem>down</stem>
-        </note>
-      <forward>
-        <duration>2</duration>
-        </forward>
       </measure>
     <measure number="13">
       <note>
@@ -2144,6 +2013,24 @@
         </note>
       </measure>
     <measure number="21">
+      <direction placement="below">
+        <direction-type>
+          <dynamics>
+            <p />
+            </dynamics>
+          </direction-type>
+        <sound dynamics="54.44" />
+        </direction>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="crescendo" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -2186,19 +2073,6 @@
           <text>re,</text>
           </lyric>
         </note>
-      <direction placement="below">
-        <direction-type>
-          <dynamics>
-            <p />
-            </dynamics>
-          </direction-type>
-        <sound dynamics="54.44" />
-        </direction>
-      <direction placement="below">
-        <direction-type>
-          <wedge type="crescendo" number="1" />
-          </direction-type>
-        </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -2253,41 +2127,6 @@
           <text font-style="italic">mi</text>
           </lyric>
         </note>
-      <direction placement="below">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <backup>
-        <duration>8</duration>
-        </backup>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>4</octave>
-          </pitch>
-        <duration>2</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        </note>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-          </pitch>
-        <duration>3</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <dot />
-        <stem>down</stem>
-        </note>
-      <forward>
-        <duration>1</duration>
-        </forward>
-      <forward>
-        <duration>2</duration>
-        </forward>
       </measure>
     <measure number="22">
       <direction placement="below">
@@ -3319,6 +3158,16 @@
         </note>
       </measure>
     <measure number="31">
+      <direction placement="below">
+        <direction-type>
+          <wedge type="crescendo" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="below">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
       <note>
         <pitch>
           <step>C</step>
@@ -3364,11 +3213,6 @@
           <text>re,</text>
           </lyric>
         </note>
-      <direction placement="below">
-        <direction-type>
-          <wedge type="crescendo" number="1" />
-          </direction-type>
-        </direction>
       <note>
         <pitch>
           <step>B</step>
@@ -3423,41 +3267,6 @@
           <text font-style="italic">thy</text>
           </lyric>
         </note>
-      <direction placement="below">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <backup>
-        <duration>8</duration>
-        </backup>
-      <note>
-        <pitch>
-          <step>C</step>
-          <octave>5</octave>
-          </pitch>
-        <duration>2</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        </note>
-      <note>
-        <pitch>
-          <step>B</step>
-          <octave>4</octave>
-          </pitch>
-        <duration>3</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <dot />
-        <stem>down</stem>
-        </note>
-      <forward>
-        <duration>1</duration>
-        </forward>
-      <forward>
-        <duration>2</duration>
-        </forward>
       </measure>
     <measure number="32">
       <direction placement="below">

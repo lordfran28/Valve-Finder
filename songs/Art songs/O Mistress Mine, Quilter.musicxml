@@ -834,6 +834,12 @@
         </note>
       </measure>
     <measure number="15" width="325.42">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" spread="13" number="2" />
+          </direction-type>
+        </direction>
+      <sound tempo="80" />
       <note default-x="10" default-y="-35">
         <pitch>
           <step>F</step>
@@ -866,18 +872,6 @@
           <slur type="stop" number="1" bezier-x="-23.632" bezier-y="-13.850135" />
           </notations>
         </note>
-      <backup>
-        <duration>2</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" spread="13" number="2" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>2</duration>
-        </forward>
-      <sound tempo="80" />
       <note default-x="192.1" default-y="-20">
         <rest />
         <duration>4</duration>
@@ -1431,6 +1425,11 @@
         </note>
       </measure>
     <measure number="27" width="369.07">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="diminuendo" default-y="25" number="2" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-5">
         <pitch>
           <step>E</step>
@@ -1461,17 +1460,6 @@
           <text>me,</text>
           </lyric>
         </note>
-      <backup>
-        <duration>1</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="diminuendo" default-y="25" number="2" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>1</duration>
-        </forward>
       <note default-x="248.18" default-y="-20">
         <pitch>
           <step>B</step>
@@ -1796,6 +1784,16 @@
         </note>
       </measure>
     <measure number="33" width="277.35">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="3" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="diminuendo" default-y="25" number="3" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-5">
         <pitch>
           <step>E</step>
@@ -1811,17 +1809,6 @@
           <text>mine,</text>
           </lyric>
         </note>
-      <backup>
-        <duration>3</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="3" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>3</duration>
-        </forward>
       <note default-x="89.66" default-y="-20">
         <pitch>
           <step>B</step>
@@ -1837,11 +1824,6 @@
           <text>where</text>
           </lyric>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="diminuendo" default-y="25" number="3" />
-          </direction-type>
-        </direction>
       <note default-x="169.33" default-y="-30">
         <pitch>
           <step>G</step>
@@ -1873,6 +1855,11 @@
         </note>
       </measure>
     <measure number="34" width="303.9">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" spread="13" number="3" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-35">
         <pitch>
           <step>F</step>
@@ -1902,17 +1889,6 @@
           <text>ing?</text>
           </lyric>
         </note>
-      <backup>
-        <duration>3</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" spread="13" number="3" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>3</duration>
-        </forward>
       <note default-x="195.88" default-y="-20">
         <rest />
         <duration>4</duration>

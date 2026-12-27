@@ -1934,6 +1934,11 @@
         </note>
       </measure>
     <measure number="44" width="224.83">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" spread="13" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-15">
         <pitch>
           <step>C</step>
@@ -1967,17 +1972,6 @@
           <text>se,</text>
           </lyric>
         </note>
-      <backup>
-        <duration>1</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" spread="13" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>1</duration>
-        </forward>
       <note default-x="189.51" default-y="-20">
         <rest />
         <duration>2</duration>

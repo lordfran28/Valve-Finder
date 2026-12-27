@@ -1115,6 +1115,16 @@
         </note>
       </measure>
     <measure number="16" width="550.33">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="diminuendo" default-y="25" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" spread="13" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="158.28" default-y="-15">
         <pitch>
           <step>C</step>
@@ -1178,17 +1188,6 @@
           <tied type="stop" />
           </notations>
         </note>
-      <backup>
-        <duration>3</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="diminuendo" default-y="25" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>3</duration>
-        </forward>
       <note default-x="353.4" default-y="-15">
         <pitch>
           <step>C</step>
@@ -1251,11 +1250,6 @@
           <text>tran</text>
           </lyric>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" spread="13" number="1" />
-          </direction-type>
-        </direction>
       </measure>
     <measure number="17" width="311.67">
       <direction placement="above">

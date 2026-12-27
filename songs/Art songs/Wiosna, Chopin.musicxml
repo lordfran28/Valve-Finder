@@ -262,6 +262,11 @@
           <wedge type="diminuendo" default-y="24.68" number="1" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" spread="13" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-20">
         <pitch>
           <step>B</step>
@@ -292,17 +297,6 @@
           <text>ni,</text>
           </lyric>
         </note>
-      <backup>
-        <duration>3</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" spread="13" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>3</duration>
-        </forward>
       <note default-x="194.83" default-y="-20">
         <rest />
         <duration>2</duration>
@@ -741,6 +735,11 @@
           <wedge type="diminuendo" default-y="20" number="2" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" spread="13" number="2" />
+          </direction-type>
+        </direction>
       <note default-x="89.63" default-y="-10">
         <pitch>
           <step>D</step>
@@ -770,17 +769,6 @@
           <text>ło;</text>
           </lyric>
         </note>
-      <backup>
-        <duration>3</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" spread="13" number="2" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>3</duration>
-        </forward>
       <note default-x="279.43" default-y="-20">
         <rest />
         <duration>2</duration>
@@ -986,6 +974,11 @@
           <wedge type="diminuendo" default-y="27.78" number="2" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" spread="13" number="2" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-10">
         <pitch>
           <step>D</step>
@@ -1015,17 +1008,6 @@
           <text>ło.</text>
           </lyric>
         </note>
-      <backup>
-        <duration>3</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" spread="13" number="2" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>3</duration>
-        </forward>
       <note default-x="199.8" default-y="-20">
         <rest />
         <duration>2</duration>

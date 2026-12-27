@@ -196,28 +196,6 @@
           <text>die</text>
           </lyric>
         </note>
-      <backup>
-        <duration>36</duration>
-        </backup>
-      <forward>
-        <duration>12</duration>
-        </forward>
-      <forward>
-        <duration>6</duration>
-        </forward>
-      <note>
-        <pitch>
-          <step>A</step>
-          <octave>4</octave>
-          </pitch>
-        <duration>12</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>up</stem>
-        </note>
-      <forward>
-        <duration>6</duration>
-        </forward>
       </measure>
     <measure number="3">
       <note>
@@ -300,6 +278,11 @@
       <direction placement="above">
         <direction-type>
           <wedge type="crescendo" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
           </direction-type>
         </direction>
       <note>
@@ -431,34 +414,6 @@
           <text>dar</text>
           </lyric>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <backup>
-        <duration>36</duration>
-        </backup>
-      <note>
-        <pitch>
-          <step>F</step>
-          <alter>1</alter>
-          <octave>4</octave>
-          </pitch>
-        <duration>12</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        </note>
-      <forward>
-        <duration>6</duration>
-        </forward>
-      <forward>
-        <duration>12</duration>
-        </forward>
-      <forward>
-        <duration>6</duration>
-        </forward>
       </measure>
     <measure number="5">
       <direction placement="above" system="only-top">
@@ -886,6 +841,34 @@
           <wedge type="crescendo" number="1" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="diminuendo" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <words font-family="FreeSerif" font-size="10" font-style="italic">cresc.</words>
+          </direction-type>
+        <direction-type>
+          <dashes type="start" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <dashes type="stop" number="1" />
+          </direction-type>
+        </direction>
       <note>
         <pitch>
           <step>D</step>
@@ -921,11 +904,6 @@
           <text>ne</text>
           </lyric>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
       <note>
         <pitch>
           <step>E</step>
@@ -944,11 +922,6 @@
           <text>mein</text>
           </lyric>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="diminuendo" number="1" />
-          </direction-type>
-        </direction>
       <note>
         <pitch>
           <step>F</step>
@@ -968,19 +941,6 @@
           <text>Blick.</text>
           </lyric>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <direction placement="above">
-        <direction-type>
-          <words font-family="FreeSerif" font-size="10" font-style="italic">cresc.</words>
-          </direction-type>
-        <direction-type>
-          <dashes type="start" number="1" />
-          </direction-type>
-        </direction>
       <note>
         <pitch>
           <step>F</step>
@@ -1000,34 +960,6 @@
           <text>Wo</text>
           </lyric>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <dashes type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <backup>
-        <duration>36</duration>
-        </backup>
-      <note>
-        <pitch>
-          <step>D</step>
-          <alter>1</alter>
-          <octave>4</octave>
-          </pitch>
-        <duration>12</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>up</stem>
-        </note>
-      <forward>
-        <duration>6</duration>
-        </forward>
-      <forward>
-        <duration>12</duration>
-        </forward>
-      <forward>
-        <duration>6</duration>
-        </forward>
       </measure>
     <measure number="10">
       <direction placement="above">

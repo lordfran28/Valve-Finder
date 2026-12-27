@@ -428,6 +428,11 @@
           <wedge type="crescendo" default-y="25" spread="13" number="2" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="2" />
+          </direction-type>
+        </direction>
       <note default-x="13.32" default-y="-15">
         <pitch>
           <step>C</step>
@@ -504,17 +509,6 @@
           <text>che</text>
           </lyric>
         </note>
-      <backup>
-        <duration>1</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="2" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>1</duration>
-        </forward>
       </measure>
     <measure number="9" width="403.9">
       <direction placement="above">
@@ -1610,6 +1604,11 @@
           <wedge type="crescendo" default-y="25" spread="13" number="6" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="6" />
+          </direction-type>
+        </direction>
       <note default-x="13.32" default-y="-15">
         <pitch>
           <step>C</step>
@@ -1686,17 +1685,6 @@
           <text>che</text>
           </lyric>
         </note>
-      <backup>
-        <duration>1</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="6" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>1</duration>
-        </forward>
       </measure>
     <measure number="28" width="351.36">
       <direction placement="above">

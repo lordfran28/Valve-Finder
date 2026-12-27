@@ -1127,6 +1127,11 @@
         </note>
       </measure>
     <measure number="31" width="168.91">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-5">
         <pitch>
           <step>E</step>
@@ -1142,17 +1147,6 @@
           <text>te,</text>
           </lyric>
         </note>
-      <backup>
-        <duration>18</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>18</duration>
-        </forward>
       <note default-x="114.74" default-y="-20">
         <rest />
         <duration>12</duration>
@@ -1798,6 +1792,22 @@
         </direction>
       </measure>
     <measure number="41" width="148.96">
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-x="3.1" default-y="4.1" relative-y="15">
+            <pp />
+            </dynamics>
+          </direction-type>
+        <sound dynamics="36.67" />
+        </direction>
+      <direction placement="above" system="only-top">
+        <direction-type>
+          <words>rall.</words>
+          </direction-type>
+        <direction-type>
+          <dashes type="start" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-40">
         <pitch>
           <step>E</step>
@@ -1816,14 +1826,6 @@
           <text>te,</text>
           </lyric>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <dynamics default-x="3.1" default-y="4.1" relative-y="15">
-            <pp />
-            </dynamics>
-          </direction-type>
-        <sound dynamics="36.67" />
-        </direction>
       <note default-x="101.44" default-y="-25">
         <pitch>
           <step>A</step>
@@ -1842,20 +1844,6 @@
           <text>au</text>
           </lyric>
         </note>
-      <backup>
-        <duration>6</duration>
-        </backup>
-      <direction placement="above" system="only-top">
-        <direction-type>
-          <words>rall.</words>
-          </direction-type>
-        <direction-type>
-          <dashes type="start" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>6</duration>
-        </forward>
       </measure>
     <measure number="42" width="148.96">
       <note default-x="10" default-y="-20">
@@ -1891,6 +1879,18 @@
         </note>
       </measure>
     <measure number="43" width="148.96">
+      <direction placement="above" system="only-top">
+        <direction-type>
+          <dashes type="stop" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above" system="only-top">
+        <direction-type>
+          <words relative-y="20" font-style="italic">a tempo</words>
+          </direction-type>
+        <offset>-6</offset>
+        <sound tempo="150" />
+        </direction>
       <note default-x="10" default-y="-25">
         <pitch>
           <step>A</step>
@@ -1909,30 +1909,12 @@
           <text>te!</text>
           </lyric>
         </note>
-      <backup>
-        <duration>6</duration>
-        </backup>
-      <direction placement="above" system="only-top">
-        <direction-type>
-          <dashes type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>6</duration>
-        </forward>
       <note default-x="55.72" default-y="-20">
         <rest />
         <duration>12</duration>
         <voice>1</voice>
         <type>quarter</type>
         </note>
-      <direction placement="above" system="only-top">
-        <direction-type>
-          <words relative-y="20" font-style="italic">a tempo</words>
-          </direction-type>
-        <offset>-6</offset>
-        <sound tempo="150" />
-        </direction>
       <note default-x="101.44" default-y="-20">
         <rest />
         <duration>12</duration>
@@ -2685,6 +2667,14 @@
           </direction-type>
         <sound dynamics="54.44" />
         </direction>
+      <direction placement="above" system="only-top">
+        <direction-type>
+          <words>rall.</words>
+          </direction-type>
+        <direction-type>
+          <dashes type="start" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-20">
         <pitch>
           <step>B</step>
@@ -2703,20 +2693,6 @@
           <text>a</text>
           </lyric>
         </note>
-      <backup>
-        <duration>9</duration>
-        </backup>
-      <direction placement="above" system="only-top">
-        <direction-type>
-          <words>rall.</words>
-          </direction-type>
-        <direction-type>
-          <dashes type="start" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>9</duration>
-        </forward>
       <note default-x="61.59" default-y="-25">
         <pitch>
           <step>A</step>
@@ -2811,6 +2787,14 @@
           <words relative-x="25" relative-y="40" font-style="italic">dolcissimo</words>
           </direction-type>
         </direction>
+      <direction placement="above" system="only-top">
+        <direction-type>
+          <words>rit.</words>
+          </direction-type>
+        <direction-type>
+          <dashes type="start" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-40">
         <pitch>
           <step>E</step>
@@ -2829,20 +2813,6 @@
           <text>a</text>
           </lyric>
         </note>
-      <backup>
-        <duration>18</duration>
-        </backup>
-      <direction placement="above" system="only-top">
-        <direction-type>
-          <words>rit.</words>
-          </direction-type>
-        <direction-type>
-          <dashes type="start" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>18</duration>
-        </forward>
       <note default-x="93.78" default-y="-30">
         <grace slash="yes" />
         <pitch>
@@ -2872,6 +2842,33 @@
         </note>
       </measure>
     <measure number="66" width="175.41">
+      <direction placement="above" system="only-top">
+        <direction-type>
+          <dashes type="stop" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <dynamics default-x="3.09" relative-y="15">
+            <p />
+            </dynamics>
+          </direction-type>
+        <sound dynamics="54.44" />
+        </direction>
+      <direction placement="above" system="only-top">
+        <direction-type>
+          <words default-y="38.55" relative-y="20" font-style="italic">a tempo
+</words>
+          <words>con grazia</words>
+          </direction-type>
+        <sound tempo="150" />
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <words default-y="56.59" relative-y="20">D.S. al Fine</words>
+          </direction-type>
+        <sound dalsegno="segno" />
+        </direction>
       <note default-x="10" default-y="-40">
         <pitch>
           <step>E</step>
@@ -2890,17 +2887,6 @@
           <text>te!</text>
           </lyric>
         </note>
-      <backup>
-        <duration>6</duration>
-        </backup>
-      <direction placement="above" system="only-top">
-        <direction-type>
-          <dashes type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>6</duration>
-        </forward>
       <note default-x="61.59" default-y="-20">
         <rest />
         <duration>12</duration>
@@ -2910,22 +2896,6 @@
           <fermata type="upright" relative-y="10" />
           </notations>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <dynamics default-x="3.09" relative-y="15">
-            <p />
-            </dynamics>
-          </direction-type>
-        <sound dynamics="54.44" />
-        </direction>
-      <direction placement="above" system="only-top">
-        <direction-type>
-          <words default-y="38.55" relative-y="20" font-style="italic">a tempo
-</words>
-          <words>con grazia</words>
-          </direction-type>
-        <sound tempo="150" />
-        </direction>
       <note default-x="113.18" default-y="-40">
         <pitch>
           <step>E</step>
@@ -2941,12 +2911,6 @@
           <text>Spi</text>
           </lyric>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <words default-y="56.59" relative-y="20">D.S. al Fine</words>
-          </direction-type>
-        <sound dalsegno="segno" />
-        </direction>
       <barline location="right">
         <bar-style>light-heavy</bar-style>
         </barline>

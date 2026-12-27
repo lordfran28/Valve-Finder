@@ -801,6 +801,11 @@
         </note>
       </measure>
     <measure number="15" width="438.54">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="113.98" default-y="-10">
         <pitch>
           <step>D</step>
@@ -838,17 +843,6 @@
             </articulations>
           </notations>
         </note>
-      <backup>
-        <duration>9</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>9</duration>
-        </forward>
       <note default-x="391.64" default-y="-20">
         <pitch>
           <step>B</step>

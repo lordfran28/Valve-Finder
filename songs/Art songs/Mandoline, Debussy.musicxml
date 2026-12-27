@@ -206,17 +206,27 @@
         </note>
       </measure>
     <measure number="6" width="269.76">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="crescendo" default-y="25" spread="13" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="diminuendo" default-y="25" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="19.56" default-y="-20">
         <rest />
         <duration>2</duration>
         <voice>1</voice>
         <type>eighth</type>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="crescendo" default-y="25" spread="13" number="1" />
-          </direction-type>
-        </direction>
       <note default-x="60.96" default-y="-30">
         <pitch>
           <step>G</step>
@@ -277,22 +287,6 @@
           <slur type="stop" number="1" bezier-x="-13.195089" bezier-y="7.779263" />
           </notations>
         </note>
-      <backup>
-        <duration>1</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>1</duration>
-        </forward>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="diminuendo" default-y="25" number="1" />
-          </direction-type>
-        </direction>
       <note default-x="226.56" default-y="-20">
         <pitch>
           <step>B</step>
@@ -1106,6 +1100,11 @@
           <wedge type="crescendo" default-y="39.02" spread="13" number="1" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="18.06" default-y="-30">
         <pitch>
           <step>G</step>
@@ -1137,17 +1136,6 @@
         <accidental>flat</accidental>
         <stem>down</stem>
         </note>
-      <backup>
-        <duration>5</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>5</duration>
-        </forward>
       </measure>
     <measure number="20" width="277.22">
       <note default-x="26.09" default-y="-30">

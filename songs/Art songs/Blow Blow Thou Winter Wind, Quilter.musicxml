@@ -1281,6 +1281,11 @@
           <wedge type="crescendo" default-y="25.08" spread="13" number="1" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-15">
         <pitch>
           <step>C</step>
@@ -1314,17 +1319,6 @@
           <slur type="stop" number="1" bezier-x="-18.801754" bezier-y="10.463186" />
           </notations>
         </note>
-      <backup>
-        <duration>3</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>3</duration>
-        </forward>
       <note default-x="142.82" default-y="-10">
         <pitch>
           <step>D</step>
@@ -1367,6 +1361,11 @@
           <wedge type="diminuendo" default-y="19.7" number="1" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" spread="13" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="12.04" default-y="-10">
         <pitch>
           <step>D</step>
@@ -1395,17 +1394,6 @@
           <text>ly!</text>
           </lyric>
         </note>
-      <backup>
-        <duration>9</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" spread="13" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>9</duration>
-        </forward>
       <note default-x="211.27" default-y="-30">
         <pitch>
           <step>G</step>
@@ -2908,6 +2896,11 @@
           <wedge type="crescendo" default-y="25" spread="13" number="2" />
           </direction-type>
         </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="2" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-15">
         <pitch>
           <step>C</step>
@@ -2940,17 +2933,6 @@
           <slur type="stop" number="1" bezier-x="-18.454912" bezier-y="10.317147" />
           </notations>
         </note>
-      <backup>
-        <duration>3</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="2" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>3</duration>
-        </forward>
       <note default-x="139.92" default-y="-10">
         <pitch>
           <step>D</step>

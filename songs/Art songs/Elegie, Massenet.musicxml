@@ -1992,6 +1992,11 @@
         </note>
       </measure>
     <measure number="26" width="235.2">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="diminuendo" default-y="31.39" number="2" />
+          </direction-type>
+        </direction>
       <note default-x="10" default-y="-5">
         <pitch>
           <step>E</step>
@@ -2011,17 +2016,6 @@
           <extend />
           </lyric>
         </note>
-      <backup>
-        <duration>14</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="diminuendo" default-y="31.39" number="2" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>14</duration>
-        </forward>
       </measure>
     <measure number="27" width="229.19">
       <note default-x="10" default-y="-5">

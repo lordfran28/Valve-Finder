@@ -289,17 +289,22 @@
         </note>
       </measure>
     <measure number="7" width="422.79">
+      <direction placement="above">
+        <direction-type>
+          <wedge type="crescendo" default-y="25" spread="13" number="1" />
+          </direction-type>
+        </direction>
+      <direction placement="above">
+        <direction-type>
+          <wedge type="stop" number="1" />
+          </direction-type>
+        </direction>
       <note default-x="90.59" default-y="-20">
         <rest />
         <duration>6</duration>
         <voice>1</voice>
         <type>eighth</type>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="crescendo" default-y="25" spread="13" number="1" />
-          </direction-type>
-        </direction>
       <note default-x="145.66" default-y="-30">
         <pitch>
           <step>G</step>
@@ -342,17 +347,6 @@
           <text>a</text>
           </lyric>
         </note>
-      <backup>
-        <duration>3</duration>
-        </backup>
-      <direction placement="above">
-        <direction-type>
-          <wedge type="stop" number="1" />
-          </direction-type>
-        </direction>
-      <forward>
-        <duration>3</duration>
-        </forward>
       <note default-x="310.86" default-y="-15">
         <pitch>
           <step>C</step>

@@ -4713,6 +4713,14 @@
         </note>
       </measure>
     <measure number="81">
+      <direction placement="above">
+        <direction-type>
+          <words>rit.  </words>
+          </direction-type>
+        <direction-type>
+          <dashes type="start" number="1" />
+          </direction-type>
+        </direction>
       <note>
         <pitch>
           <step>F</step>
@@ -4754,14 +4762,6 @@
           <text>die</text>
           </lyric>
         </note>
-      <direction placement="above">
-        <direction-type>
-          <words>rit.  </words>
-          </direction-type>
-        <direction-type>
-          <dashes type="start" number="1" />
-          </direction-type>
-        </direction>
       <note>
         <pitch>
           <step>A</step>
@@ -4777,25 +4777,6 @@
           <text>se</text>
           </lyric>
         </note>
-      <backup>
-        <duration>48</duration>
-        </backup>
-      <note>
-        <pitch>
-          <step>F</step>
-          <octave>4</octave>
-          </pitch>
-        <duration>12</duration>
-        <voice>2</voice>
-        <type>quarter</type>
-        <stem>down</stem>
-        </note>
-      <forward>
-        <duration>12</duration>
-        </forward>
-      <forward>
-        <duration>24</duration>
-        </forward>
       </measure>
     <measure number="82">
       <note>
