@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-japanese-sandman",
+ "title": "Japanese Sandman",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T05:36:28Z",
+ "updatedAt": "2026-12-27T05:36:28Z",
+ "units": {
+  "count": 37,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Japanese Sandman",
+  "lead": "Japanese Sandman, the tune as the published lead sheet has it: the melody alone, plain, in F major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Richard A. Whiting"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "F major concert"
+   ],
+   [
+    "Range",
+    "C4 to A5 concert"
+   ],
+   [
+    "Meter",
+    "2/2"
+   ],
+   [
+    "Form",
+    "37 bars as printed"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection, as kept in OpenEWLD, the public-domain lead sheets"
+   ]
+  ]
+ }
+}
