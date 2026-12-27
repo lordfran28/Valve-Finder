@@ -1,0 +1,26 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-kogda-vesna-pridyot",
+ "title": "Когда весна придёт (D minor)",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T15:30:00Z",
+ "updatedAt": "2026-12-27T15:30:00Z",
+ "units": {"count": 74, "unit": "Bar"},
+ "settings": {"part": 0, "pitch": "auto", "oct": "0", "tempo": 62, "repeats": true, "join": false, "alts": false},
+ "notes": null,
+ "details": {
+  "title": "Когда весна придёт",
+  "lead": "The tune for the horn, played straight, from Рыбников’s 1963 recording. A slow waltz. The bars are numbered the same as on the Fret Finder page.",
+  "facts": [
+   ["Song", "Борис Мокроусов, words by Алексей Фатьянов, from the film «Весна на Заречной улице» (1956)"],
+   ["Melody", "Read from the singer’s line; the four verses agree. His scoops and late entries are left out"],
+   ["Key", "D minor concert, the recording’s own"],
+   ["Range", "A3 to B♭4 concert, an octave above the singer"],
+   ["Meter", "6/8, two beats to the bar; each line starts on the last eighth of the bar before"],
+   ["Form", "74 bars in playing order: intro and six bars for the guitar (rests), four verses, the last two lines of verses 3 and 4 played twice, ending"],
+   ["Added", "The last three bars are ours: the first three notes of the tune, F, E, D, very slowly"]
+  ]
+ }
+}
