@@ -4,7 +4,7 @@
   <identification><creator type="composer">Pierre De Geyter</creator><encoding><software>Valve Finder</software></encoding></identification>
   <part-list><score-part id="P1"><part-name>Trumpet</part-name></score-part></part-list>
   <part id="P1">
-    <measure number="1">
+    <measure number="1" implicit="yes">
       <attributes><divisions>8</divisions><key><fifths>0</fifths><mode>major</mode></key><time><beats>2</beats><beat-type>4</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>
       <direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>112</per-minute></metronome></direction-type><sound tempo="112" /></direction>
       <note><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>1</voice><type>eighth</type></note>

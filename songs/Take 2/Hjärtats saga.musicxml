@@ -199,7 +199,7 @@
       <note><pitch><step>B</step><alter>-1</alter><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>quarter</type></note>
       <note><pitch><step>E</step><octave>4</octave></pitch><duration>1</duration><voice>1</voice><type>eighth</type></note>
     </measure>
-    <measure number="33">
+    <measure number="33" implicit="yes">
       <note><pitch><step>F</step><octave>4</octave></pitch><duration>3</duration><tie type="start" /><voice>1</voice><type>quarter</type><dot /><notations><tied type="start" /></notations></note>
       <note><pitch><step>F</step><octave>4</octave></pitch><duration>2</duration><tie type="stop" /><voice>1</voice><type>quarter</type><notations><tied type="stop" /></notations></note>
       <barline location="right"><bar-style>light-heavy</bar-style></barline>

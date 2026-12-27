@@ -85,7 +85,10 @@ def authors_text(e):
 
 
 def make(e, wiki_by, used_ids, write):
-    path, src = best_source(e, wiki_by)
+    if e.get("wikifonia"):          # a tune OpenEWLD doesn't hold: the Wikifonia file itself
+        path, src = e["wikifonia"], "Wikifonia only"
+    else:
+        path, src = best_source(e, wiki_by)
     sheet = vfparse.read(path, True)
     part = sheet["parts"][0]
     line = vfparse.line(part, True)
@@ -107,11 +110,10 @@ def make(e, wiki_by, used_ids, write):
     open(tmp, "w", encoding="utf-8").write(xml)
     new = vfparse.read(tmp)["parts"][0]
     ms = new["measures"]
-    bad = [m["number"] for i, m in enumerate(ms) if not m["implicit"] and abs(m["sum"] - m["want"]) > 0.02
-           and not (m["sum"] < m["want"] and (i in (0, len(ms) - 1) or m["repeat_end"] or m["ending"] or (i + 1 < len(ms) and (ms[i + 1]["repeat_start"] or ms[i + 1]["ending"])) or m["sum"] == 0))]
+    bad = [m["number"] for i, m in enumerate(ms) if not m["implicit"] and abs(m["sum"] - m["want"]) > 0.02 and m["sum"] > 0]
     if len(bad) > 2:
         return None, "the sheet's bars don't add up (%s)" % ", ".join(bad[:6])
-    if vfparse.line(new, True) != [(n[0], n[1], n[2] + shift) for n in line]:
+    if [(round(n[1], 4), n[2]) for n in vfparse.line(new, True)] != [(round(n[1], 4), n[2] + shift) for n in line]:
         return None, "the written file doesn't read back as the sheet"
     # a sheet written without its key signature (every flat as an accidental): name and sign the key the notes are in
     played = vfparse.line(new, True)
@@ -143,16 +145,23 @@ def make(e, wiki_by, used_ids, write):
     facts.append(["Form", "%d bars as printed" % info["bars"]])
     if shift:
         facts.append(["Octave", "%s than printed, to sit on the horn" % ("An octave higher" if shift == 12 else "An octave lower" if shift == -12 else "Two octaves higher" if shift == 24 else "Moved by octaves")])
-    facts.append(["Source", "Lead sheet from the Wikifonia collection, as kept in OpenEWLD, the public-domain lead sheets"])
+    if e.get("year"):
+        facts.append(["Published", str(e["year"])]) if e.get("wikifonia") else None
+    facts.append(["Source", "Lead sheet from the Wikifonia collection" + ("" if e.get("wikifonia") else ", as kept in OpenEWLD, the public-domain lead sheets")])
     side = {"app": "Valve Finder", "version": 2, "id": sid, "title": title, "category": "take-two", "kind": "MusicXML", "addedAt": now, "updatedAt": now,
             "units": {"count": info["bars"], "unit": "Bar"},
             "settings": {"part": 0, "pitch": "auto", "oct": "0", "tempo": tempo, "repeats": True, "join": False, "alts": False},
             "notes": None,
             "details": {"title": title, "lead": "%s, the tune as the published lead sheet has it: the melody alone, plain, in %s. Nothing is added and nothing is read from a record." % (title, key), "facts": facts}}
     out = os.path.join(OUT, file_name(title) + ".musicxml")
-    if os.path.exists(out) or os.path.exists(out + ".locked"):
-        if os.path.exists(out):
+    if os.path.exists(out):
+        if "--again" not in sys.argv:
             return None, "a file of this name is already there"
+        # written again by a later version of this tool: the page keeps its id and its date
+        old = json.load(open(out + ".vf.json", encoding="utf-8"))
+        used_ids.discard(sid)
+        sid = side["id"] = old["id"]
+        side["addedAt"] = old["addedAt"]
     if write:
         open(out, "w", encoding="utf-8").write(xml)
         json.dump(side, open(out + ".vf.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)

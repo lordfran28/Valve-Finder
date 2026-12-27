@@ -69,7 +69,7 @@
     <measure number="16">
       <note><pitch><step>C</step><octave>4</octave></pitch><duration>6</duration><voice>1</voice><type>half</type><dot /></note>
     </measure>
-    <measure number="17">
+    <measure number="17" implicit="yes">
       <note><pitch><step>C</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice><type>quarter</type></note>
       <note><rest /><duration>2</duration><voice>1</voice><type>quarter</type></note>
       <barline location="right"><bar-style>light-heavy</bar-style><repeat direction="backward" /></barline>

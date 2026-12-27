@@ -4,7 +4,7 @@
   <identification><creator type="composer">Nikolai Rimsky-Korsakov</creator><encoding><software>Valve Finder</software></encoding></identification>
   <part-list><score-part id="P1"><part-name>Trumpet</part-name></score-part></part-list>
   <part id="P1">
-    <measure number="1">
+    <measure number="1" implicit="yes">
       <attributes><divisions>10080</divisions><key><fifths>1</fifths><mode>major</mode></key><time><beats>3</beats><beat-type>4</beat-type></time><clef><sign>G</sign><line>2</line></clef></attributes>
       <direction placement="above"><direction-type><metronome><beat-unit>quarter</beat-unit><per-minute>100</per-minute></metronome></direction-type><sound tempo="100" /></direction>
       <note><pitch><step>B</step><octave>4</octave></pitch><duration>5040</duration><voice>1</voice><type>eighth</type></note>
@@ -357,7 +357,7 @@
     <measure number="55">
       <note><pitch><step>G</step><octave>4</octave></pitch><duration>30240</duration><voice>1</voice><type>half</type><dot /></note>
     </measure>
-    <measure number="56">
+    <measure number="56" implicit="yes">
       <note><pitch><step>G</step><octave>4</octave></pitch><duration>10080</duration><voice>1</voice><type>quarter</type></note>
       <note><rest /><duration>5040</duration><voice>1</voice><type>eighth</type></note>
       <barline location="right"><bar-style>light-heavy</bar-style></barline>

@@ -170,7 +170,7 @@ def main():
         tmp = "/tmp/_built.musicxml"
         open(tmp, "w", encoding="utf-8").write(xml)
         new = vfparse.read(tmp)["parts"][0]
-        bad = [m["number"] for i, m in enumerate(new["measures"]) if not m["implicit"] and abs(m["sum"] - m["want"]) > 0.02 and not (i in (0, len(new["measures"]) - 1) and m["sum"] < m["want"])]
+        bad = [m["number"] for i, m in enumerate(new["measures"]) if not m["implicit"] and abs(m["sum"] - m["want"]) > 0.02 and m["sum"] > 0]
         line_new = vfparse.line(new, True)
         if not line_new:
             report.append({"file": s["file"], "action": "leave", "reason": "the sheet came out empty"})

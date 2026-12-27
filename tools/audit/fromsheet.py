@@ -110,12 +110,31 @@ def build(sheet_path, shift, title, composer, tempo=None, want_fifths=None, unfo
         if n0 is not None:
             first_voice = vfparse.txt(n0, "voice") or "1"
             break
+    # A bar shorter than its time signature is played short by the page only when it says implicit="yes"; otherwise
+    # the page fills it with silence. So every short bar that is meant to be short is marked: the pickup, the last
+    # bar, a bar cut in two (at a line end, a repeat or an ending), a run of short bars.
+    pm = parsed["measures"]
+    def short(i):
+        return pm[i]["sum"] < pm[i]["want"] - 0.02 and pm[i]["sum"] > 0
+    implicit_at = set()
+    for pos, i in enumerate(order):
+        if not short(i):
+            continue
+        prev_i = order[pos - 1] if pos else None
+        next_i = order[pos + 1] if pos + 1 < len(order) else None
+        m = pm[i]
+        edge = (pos == 0 or next_i is None or m["repeat_end"] or m["repeat_start"] or
+                (next_i is not None and (pm[next_i]["repeat_start"] or pm[next_i]["ending"] != m["ending"])) or
+                (prev_i is not None and (pm[prev_i]["repeat_end"] or pm[prev_i]["ending"] != m["ending"])))
+        pair = ((next_i is not None and short(next_i)) or (prev_i is not None and short(prev_i)))
+        if edge or pair or els[i].get("implicit") == "yes":
+            implicit_at.add(i)
     final_key = None
     for pos, i in enumerate(order):
         m = els[i]
         st = state[i]
         num += 1
-        implicit = m.get("implicit") == "yes"
+        implicit = m.get("implicit") == "yes" or i in implicit_at
         out.append('    <measure number="%d"%s>' % (num, ' implicit="yes"' if implicit else ""))
         if last_state is None or any(st[k] != last_state[k] for k in ("div", "key", "time")):
             a = ["<attributes>"]

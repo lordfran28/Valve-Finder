@@ -197,7 +197,7 @@
       <note><pitch><step>C</step><octave>5</octave></pitch><duration>6</duration><tie type="start" /><voice>1</voice><type>half</type><dot /><notations><tied type="start" /></notations></note>
       <barline location="right"><ending number="2" type="stop" /></barline>
     </measure>
-    <measure number="39">
+    <measure number="39" implicit="yes">
       <note><pitch><step>C</step><octave>5</octave></pitch><duration>2</duration><tie type="stop" /><voice>1</voice><type>quarter</type><notations><tied type="stop" /></notations></note>
       <note><rest /><duration>2</duration><voice>1</voice><type>quarter</type></note>
       <barline location="right"><bar-style>light-heavy</bar-style></barline>
