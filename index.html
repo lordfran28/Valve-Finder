@@ -586,7 +586,9 @@ function parsePart(partEl, name){
   var measures = [];
   kids(partEl, "measure").forEach(function(m){
     var meas = {number: m.getAttribute("number") || String(measures.length+1), notes:[], repeatStart:false, repeatEnd:0, ending:null, len:0, words:""};
-    var t = 0, last = null, endingStops = false;
+    /* t is the place in the bar. Other voices move it too, and <backup> takes it back, so a bar with a second voice
+       is as long as the file says and no longer (27 December 2026). far is the furthest place reached. */
+    var t = 0, far = 0, last = null, endingStops = false;
     for (var i=0;i<m.children.length;i++){
       var el = m.children[i], n = el.nodeName;
       if (n==="attributes"){
@@ -618,21 +620,22 @@ function parsePart(partEl, name){
           else endingStops = true;
         }
       } else if (n==="forward"){
-        var fv = txt(el, "voice");
-        if (fv===null || firstVoice===null || fv===firstVoice) t += (parseFloat(txt(el, "duration")) || 0)/divisions;
+        t += (parseFloat(txt(el, "duration")) || 0)/divisions; if (t > far) far = t;
+      } else if (n==="backup"){
+        t = Math.max(0, t - (parseFloat(txt(el, "duration")) || 0)/divisions);
       } else if (n==="note"){
         var v = txt(el, "voice") || "1";
         if (firstVoice === null) firstVoice = v;
-        if (v !== firstVoice) continue;
         var grace = !!kid(el, "grace"), isChord = !!kid(el, "chord"), isRest = !!kid(el, "rest");
         var durQ = grace ? 0 : (parseFloat(txt(el, "duration")) || 0)/divisions;
+        if (v !== firstVoice){ if (!isChord){ t += durQ; if (t > far) far = t; } continue; }
         if (isChord){
           if (last && !isRest){ var cp = readPitch(el); if (cp && midiOf(cp) > midiOf(last.src)) last.src = cp; }
           continue;
         }
-        if (isRest){ t += durQ; last = null; held = null; continue; }
+        if (isRest){ t += durQ; if (t > far) far = t; last = null; held = null; continue; }
         var p = readPitch(el);
-        if (!p){ t += durQ; last = null; continue; }
+        if (!p){ t += durQ; if (t > far) far = t; last = null; continue; }
         var ties = kids(el, "tie").map(function(x){ return x.getAttribute("type"); });
         /* a fingering written in the file (a lip slur keeps the valves of its series) takes the place of the chart's */
         var fg = el.querySelector("notations technical fingering"), fgt = fg ? fg.textContent.trim().replace(/[-\s]/g, "") : "";
@@ -641,12 +644,19 @@ function parsePart(partEl, name){
           backing: !!el.getAttribute("color")};   /* a coloured note is a backing line (horns, a fill), not the lead: drawn blue */
         meas.notes.push(note); last = note;
         held = ties.indexOf("start")>=0 ? note : null;
-        t += durQ;
+        t += durQ; if (t > far) far = t;
       }
     }
     meas.ending = curEnding;
     if (endingStops) curEnding = null;
-    meas.len = m.getAttribute("implicit")==="yes" ? t : Math.max(t, timeLen);
+    /* A short bar is left short where music is written that way: the pickup (first bar), a bar cut by a repeat sign,
+       and the bar that completes it. Anywhere else a short bar is a slip in the file and still counts a whole bar,
+       so the bars after it stay on their beats. */
+    var prev = measures[measures.length - 1];
+    var cut = m.getAttribute("implicit")==="yes" || !measures.length || meas.repeatStart || meas.repeatEnd ||
+      (prev && prev.cut && Math.abs(prev.len + far - timeLen) < 0.02);
+    meas.cut = far > 0 && far < timeLen - 0.02 && !!cut;
+    meas.len = meas.cut ? far : (far === 0 && m.getAttribute("implicit")==="yes") ? 0 : Math.max(far, timeLen);
     measures.push(meas);
   });
   return {name:name, measures:measures, transpose:transpose, tempo:tempo, unit:"Bar"};
