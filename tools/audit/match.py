@@ -13,7 +13,7 @@ import titles, vfparse, compare
 
 
 def pair(site_file, sheet_path):
-    a, b = vfparse.read(site_file), vfparse.read(sheet_path)
+    a, b = vfparse.read(site_file), vfparse.read(sheet_path, True)
     side = {}
     if os.path.exists(site_file + ".vf.json"):
         side = json.load(open(site_file + ".vf.json", encoding="utf-8"))

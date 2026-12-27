@@ -76,7 +76,7 @@ def build(sheet_path, shift, title, composer, tempo=None, want_fifths=None, unfo
     part = parts[part_index]
     # read once to know each measure's place in the repeats, with the page's own reader
     names = {}
-    parsed = vfparse.read_part(part, "")
+    parsed = vfparse.read_part(part, "", True)
     els = part.findall("measure")
     order = list(range(len(els)))
     if unfold:
@@ -138,39 +138,53 @@ def build(sheet_path, shift, title, composer, tempo=None, want_fifths=None, unfo
             for b in m.findall("barline"):
                 if b.get("location") == "left":
                     out.append("      " + barline_xml(b))
+        # time is kept as the sheet writes it: a <backup> steps back, and only the first voice's notes are written,
+        # each where it sounds, with a rest wherever that voice is silent
         pending, pend_pitch = None, None
+        t, cursor, end = 0.0, 0.0, 0.0
+
         def flush():
             nonlocal pending, pend_pitch
             if pending is not None:
                 out.append("      " + note_xml(pending, shift, df, pend_pitch))
             pending, pend_pitch = None, None
+
+        def rest(d):
+            out.append("      <note><rest /><duration>%s</duration><voice>1</voice></note>" % num_text(d))
+
         for el in m:
-            if el.tag == "forward":
-                fv = vfparse.txt(el, "voice")
-                if fv is None or first_voice is None or fv == first_voice:
-                    flush()
-                    out.append("      <note><rest /><duration>%s</duration><voice>1</voice></note>" % (vfparse.txt(el, "duration") or "0"))
+            if el.tag == "backup":
+                t -= float(vfparse.txt(el, "duration") or 0)
+            elif el.tag == "forward":
+                t += float(vfparse.txt(el, "duration") or 0)      # counts only if a note follows it
             elif el.tag == "note":
                 v = vfparse.txt(el, "voice") or "1"
-                if first_voice is None:
-                    first_voice = v
-                if v != first_voice:
-                    continue
+                grace = el.find("grace") is not None
+                d = 0.0 if grace else float(vfparse.txt(el, "duration") or 0)
                 if el.find("chord") is not None:
-                    cp = vfparse.pitch_of(el)
-                    if pending is not None and cp and pend_pitch and cp["midi"] > pend_pitch["midi"]:
-                        pend_pitch = cp
+                    if v == first_voice:
+                        cp = vfparse.pitch_of(el)
+                        if pending is not None and cp and pend_pitch and cp["midi"] > pend_pitch["midi"]:
+                            pend_pitch = cp
                     continue
-                flush()
-                if el.find("rest") is not None:
-                    pending, pend_pitch = el, None
-                else:
-                    p = vfparse.pitch_of(el)
-                    if p is None:      # an unpitched note: a rest of its length
-                        out.append("      <note><rest /><duration>%s</duration><voice>1</voice></note>" % (vfparse.txt(el, "duration") or "0"))
+                if v == first_voice:
+                    flush()
+                    if t - cursor > 1e-6:
+                        rest(t - cursor)
+                    if el.find("rest") is not None:
+                        pending, pend_pitch = el, None
                     else:
-                        pending, pend_pitch = el, p
+                        p = vfparse.pitch_of(el)
+                        if p is None:
+                            rest(d)
+                        else:
+                            pending, pend_pitch = el, p
+                    cursor = t + d
+                t += d
+                end = max(end, t)
         flush()
+        if end - cursor > 1e-6:
+            rest(end - cursor)
         if not unfold:
             for b in m.findall("barline"):
                 if b.get("location") != "left":
@@ -181,6 +195,10 @@ def build(sheet_path, shift, title, composer, tempo=None, want_fifths=None, unfo
     out += ["  </part>", "</score-partwise>", ""]
     return "\n".join(out), {"fifths": final_key[0] if final_key else df, "mode": final_key[1] if final_key else "major", "bars": num,
                             "time": "%s/%s" % state[0]["time"] if state and state[0]["time"] else None}
+
+
+def num_text(x):
+    return str(int(round(x))) if abs(x - round(x)) < 1e-6 else ("%.4f" % x).rstrip("0")
 
 
 def barline_xml(b):

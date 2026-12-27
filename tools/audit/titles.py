@@ -22,6 +22,14 @@ def tune(title):
     return f
 
 
+# a page's title and the title its sheet goes by, where they differ
+ALIASES = {"c c rider": ["see see rider", "see see rider blues"], "my bonnie lies over the ocean": ["my bonnie"],
+           "struttin with some barbeque": ["struttin with some barbecue"], "peanut vendor": ["peanut vendor the el manisero"],
+           "shchedryk": ["carol of the bells"], "moonlight on the ganges": ["jenseits des ganges"],
+           "dixie": ["i wish i was in dixies land"], "black and blue": ["what did i do to be so black and blue"],
+           "trouble in mind": ["trouble in mind blues"], "man on the flying trapeze": ["daring young man on the flying trapeze"]}
+
+
 def site_songs(index="songs/index.json"):
     out = []
     for s in json.load(open(index, encoding="utf-8"))["songs"]:

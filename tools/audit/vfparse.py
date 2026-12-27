@@ -44,14 +44,15 @@ def pitch_of(n):
     return {"step": step, "alter": alter, "octave": int(octv), "midi": 12 * (int(octv) + 1) + SEMI[step] + alter}
 
 
-def read_part(part, name):
+def read_part(part, name, strict=False):
+    """strict: time is kept as written (a <backup> steps back, every <forward> counts), which the page does not do."""
     div, tempo, first_voice, time_len, held = 1.0, None, None, 4.0, None
     key, mode, time, transpose = None, None, None, None
     measures, cur_ending = [], None
     for m in part.findall("measure"):
         meas = {"number": m.get("number") or str(len(measures) + 1), "notes": [], "implicit": m.get("implicit") == "yes",
                 "repeat_start": False, "repeat_end": 0, "ending": None, "rests": 0.0}
-        t, last, ending_stops = 0.0, None, False
+        t, last, ending_stops, t_end = 0.0, None, False, 0.0
         for el in m:
             n = el.tag
             if n == "attributes":
@@ -100,15 +101,20 @@ def read_part(part, name):
                         cur_ending = nums or None
                     else:
                         ending_stops = True
+            elif n == "backup" and strict:
+                t -= float(txt(el, "duration") or 0) / div
             elif n == "forward":
                 fv = txt(el, "voice")
-                if fv is None or first_voice is None or fv == first_voice:
+                if strict or fv is None or first_voice is None or fv == first_voice:
                     t += float(txt(el, "duration") or 0) / div
             elif n == "note":
                 v = txt(el, "voice") or "1"
                 if first_voice is None:
                     first_voice = v
                 if v != first_voice:
+                    if strict and el.find("chord") is None and el.find("grace") is None:
+                        t += float(txt(el, "duration") or 0) / div
+                        t_end = max(t_end, t)
                     continue
                 grace = el.find("grace") is not None
                 chord = el.find("chord") is not None
@@ -122,6 +128,7 @@ def read_part(part, name):
                     continue
                 if rest:
                     t += dur
+                    t_end = max(t_end, t)
                     meas["rests"] += dur
                     last = held = None
                     continue
@@ -136,9 +143,12 @@ def read_part(part, name):
                 last = note
                 held = note if "start" in ties else None
                 t += dur
+                t_end = max(t_end, t)
         meas["ending"] = cur_ending
         if ending_stops:
             cur_ending = None
+        if strict:
+            t = t_end          # where the last note ends: a <forward> with nothing after it adds no length
         meas["sum"] = t
         meas["want"] = time_len
         meas["len"] = t if meas["implicit"] else max(t, time_len)
@@ -146,7 +156,7 @@ def read_part(part, name):
     return {"name": name, "measures": measures, "key": key, "mode": mode, "time": time, "tempo": tempo, "transpose": transpose or 0}
 
 
-def read_xml(path):
+def read_xml(path, strict=False):
     root = xml_root(path)
     if root.tag != "score-partwise":
         raise ValueError("not partwise MusicXML: " + root.tag)
@@ -155,7 +165,7 @@ def read_xml(path):
     mt = root.find("movement-title")
     title = ((wt.text if wt is not None else None) or (mt.text if mt is not None else None) or "").strip()
     composer = ", ".join(c.text.strip() for c in root.iter("creator") if c.text and c.get("type") in (None, "composer"))
-    all_parts = [read_part(p, names.get(p.get("id")) or "Part") for p in root.findall("part")]
+    all_parts = [read_part(p, names.get(p.get("id")) or "Part", strict) for p in root.findall("part")]
     parts = [p for p in all_parts if any(m["notes"] for m in p["measures"])]
     return {"title": title, "composer": composer, "parts": parts, "empty_parts": len(all_parts) - len(parts), "kind": "xml"}
 
@@ -208,11 +218,11 @@ def read_midi(path):
     return {"title": "", "composer": "", "parts": parts, "empty_parts": 0, "kind": "midi"}
 
 
-def read(path):
+def read(path, strict=False):
     low = path.lower()
     if low.endswith((".mid", ".midi")):
         return read_midi(path)
-    return read_xml(path)
+    return read_xml(path, strict)
 
 
 def unroll(ms):

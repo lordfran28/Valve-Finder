@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-27T05:26:39Z",
+ "generatedAt": "2026-12-27T05:31:51Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -16761,30 +16761,37 @@
    "file": "songs/Arrangements/Basin Street Blues.musicxml",
    "title": "Basin Street Blues",
    "kind": "MusicXML",
-   "sha1": "543ae7c5242a9fdfa33e1ae7cb71add98b0d1626",
+   "sha1": "9bc3b901c5268ee785f09255cbf44faa65e808df",
    "addedAt": "2026-12-04T02:04:53Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
-    "count": 33,
+    "count": 34,
     "unit": "Bar"
    },
    "group": "Standards",
    "details": {
     "title": "Basin Street Blues",
-    "lead": "Basin Street Blues, the tune as it is usually sung, in C major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "Basin Street Blues, the tune as the published lead sheet has it: the melody alone, in C major, concert C4 to E♭5. Held notes are tied and the repeats stand as printed.",
     "facts": [
      [
       "Song",
       "Spencer Williams"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
      ],
      [
       "Key",
-      "C major concert (D major for the trumpet)"
+      "C major concert"
+     ],
+     [
+      "Range",
+      "C4 to E♭5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
      ],
      [
       "Tempo",
@@ -16792,11 +16799,15 @@
      ],
      [
       "Bars",
-      "33, as written, both endings in turn"
+      "34 as printed"
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection"
+     ],
+     [
+      "Checked",
+      "26 December 2026, against the lead sheet. The page had struck held notes again or strayed from the printed line; it now follows the sheet."
      ]
     ]
    }
@@ -17186,30 +17197,37 @@
    "file": "songs/Arrangements/Moonlight Bay.musicxml",
    "title": "Moonlight Bay",
    "kind": "MusicXML",
-   "sha1": "1f2177e4102d6cc159b3f48bae99a8b54a8c2c99",
+   "sha1": "25bf4a88f2af27a8df04e246016646ea83ecdd59",
    "addedAt": "2026-12-04T02:04:53Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
-    "count": 17,
+    "count": 19,
     "unit": "Bar"
    },
    "group": "Standards",
    "details": {
     "title": "Moonlight Bay",
-    "lead": "Moonlight Bay, the tune as it is usually sung, in B♭ major, for the trumpet to read straight through: concert F4 to Eb5 (G4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "Moonlight Bay, the tune as the published lead sheet has it: the melody alone, in B♭ major, concert F4 to E♭5. Held notes are tied and the repeats stand as printed.",
     "facts": [
      [
       "Song",
       "Percy Wenrich, words by Edward Madden"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off; the chorus alone, as before"
      ],
      [
       "Key",
-      "B♭ major concert (C major for the trumpet)"
+      "B♭ major concert"
+     ],
+     [
+      "Range",
+      "F4 to E♭5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
      ],
      [
       "Tempo",
@@ -17217,11 +17235,15 @@
      ],
      [
       "Bars",
-      "17, as written, both endings in turn"
+      "19 as printed"
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection"
+     ],
+     [
+      "Checked",
+      "26 December 2026, against the lead sheet. The page had struck held notes again or strayed from the printed line; it now follows the sheet."
      ]
     ]
    }
@@ -19610,30 +19632,37 @@
    "file": "songs/Arrangements/O Sole Mio.musicxml",
    "title": "O Sole Mio",
    "kind": "MusicXML",
-   "sha1": "ff3eeb9a7d47397f3923aa0a69189e6db54462e4",
+   "sha1": "b6a06a4f08d4b5f462685ba83a08769dcab480da",
    "addedAt": "2026-12-04T02:06:47Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
-    "count": 43,
+    "count": 47,
     "unit": "Bar"
    },
    "group": "Modern popular",
    "details": {
     "title": "O Sole Mio",
-    "lead": "O Sole Mio, the tune as it is usually sung, in F major, for the trumpet to read straight through: concert C4 to F5 (D4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "O Sole Mio, the tune as the published lead sheet has it: the melody alone, in F major, concert C4 to A5. Held notes are tied and the repeats stand as printed.",
     "facts": [
      [
       "Song",
       "Eduardo di Capua, words by Giovanni Capurro"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
      ],
      [
       "Key",
-      "F major concert (G major for the trumpet)"
+      "F major concert"
+     ],
+     [
+      "Range",
+      "C4 to A5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
      ],
      [
       "Tempo",
@@ -19641,11 +19670,15 @@
      ],
      [
       "Bars",
-      "43, as written, both endings in turn"
+      "47 as printed"
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection; also in OpenEWLD, the public-domain lead sheets"
+     ],
+     [
+      "Checked",
+      "26 December 2026, against the lead sheet. The page had struck held notes again or strayed from the printed line; it now follows the sheet."
      ]
     ]
    }
@@ -21833,30 +21866,37 @@
    "file": "songs/Arrangements/Charmaine.musicxml",
    "title": "Charmaine",
    "kind": "MusicXML",
-   "sha1": "e16e15b13652bd175f39387f2ae83f350d4d7314",
+   "sha1": "4e80bc6205939b866776061a7b9b1d60a6852cb1",
    "addedAt": "2026-12-04T02:09:04Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
-    "count": 35,
+    "count": 34,
     "unit": "Bar"
    },
    "group": "Standards",
    "details": {
     "title": "Charmaine",
-    "lead": "Charmaine, the tune as it is usually sung, in E♭ major, for the trumpet to read straight through: concert Bb3 to F5 (C4 to G5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "Charmaine, the tune as the published lead sheet has it: the melody alone, in E♭ major, concert B♭3 to G5. Held notes are tied and the repeats stand as printed.",
     "facts": [
      [
       "Song",
       "Lew Pollack, Erno Rapee"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off; the chorus alone, as before"
      ],
      [
       "Key",
-      "E♭ major concert (F major for the trumpet)"
+      "E♭ major concert"
+     ],
+     [
+      "Range",
+      "B♭3 to G5 concert"
+     ],
+     [
+      "Meter",
+      "3/4"
      ],
      [
       "Tempo",
@@ -21864,11 +21904,15 @@
      ],
      [
       "Bars",
-      "35, as written, both endings in turn"
+      "34 as printed"
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection; also in OpenEWLD, the public-domain lead sheets"
+     ],
+     [
+      "Checked",
+      "26 December 2026, against the lead sheet. The page had struck held notes again or strayed from the printed line; it now follows the sheet."
      ]
     ]
    }
@@ -23577,9 +23621,8 @@
    "file": "songs/Arrangements/My Bonnie Lies over the Ocean.musicxml",
    "title": "My Bonnie Lies over the Ocean",
    "kind": "MusicXML",
-   "sha1": "708269dd1b3bac6dc602701a76823a095e074e7d",
+   "sha1": "6447d78777d54eb17c84b4ad860c42d580bf96a4",
    "addedAt": "2026-12-04T02:09:04Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
     "count": 32,
@@ -23588,19 +23631,27 @@
    "group": "Christmas and traditional",
    "details": {
     "title": "My Bonnie Lies over the Ocean",
-    "lead": "My Bonnie Lies over the Ocean, the tune as it is usually sung, in C major, for the trumpet to read straight through: concert E4 to E5 (F#4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "My Bonnie Lies over the Ocean, the tune as the published lead sheet has it: the melody alone, in C major, concert E4 to E5. Held notes are tied and the repeats stand as printed.",
     "facts": [
      [
       "Song",
       "Traditional"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
      ],
      [
       "Key",
-      "C major concert (D major for the trumpet)"
+      "C major concert"
+     ],
+     [
+      "Range",
+      "E4 to E5 concert"
+     ],
+     [
+      "Meter",
+      "3/4"
      ],
      [
       "Tempo",
@@ -23608,11 +23659,15 @@
      ],
      [
       "Bars",
-      "32, as written, both endings in turn"
+      "32 as printed"
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection"
+     ],
+     [
+      "Checked",
+      "26 December 2026, against the lead sheet. The page had struck held notes again or strayed from the printed line; it now follows the sheet."
      ]
     ]
    }
@@ -24898,30 +24953,37 @@
    "file": "songs/Arrangements/The Jazz-Me Blues.musicxml",
    "title": "The Jazz-Me Blues",
    "kind": "MusicXML",
-   "sha1": "3ead001ee830f7f54f205019de0dde7416be158b",
+   "sha1": "18b4f67c693a86ecd49c320c324cb7fbc2d707e4",
    "addedAt": "2026-12-04T02:09:04Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
-    "count": 29,
+    "count": 40,
     "unit": "Bar"
    },
    "group": "Jazz instrumentals",
    "details": {
     "title": "The Jazz-Me Blues",
-    "lead": "The Jazz-Me Blues, the tune as it is usually sung, in E♭ major, for the trumpet to read straight through: concert Bb3 to Eb5 (C4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "The Jazz-Me Blues, the tune as the published lead sheet has it: the melody alone, in E♭ major, concert B♭3 to E♭5. Held notes are tied and the repeats stand as printed.",
     "facts": [
      [
       "Song",
       "Tom Delaney"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
      ],
      [
       "Key",
-      "E♭ major concert (F major for the trumpet)"
+      "E♭ major concert"
+     ],
+     [
+      "Range",
+      "B♭3 to E♭5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
      ],
      [
       "Tempo",
@@ -24929,11 +24991,15 @@
      ],
      [
       "Bars",
-      "29, as written, both endings in turn"
+      "40 as printed"
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection"
+     ],
+     [
+      "Checked",
+      "26 December 2026, against the lead sheet. The page had struck held notes again or strayed from the printed line; it now follows the sheet."
      ]
     ]
    }
@@ -35558,30 +35624,37 @@
    "file": "songs/Arrangements/I Cried For You.musicxml",
    "title": "I Cried For You",
    "kind": "MusicXML",
-   "sha1": "82efea909e97132b4d90821ba6767185bb49792c",
+   "sha1": "a4eeae86549a7d6033317cc83aee15a854482abd",
    "addedAt": "2026-12-04T02:22:09Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
-    "count": 34,
+    "count": 40,
     "unit": "Bar"
    },
    "group": "Standards",
    "details": {
     "title": "I Cried For You",
-    "lead": "I Cried For You, the tune as it is usually sung, in F major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "I Cried For You, the tune as the published lead sheet has it: the melody alone, in F major, concert C4 to E5. Held notes are tied and the repeats stand as printed.",
     "facts": [
      [
       "Song",
       "Arthur Freed, Gus Arnheim, Abe Lyman"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
      ],
      [
       "Key",
-      "F major concert (G major for the trumpet)"
+      "F major concert"
+     ],
+     [
+      "Range",
+      "C4 to E5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
      ],
      [
       "Tempo",
@@ -35589,11 +35662,15 @@
      ],
      [
       "Bars",
-      "34, as written, both endings in turn"
+      "40 as printed"
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection"
+     ],
+     [
+      "Checked",
+      "26 December 2026, against the lead sheet. The page had struck held notes again or strayed from the printed line; it now follows the sheet."
      ]
     ]
    }
@@ -47491,9 +47568,8 @@
    "file": "songs/Arrangements/Moonlight On The Ganges.musicxml",
    "title": "Moonlight On The Ganges",
    "kind": "MusicXML",
-   "sha1": "95397dde271ccc517df12c50f0eff92d22cbdc8d",
+   "sha1": "3a03e74d5c31bbf98ceff3f8d11f32f921469225",
    "addedAt": "2026-12-04T02:27:28Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
     "count": 34,
@@ -47502,19 +47578,27 @@
    "group": "Lesser-known standards",
    "details": {
     "title": "Moonlight On The Ganges",
-    "lead": "Moonlight On The Ganges, the tune as it is usually sung, in C major, for the trumpet to read straight through: concert C4 to E5 (D4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "Moonlight On The Ganges, the tune as the published lead sheet has it: the melody alone, in C major, concert C4 to E5. Held notes are tied and the repeats stand as printed.",
     "facts": [
      [
       "Song",
       "Sherman Myers, words by Chester Wallace"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off; the chorus alone, as before"
      ],
      [
       "Key",
-      "C major concert (D major for the trumpet)"
+      "C major concert"
+     ],
+     [
+      "Range",
+      "C4 to E5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
      ],
      [
       "Tempo",
@@ -47522,11 +47606,15 @@
      ],
      [
       "Bars",
-      "34, as written, both endings in turn"
+      "34 as printed"
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection"
+     ],
+     [
+      "Checked",
+      "26 December 2026, against the lead sheet. The page had struck held notes again or strayed from the printed line; it now follows the sheet."
      ]
     ]
    }
@@ -48231,7 +48319,6 @@
    "kind": "MusicXML",
    "sha1": "e4a1e51c5d9ac973015616b679ac0ee1baed19f1",
    "addedAt": "2026-12-04T02:27:28Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
     "count": 34,
@@ -48240,19 +48327,15 @@
    "group": "Christmas and traditional",
    "details": {
     "title": "Shchedryk",
-    "lead": "Shchedryk, the tune as it is usually sung, in G major, for the trumpet to read straight through: concert B3 to E5 (C#4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "Shchedryk, the tune as it is usually sung, in G major, for the trumpet to read straight through: concert B3 to E5. A long note gives its last eighth to a breath before the next phrase.",
     "facts": [
      [
       "Song",
       "Mykola Leontovych, words by Peter Wilhousky"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
-     ],
-     [
       "Key",
-      "G major concert (A major for the trumpet)"
+      "G major concert"
      ],
      [
       "Tempo",
@@ -48264,7 +48347,11 @@
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection"
+     ],
+     [
+      "Checked",
+      "26 December 2026: the notes and their rhythm agree with the lead sheet."
      ]
     ]
    }
@@ -48364,9 +48451,8 @@
    "file": "songs/Arrangements/Struttin' With Some Barbeque.musicxml",
    "title": "Struttin' With Some Barbeque",
    "kind": "MusicXML",
-   "sha1": "a451b819094e60434a7b4f96e6fce7a53af9b6b9",
+   "sha1": "e4401b3b2059647dbd08f560ca9847ff5183b19c",
    "addedAt": "2026-12-04T02:27:28Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
     "count": 35,
@@ -48375,19 +48461,27 @@
    "group": "Jazz instrumentals",
    "details": {
     "title": "Struttin' With Some Barbeque",
-    "lead": "Struttin' With Some Barbeque, the tune as it is usually sung, in C major, for the trumpet to read straight through: concert C4 to Eb5 (D4 to F5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "Struttin' With Some Barbeque, the tune as the published lead sheet has it: the melody alone, in C major, concert C4 to E♭5. Held notes are tied and the repeats stand as printed.",
     "facts": [
      [
       "Song",
       "Louis Armstrong, words by Don Raye"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
      ],
      [
       "Key",
-      "C major concert (D major for the trumpet)"
+      "C major concert"
+     ],
+     [
+      "Range",
+      "C4 to E♭5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
      ],
      [
       "Tempo",
@@ -48395,11 +48489,15 @@
      ],
      [
       "Bars",
-      "35, as written, both endings in turn"
+      "35 as printed"
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection"
+     ],
+     [
+      "Checked",
+      "26 December 2026, against the lead sheet. The page had struck held notes again or strayed from the printed line; it now follows the sheet."
      ]
     ]
    }
@@ -49741,30 +49839,37 @@
    "file": "songs/Arrangements/Who?.musicxml",
    "title": "Who?",
    "kind": "MusicXML",
-   "sha1": "fad2a2d4ec7c75bec7a6a4f3d8b20bd15b2ebb46",
+   "sha1": "2210525a5b31602698bf96870c1c55533f0b0e27",
    "addedAt": "2026-12-04T02:27:28Z",
-   "unchecked": true,
    "category": "arrangements",
    "units": {
-    "count": 32,
+    "count": 34,
     "unit": "Bar"
    },
    "group": "Standards",
    "details": {
     "title": "Who?",
-    "lead": "Who?, the tune as it is usually sung, in D major, for the trumpet to read straight through: concert C#4 to E5 (D#4 to F#5 for the trumpet). A long note gives its last eighth to a breath before the next phrase. Not read from a sheet: the notes here are unconfirmed.",
+    "lead": "Who?, the tune as the published lead sheet has it: the melody alone, in D major, concert B3 to E5. Held notes are tied and the repeats stand as printed.",
     "facts": [
      [
       "Song",
       "Jerome Kern, words by Otto Harbach, Oscar Hammerstein II"
      ],
      [
-      "Line",
-      "Written from memory, not read from a sheet"
+      "Melody",
+      "The published lead sheet, note for note; the words and chords are left off"
      ],
      [
       "Key",
-      "D major concert (E major for the trumpet)"
+      "D major concert"
+     ],
+     [
+      "Range",
+      "B3 to E5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
      ],
      [
       "Tempo",
@@ -49772,11 +49877,15 @@
      ],
      [
       "Bars",
-      "32, as written, both endings in turn"
+      "34 as printed"
      ],
      [
       "Source",
-      "None recorded. This melody was not read from a sheet and has not been checked, so treat the notes as unconfirmed."
+      "Lead sheet from the Wikifonia collection"
+     ],
+     [
+      "Checked",
+      "26 December 2026, against the lead sheet. The page had struck held notes again or strayed from the printed line; it now follows the sheet."
      ]
     ]
    }

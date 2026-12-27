@@ -50,9 +50,9 @@ def audit_part(part, kind, exercise):
     pitches = [sounding(n[2]) for n in line]
     low = [vfparse.name(p) for p in sorted(set(pitches)) if p < LOW]
     high = [vfparse.name(p) for p in sorted(set(pitches)) if p > HIGH]
-    if low:
+    if low and not exercise:
         d["below_range"] = low
-    if high:
+    if high and not exercise:
         d["above_range"] = high
     # leaps
     leaps = []

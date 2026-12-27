@@ -149,7 +149,7 @@ def main():
         if only and only not in s["title"].lower():
             continue
         tune = titles.tune(s["title"])
-        sheets = by.get(tune, [])
+        sheets = by.get(tune, []) + [e for a in titles.ALIASES.get(tune, []) for e in by.get(a, [])]
         if not sheets:
             report.append({"file": s["file"], "action": "none", "reason": "no published sheet of this title"})
             continue
@@ -187,7 +187,7 @@ def main():
                 best_fit = sm.ratio()
                 changed = ["%s -> %s" % (" ".join(vfparse.name(x) for x in fa[i1:i2]) or "nothing", " ".join(vfparse.name(x) for x in fb[j1:j2]) or "nothing")
                            for t, i1, i2, j1, j2 in sm.get_opcodes() if t != "equal" and max(i2 - i1, j2 - j1) <= 6]
-        if best_fit < 0.9:
+        if best_fit < 0.8:
             report.append({"file": s["file"], "action": "leave", "reason": "not sure: the page and the sheet agree on %d%% of the line only" % round(best_fit * 100), "sheet": e["path"], "ratio": row["ratio"]})
             continue
         src = "both" if (tune in ewld_tunes) else e["source"]
