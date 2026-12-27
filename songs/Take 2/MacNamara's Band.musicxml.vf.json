@@ -1,0 +1,62 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-macnamara-s-band",
+ "title": "MacNamara's Band",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T05:41:55Z",
+ "updatedAt": "2026-12-27T05:41:55Z",
+ "units": {
+  "count": 39,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "MacNamara's Band",
+  "lead": "MacNamara's Band, the tune as the published lead sheet has it: the melody alone, plain, in F major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Shamus O'Connor, John J. Stamford"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "F major concert"
+   ],
+   [
+    "Range",
+    "C4 to C5 concert"
+   ],
+   [
+    "Meter",
+    "6/8"
+   ],
+   [
+    "Form",
+    "39 bars as printed"
+   ],
+   [
+    "Published",
+    "1917"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}
