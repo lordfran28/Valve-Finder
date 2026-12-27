@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-dicitencello-vuje",
+ "title": "Dicitencello vuje (A minor)",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T16:00:00Z",
+ "updatedAt": "2026-12-27T16:00:00Z",
+ "units": {
+  "count": 84,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 92,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Dicitencello vuje",
+  "lead": "The tune for the horn, played straight, from the recording. Slow and free: the singer takes his time. The bars are numbered the same as on the Fret Finder page.",
+  "facts": [
+   [
+    "Song",
+    "Rodolfo Falvo, words by Enzo Fusco, 1930"
+   ],
+   [
+    "Melody",
+    "Read from the singer on the recording; his turns and slides are left out"
+   ],
+   [
+    "Key",
+    "A minor concert, the recording’s own"
+   ],
+   [
+    "Range",
+    "E4 to F5 concert, an octave above the singer"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "84 bars in playing order: intro (rest), verse, refrain, interlude (rest), verse, refrain. The last four bars are rests under the guitar’s ending"
+   ],
+   [
+    "Second refrain",
+    "The last line climbs to the high E and holds it for two bars before the final A"
+   ]
+  ]
+ }
+}

@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-27T20:22:32Z",
+ "generatedAt": "2026-12-27T20:41:21Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -117744,6 +117744,110 @@
      [
       "Added",
       "The last three bars are ours: the first three notes of the tune, F, E, D, very slowly"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-dicitencello-vuje",
+   "file": "songs/Exp/Dicitencello vuje (A minor).musicxml.locked",
+   "title": "Dicitencello vuje (A minor)",
+   "kind": "MusicXML",
+   "sha1": "7966d48973b13f204dc705d9b9227ea0477638c0",
+   "addedAt": "2026-12-27T16:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 84,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Dicitencello vuje",
+    "lead": "The tune for the horn, played straight, from the recording. Slow and free: the singer takes his time. The bars are numbered the same as on the Fret Finder page.",
+    "facts": [
+     [
+      "Song",
+      "Rodolfo Falvo, words by Enzo Fusco, 1930"
+     ],
+     [
+      "Melody",
+      "Read from the singer on the recording; his turns and slides are left out"
+     ],
+     [
+      "Key",
+      "A minor concert, the recording’s own"
+     ],
+     [
+      "Range",
+      "E4 to F5 concert, an octave above the singer"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "84 bars in playing order: intro (rest), verse, refrain, interlude (rest), verse, refrain. The last four bars are rests under the guitar’s ending"
+     ],
+     [
+      "Second refrain",
+      "The last line climbs to the high E and holds it for two bars before the final A"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-send-her-to-me",
+   "file": "songs/Exp/Send Her to Me (B major).musicxml.locked",
+   "title": "Send Her to Me (B major)",
+   "kind": "MusicXML",
+   "sha1": "9027dc44a03656c96378f264bde7c31b1a898ba9",
+   "addedAt": "2026-12-27T17:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 87,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Send Her to Me",
+    "lead": "The tune for the horn, played straight, from Wayne Chance’s recording. A slow doo-wop ballad in 6/8. The bars are numbered the same as on the Fret Finder page.",
+    "facts": [
+     [
+      "Song",
+      "Send Her to Me, as recorded by Wayne Chance"
+     ],
+     [
+      "Melody",
+      "Read from the singer’s line. He sings about an eighth behind the beat and bends many notes; here each note sits on its eighth and the bends are left out"
+     ],
+     [
+      "Key",
+      "B major concert, a minor third below the recording (D major), the same as the guitar page"
+     ],
+     [
+      "Range",
+      "F♯3 to F♯5 concert, an octave above the singer. The low F♯3 is one pickup note in bar 8; the F♯5 is one held note in bar 55"
+     ],
+     [
+      "Meter",
+      "6/8, two beats to the bar, about 67 beats a minute"
+     ],
+     [
+      "Form",
+      "87 bars in playing order: intro (rests), verse, verse, bridge, verse, coda, ending"
+     ],
+     [
+      "Blue notes",
+      "D natural in bars 15, 31, 63 and in the bridge (bars 43–44, 51–52), A natural in bars 40 and 48: he sings them so"
+     ],
+     [
+      "Less sure",
+      "The coda (bars 73–85) is half talked on the recording; its notes are the nearest plain ones. Bars 23–24 and 71–72 are wordless on the recording"
+     ],
+     [
+      "Added",
+      "The last two bars are ours: the title line once more, very slowly, B three times and F♯"
      ]
     ]
    }

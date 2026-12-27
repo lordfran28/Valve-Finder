@@ -1,0 +1,28 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-send-her-to-me",
+ "title": "Send Her to Me (B major)",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T17:00:00Z",
+ "updatedAt": "2026-12-27T17:00:00Z",
+ "units": {"count": 87, "unit": "Bar"},
+ "settings": {"part": 0, "pitch": "auto", "oct": "0", "tempo": 67, "repeats": true, "join": false, "alts": false},
+ "notes": null,
+ "details": {
+  "title": "Send Her to Me",
+  "lead": "The tune for the horn, played straight, from Wayne Chance’s recording. A slow doo-wop ballad in 6/8. The bars are numbered the same as on the Fret Finder page.",
+  "facts": [
+   ["Song", "Send Her to Me, as recorded by Wayne Chance"],
+   ["Melody", "Read from the singer’s line. He sings about an eighth behind the beat and bends many notes; here each note sits on its eighth and the bends are left out"],
+   ["Key", "B major concert, a minor third below the recording (D major), the same as the guitar page"],
+   ["Range", "F♯3 to F♯5 concert, an octave above the singer. The low F♯3 is one pickup note in bar 8; the F♯5 is one held note in bar 55"],
+   ["Meter", "6/8, two beats to the bar, about 67 beats a minute"],
+   ["Form", "87 bars in playing order: intro (rests), verse, verse, bridge, verse, coda, ending"],
+   ["Blue notes", "D natural in bars 15, 31, 63 and in the bridge (bars 43–44, 51–52), A natural in bars 40 and 48: he sings them so"],
+   ["Less sure", "The coda (bars 73–85) is half talked on the recording; its notes are the nearest plain ones. Bars 23–24 and 71–72 are wordless on the recording"],
+   ["Added", "The last two bars are ours: the title line once more, very slowly, B three times and F♯"]
+  ]
+ }
+}
