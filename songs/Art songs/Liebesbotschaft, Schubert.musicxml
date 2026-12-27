@@ -1753,7 +1753,7 @@
         <voice>1</voice>
         </note>
       </measure>
-    <measure number="31">
+    <measure number="31" implicit="yes">
       <note>
         <rest />
         <duration>8</duration>
@@ -1764,7 +1764,7 @@
         <bar-style>none</bar-style>
         </barline>
       </measure>
-    <measure number="32">
+    <measure number="32" implicit="yes">
       <note>
         <rest />
         <duration>8</duration>

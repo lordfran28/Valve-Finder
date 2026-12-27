@@ -982,7 +982,7 @@
         <type>half</type>
         </note>
       </measure>
-    <measure number="20">
+    <measure number="20" implicit="yes">
       <note>
         <rest />
         <duration>12</duration>
@@ -993,7 +993,7 @@
         <bar-style>none</bar-style>
         </barline>
       </measure>
-    <measure number="21">
+    <measure number="21" implicit="yes">
       <attributes>
         <key>
           <fifths>-3</fifths>

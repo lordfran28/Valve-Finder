@@ -1936,7 +1936,7 @@
         <voice>1</voice>
         </note>
       </measure>
-    <measure number="24">
+    <measure number="24" implicit="yes">
       <note>
         <rest />
         <duration>8</duration>
@@ -1954,7 +1954,7 @@
         <repeat direction="backward" times="3" />
         </barline>
       </measure>
-    <measure number="25">
+    <measure number="25" implicit="yes">
       <note>
         <pitch>
           <step>C</step>

@@ -39,7 +39,7 @@
       </score-part>
     </part-list>
   <part id="P1">
-    <measure number="5">
+    <measure number="5" implicit="yes">
       <attributes>
         <divisions>24</divisions>
         <key>
@@ -92,7 +92,7 @@
         <ending number="1" type="stop" />
         </barline>
       </measure>
-    <measure number="6">
+    <measure number="6" implicit="yes">
       <barline location="left">
         <bar-style>heavy-light</bar-style>
         <repeat direction="forward" />
@@ -1941,7 +1941,7 @@
         <voice>1</voice>
         </note>
       </measure>
-    <measure number="25">
+    <measure number="25" implicit="yes">
       <note>
         <rest />
         <duration>24</duration>
