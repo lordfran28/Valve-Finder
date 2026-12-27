@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-the-band-played-on",
+ "title": "The Band Played On",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T05:34:20Z",
+ "updatedAt": "2026-12-27T05:34:20Z",
+ "units": {
+  "count": 34,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "The Band Played On",
+  "lead": "The Band Played On, the tune as the published lead sheet has it: the melody alone, plain, in G major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Charles B. Ward"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "G major concert"
+   ],
+   [
+    "Range",
+    "D4 to C5 concert"
+   ],
+   [
+    "Meter",
+    "3/4"
+   ],
+   [
+    "Form",
+    "34 bars as printed"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection, as kept in OpenEWLD, the public-domain lead sheets"
+   ]
+  ]
+ }
+}

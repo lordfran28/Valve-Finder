@@ -113,6 +113,16 @@ def make(e, wiki_by, used_ids, write):
         return None, "the sheet's bars don't add up (%s)" % ", ".join(bad[:6])
     if vfparse.line(new, True) != [(n[0], n[1], n[2] + shift) for n in line]:
         return None, "the written file doesn't read back as the sheet"
+    # a sheet written without its key signature (every flat as an accidental): name and sign the key the notes are in
+    played = vfparse.line(new, True)
+    def outside(k):
+        scale = {((k * 7) % 12 + x) % 12 for x in (0, 2, 4, 5, 7, 9, 11)}
+        return sum(1 for n in played if n[2] % 12 not in scale) / len(played)
+    if outside(info["fifths"]) > 0.2:
+        fits = [k for k in range(-6, 7) if outside(k) < 0.03 and played[-1][2] % 12 in ((k * 7) % 12, (k * 7 + 9) % 12)]
+        if len(fits) == 1:
+            xml = xml.replace("<fifths>%d</fifths>" % info["fifths"], "<fifths>%d</fifths>" % fits[0], 1)
+            info["fifths"] = fits[0]
     mode = mode_of(new, info["fifths"], info["mode"])
     key = fromsheet.key_name(info["fifths"], mode)
     sid = "take2-sheet-" + slug(title)
@@ -159,7 +169,7 @@ def main():
     used = {s["id"] for s in json.load(open("songs/index.json", encoding="utf-8"))["songs"]}
     done, skipped = [], []
     for e in todo:
-        e["tune"] = titles.tune(e["title"])
+        e["tune"] = titles.tune(e.get("sheet_title") or e["title"])
         try:
             r, why = make(e, wiki_by, used, write)
         except Exception as x:

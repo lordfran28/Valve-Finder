@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-l-internationale",
+ "title": "L'Internationale",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T05:34:19Z",
+ "updatedAt": "2026-12-27T05:34:19Z",
+ "units": {
+  "count": 64,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 112,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "L'Internationale",
+  "lead": "L'Internationale, the tune as the published lead sheet has it: the melody alone, plain, in C major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Pierre De Geyter"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "C major concert"
+   ],
+   [
+    "Range",
+    "E4 to G5 concert"
+   ],
+   [
+    "Meter",
+    "2/4"
+   ],
+   [
+    "Form",
+    "64 bars as printed"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection, as kept in OpenEWLD, the public-domain lead sheets"
+   ]
+  ]
+ }
+}

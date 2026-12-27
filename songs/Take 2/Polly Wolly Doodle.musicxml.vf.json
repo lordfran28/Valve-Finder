@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-polly-wolly-doodle",
+ "title": "Polly Wolly Doodle",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T05:34:19Z",
+ "updatedAt": "2026-12-27T05:34:19Z",
+ "units": {
+  "count": 17,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Polly Wolly Doodle",
+  "lead": "Polly Wolly Doodle, the tune as the published lead sheet has it: the melody alone, plain, in C major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Traditional"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "C major concert"
+   ],
+   [
+    "Range",
+    "B3 to G4 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "17 bars as printed"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection, as kept in OpenEWLD, the public-domain lead sheets"
+   ]
+  ]
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-the-teddy-bears-picnic",
+ "title": "The Teddy Bears' Picnic",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T05:34:20Z",
+ "updatedAt": "2026-12-27T05:34:20Z",
+ "units": {
+  "count": 75,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "The Teddy Bears' Picnic",
+  "lead": "The Teddy Bears' Picnic, the tune as the published lead sheet has it: the melody alone, plain, in E♭ major. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "John W. Bratton"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "E♭ major concert"
+   ],
+   [
+    "Range",
+    "G3 to G5 concert"
+   ],
+   [
+    "Meter",
+    "6/8"
+   ],
+   [
+    "Form",
+    "75 bars as printed"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection, as kept in OpenEWLD, the public-domain lead sheets"
+   ]
+  ]
+ }
+}
