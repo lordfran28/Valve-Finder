@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-27T21:02:18Z",
+ "generatedAt": "2026-12-27T21:33:42Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -117956,6 +117956,58 @@
      [
       "Held notes",
       "Bars 41–42 and 91–93 are the last word of the chorus, held"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-noch-gubin",
+   "file": "songs/Exp/Ночь (A minor).musicxml.locked",
+   "title": "Ночь (A minor)",
+   "kind": "MusicXML",
+   "sha1": "caebdb554be4e0e0e1f9ff195d02b0817f02022c",
+   "addedAt": "2026-12-27T22:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 87,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Ночь",
+    "lead": "The tune for the horn, played straight, a minor third under the record. The record’s opening figure stands at the start and again in the middle, under the word Riff. The bars are numbered the same as on the Fret Finder page.",
+    "facts": [
+     [
+      "Song",
+      "Андрей Губин, «Ночь»"
+     ],
+     [
+      "Melody",
+      "Read from the singer’s voice on the record, each part read on all its repeats"
+     ],
+     [
+      "Key",
+      "A minor concert; the record is in C minor"
+     ],
+     [
+      "Range",
+      "B3 to D5 concert"
+     ],
+     [
+      "Meter",
+      "4/4, 110 to the quarter (the record: 122)"
+     ],
+     [
+      "Form",
+      "87 bars in playing order: riff, verse, chorus in two parts, link, verse, chorus, riff, chorus, ending"
+     ],
+     [
+      "Riff",
+      "Bars 1–4 and 55–58: the top notes of the record’s keyboard figure, in its rhythm"
+     ],
+     [
+      "Added",
+      "Bars 29–30 are rests, as the singer rests there. The ending, bars 83–87, is ours: the riff’s top notes as half notes, then A falling to G♯, and A."
      ]
     ]
    }

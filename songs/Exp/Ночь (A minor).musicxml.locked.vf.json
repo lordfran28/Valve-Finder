@@ -1,0 +1,62 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-noch-gubin",
+ "title": "Ночь (A minor)",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T22:00:00Z",
+ "updatedAt": "2026-12-27T22:00:00Z",
+ "units": {
+  "count": 87,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 110,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Ночь",
+  "lead": "The tune for the horn, played straight, a minor third under the record. The record’s opening figure stands at the start and again in the middle, under the word Riff. The bars are numbered the same as on the Fret Finder page.",
+  "facts": [
+   [
+    "Song",
+    "Андрей Губин, «Ночь»"
+   ],
+   [
+    "Melody",
+    "Read from the singer’s voice on the record, each part read on all its repeats"
+   ],
+   [
+    "Key",
+    "A minor concert; the record is in C minor"
+   ],
+   [
+    "Range",
+    "B3 to D5 concert"
+   ],
+   [
+    "Meter",
+    "4/4, 110 to the quarter (the record: 122)"
+   ],
+   [
+    "Form",
+    "87 bars in playing order: riff, verse, chorus in two parts, link, verse, chorus, riff, chorus, ending"
+   ],
+   [
+    "Riff",
+    "Bars 1–4 and 55–58: the top notes of the record’s keyboard figure, in its rhythm"
+   ],
+   [
+    "Added",
+    "Bars 29–30 are rests, as the singer rests there. The ending, bars 83–87, is ours: the riff’s top notes as half notes, then A falling to G♯, and A."
+   ]
+  ]
+ }
+}
