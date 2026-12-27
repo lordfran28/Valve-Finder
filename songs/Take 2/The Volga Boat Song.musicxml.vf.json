@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-the-volga-boat-song",
+ "title": "The Volga Boat Song",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T05:49:27Z",
+ "updatedAt": "2026-12-27T05:49:27Z",
+ "units": {
+  "count": 22,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "The Volga Boat Song",
+  "lead": "The Volga Boat Song, the tune as the published lead sheet has it: the melody alone, plain, in A minor. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Traditional Russian"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "A minor concert"
+   ],
+   [
+    "Range",
+    "A3 to F5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "22 bars as printed"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

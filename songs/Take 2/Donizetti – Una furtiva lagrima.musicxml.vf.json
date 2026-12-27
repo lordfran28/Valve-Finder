@@ -1,0 +1,58 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-donizetti-una-furtiva-lagrima",
+ "title": "Donizetti – Una furtiva lagrima",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T05:49:34Z",
+ "updatedAt": "2026-12-27T05:49:34Z",
+ "units": {
+  "count": 41,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Donizetti – Una furtiva lagrima",
+  "lead": "Donizetti – Una furtiva lagrima, the tune as the published lead sheet has it: the melody alone, plain, in B♭ minor. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Gaetano Donizetti"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "B♭ minor concert"
+   ],
+   [
+    "Range",
+    "F4 to A5 concert"
+   ],
+   [
+    "Meter",
+    "6/8"
+   ],
+   [
+    "Form",
+    "41 bars as printed"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}

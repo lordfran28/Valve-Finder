@@ -100,7 +100,7 @@ def make(e, wiki_by, used_ids, write):
         shift += 12
     while hi + shift > HIGH and lo + shift - 12 >= LOW:
         shift -= 12
-    if hi + shift > HIGH + 3:
+    if hi + shift > HIGH:
         return None, "runs %s to %s, wider than the horn" % (vfparse.name(lo), vfparse.name(hi))
     title = e["title"]
     composer = authors_text(e)

@@ -1,0 +1,62 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "take2-sheet-bach-bourree-lute-suite-in-e-minor",
+ "title": "Bach – Bourrée, Lute Suite in E minor",
+ "category": "take-two",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T05:49:31Z",
+ "updatedAt": "2026-12-27T05:49:31Z",
+ "units": {
+  "count": 25,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 100,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Bach – Bourrée, Lute Suite in E minor",
+  "lead": "Bach – Bourrée, Lute Suite in E minor, the tune as the published lead sheet has it: the melody alone, plain, in E minor. Nothing is added and nothing is read from a record.",
+  "facts": [
+   [
+    "Song",
+    "Johann Sebastian Bach"
+   ],
+   [
+    "Melody",
+    "The published lead sheet, note for note; the words and chords are left off"
+   ],
+   [
+    "Key",
+    "E minor concert"
+   ],
+   [
+    "Range",
+    "E♭4 to B5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "25 bars as printed"
+   ],
+   [
+    "Octave",
+    "An octave higher than printed, to sit on the horn"
+   ],
+   [
+    "Source",
+    "Lead sheet from the Wikifonia collection"
+   ]
+  ]
+ }
+}
