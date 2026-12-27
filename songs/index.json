@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-27T20:41:21Z",
+ "generatedAt": "2026-12-27T21:02:18Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -117701,6 +117701,62 @@
    }
   },
   {
+   "id": "exp-stariy-klen",
+   "file": "songs/Exp/Старый клён (D minor, then E minor).musicxml.locked",
+   "title": "Старый клён (D minor, then E minor)",
+   "kind": "MusicXML",
+   "sha1": "5d7d0698f555cd2d6e841c26fed9b15ebc9aab8e",
+   "addedAt": "2026-12-27T15:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 148,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Старый клён",
+    "lead": "The sung tune for the horn, played straight, from Вячеслав Ольховский’s recording. Bars 1 to 124 are numbered the same as on the Fret Finder page. After the song’s last bar, under Solo, comes the record’s accordion solo set for the horn.",
+    "facts": [
+     [
+      "Song",
+      "Александра Пахмутова, words by Михаил Матусовский, from the film «Девчата» (1961)"
+     ],
+     [
+      "Melody",
+      "Read from the record’s voice and checked against the accordion, which plays the same tune in the opening. Written as the tune goes; the singer lands several long notes a little flat"
+     ],
+     [
+      "Key",
+      "D minor concert to bar 80, E minor from bar 81: the recording’s own keys"
+     ],
+     [
+      "Range",
+      "C4 to D5 concert in the song, D4 to G5 in the solo"
+     ],
+     [
+      "Meter",
+      "4/4 at about 147; bars 117 and 118 are two-beat bars, the held note and the way back in"
+     ],
+     [
+      "Form",
+      "Bars 1–8 rest (the opening), three verses each with the chorus twice, bars 81–96 rest while the accordion plays, the first verse again in E minor, chorus, ending"
+     ],
+     [
+      "Solo",
+      "Bars 125–148: the accordion’s solo from the record (2:11 to 2:50), its top line note for note in time, at the pitch it sounds, in E minor. Bars 125–140 belong to bars 81–96 of the Fret Finder page. Bars 141–148 are the record’s second time round the chorus, which the guitar page leaves out; over the guitar, play them on the chords of bars 89–96 again"
+     ],
+     [
+      "Left out",
+      "The accordion’s grace notes: a D sharp before the E in bar 130, a slide up to B in bar 130, a B before the A in bar 131, an A flicked over the G in bar 142. Its lower voice, a third under the line in bars 125–130, is not written"
+     ],
+     [
+      "Not checked",
+      "By ear: nothing. The notes were read from pictures and note lists of the recording"
+     ]
+    ]
+   }
+  },
+  {
    "id": "exp-kogda-vesna-pridyot",
    "file": "songs/Exp/Когда весна придёт (D minor).musicxml.locked",
    "title": "Когда весна придёт (D minor)",
@@ -117848,6 +117904,58 @@
      [
       "Added",
       "The last two bars are ours: the title line once more, very slowly, B three times and F♯"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-ty-moy-bog",
+   "file": "songs/Exp/Ты мой бог (A minor).musicxml.locked",
+   "title": "Ты мой бог (A minor)",
+   "kind": "MusicXML",
+   "sha1": "852564ae471b9c8e063bad8b6a4726b7eaca6c52",
+   "addedAt": "2026-12-27T20:30:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 96,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Ты мой бог",
+    "lead": "The sung tune for the horn, played straight, and the record’s wordless line over the opening. Slow, about 72. The bars are numbered the same as on the Fret Finder page, so the horn can play over the guitar.",
+    "facts": [
+     [
+      "Song",
+      "Sung by Ирина Понаровская; from the recording sent, 5:08"
+     ],
+     [
+      "Melody",
+      "Read from her separated voice bar by bar; both verses and all six choruses read together, ornaments left out"
+     ],
+     [
+      "Key",
+      "A minor concert, B minor from bar 75. The record is in F minor and G minor"
+     ],
+     [
+      "Range",
+      "B3 to G5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "96 bars in playing order: intro, verse, chorus twice, verse, chorus twice, chorus twice a step higher, ending"
+     ],
+     [
+      "Instrumental bars",
+      "Bars 1–6 (marked Intro): the wordless line she sings over the opening. Bar 7: the keyboard riff of the minor vamp. Bars 94–96 (marked Ending, very slowly): the chorus’s three notes once more, D, C sharp, B; these three bars are ours"
+     ],
+     [
+      "Held notes",
+      "Bars 41–42 and 91–93 are the last word of the chorus, held"
      ]
     ]
    }

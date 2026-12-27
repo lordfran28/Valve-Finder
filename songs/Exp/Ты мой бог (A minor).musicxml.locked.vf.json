@@ -1,0 +1,62 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-ty-moy-bog",
+ "title": "Ты мой бог (A minor)",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T20:30:00Z",
+ "updatedAt": "2026-12-27T20:30:00Z",
+ "units": {
+  "count": 96,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 72,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Ты мой бог",
+  "lead": "The sung tune for the horn, played straight, and the record’s wordless line over the opening. Slow, about 72. The bars are numbered the same as on the Fret Finder page, so the horn can play over the guitar.",
+  "facts": [
+   [
+    "Song",
+    "Sung by Ирина Понаровская; from the recording sent, 5:08"
+   ],
+   [
+    "Melody",
+    "Read from her separated voice bar by bar; both verses and all six choruses read together, ornaments left out"
+   ],
+   [
+    "Key",
+    "A minor concert, B minor from bar 75. The record is in F minor and G minor"
+   ],
+   [
+    "Range",
+    "B3 to G5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "96 bars in playing order: intro, verse, chorus twice, verse, chorus twice, chorus twice a step higher, ending"
+   ],
+   [
+    "Instrumental bars",
+    "Bars 1–6 (marked Intro): the wordless line she sings over the opening. Bar 7: the keyboard riff of the minor vamp. Bars 94–96 (marked Ending, very slowly): the chorus’s three notes once more, D, C sharp, B; these three bars are ours"
+   ],
+   [
+    "Held notes",
+    "Bars 41–42 and 91–93 are the last word of the chorus, held"
+   ]
+  ]
+ }
+}
