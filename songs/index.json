@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-28T01:55:14Z",
+ "generatedAt": "2026-12-28T01:58:01Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -117848,6 +117848,62 @@
      [
       "Second refrain",
       "The last line climbs to the high E and holds it for two bars before the final A"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-raindrops-keep-fallin-on-my-head",
+   "file": "songs/Exp/Raindrops Keep Fallin’ on My Head (D♭ major).musicxml.locked",
+   "title": "Raindrops Keep Fallin’ on My Head (D♭ major)",
+   "kind": "MusicXML",
+   "sha1": "b7f97c18f360c85a994b54428ecfbd1ddb991ae8",
+   "addedAt": "2026-12-27T16:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 75,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Raindrops Keep Fallin’ on My Head",
+    "lead": "The tune for the horn, played straight, as Dean Martin sings it on his 1970 record. The bars are numbered the same as on the Fret Finder page.",
+    "facts": [
+     [
+      "Song",
+      "Burt Bacharach and Hal David, 1969"
+     ],
+     [
+      "Melody",
+      "Read from the record’s voice, the four verses together, an octave above the singer"
+     ],
+     [
+      "Key",
+      "D♭ major concert, the record’s own"
+     ],
+     [
+      "Range",
+      "C4 to C5 concert in the song; D♭5 once in the tag"
+     ],
+     [
+      "Meter",
+      "4/4, swung eighths, about 108"
+     ],
+     [
+      "Form",
+      "75 bars in playing order: intro (rest), two verses, bridge, verse, ten bars where a choir takes the bridge (the singer’s three bars, then rest), the verse again, tag, ending"
+     ],
+     [
+      "Tag",
+      "Bar 66 is the singer’s last note, F. From bar 67 the horn has the closing figure the choir sings: A♭, B♭, three times, one short D♭, then B♭ falling to A♭. It was read from a full band and choir and is less certain than the song itself."
+     ],
+     [
+      "Added",
+      "Bars 72 to 75 are not on the record. They are the ending of the Fret Finder page: the first line once more, very slowly, then B♭, A, A♭."
+     ],
+     [
+      "Left out",
+      "The slides and turns Dean Martin puts on the long notes, and his pickups, which change from verse to verse."
      ]
     ]
    }
