@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-28T02:00:54Z",
+ "generatedAt": "2026-12-28T02:06:14Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -118016,6 +118016,50 @@
      [
       "Ending",
       "Bars 99–103 have no words on the recording. Bars 104–106 are rests for the horn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-heart-and-soul-backing-2",
+   "file": "songs/Exp/Heart and Soul, second trumpet (D major).musicxml.locked",
+   "title": "Heart and Soul, second trumpet (D major)",
+   "kind": "MusicXML",
+   "sha1": "38d4efc167ec97ec23ba41985817fa117beb32f3",
+   "addedAt": "2026-12-27T20:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 61,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Heart and Soul, second trumpet",
+    "lead": "The second trumpet to the backing part of Heart and Soul. It plays only where two horns help: the second verse, the first half of the bridge, the instrumental and the ending.",
+    "facts": [
+     [
+      "Goes with",
+      "The Fret Finder page Heart and Soul, D major. Same 61 bars, same numbers, same section names. Play it over the page’s guitar track, or record it there"
+     ],
+     [
+      "Key",
+      "D major concert, as on Dean Martin’s recording and the guitar page"
+     ],
+     [
+      "Range",
+      "C♯4 to F♯5 concert"
+     ],
+     [
+      "Meter",
+      "4/4, about 92. The off-beat eighths are written straight; swing them, the second one late, as the guitar does"
+     ],
+     [
+      "Time",
+      "The guitar track follows the recording: it slows down in bar 3, stops in bar 54 and is free from there to the end. Listen for the guitar in those bars rather than count"
+     ],
+     [
+      "With the first",
+      "The same rhythm, a third or a sixth below. The song is complete without it"
      ]
     ]
    }
