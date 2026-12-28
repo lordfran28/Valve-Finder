@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-28T02:06:14Z",
+ "generatedAt": "2026-12-28T02:07:16Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -118016,6 +118016,62 @@
      [
       "Ending",
       "Bars 99–103 have no words on the recording. Bars 104–106 are rests for the horn"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-heart-and-soul-backing",
+   "file": "songs/Exp/Heart and Soul, backing trumpet (D major).musicxml.locked",
+   "title": "Heart and Soul, backing trumpet (D major)",
+   "kind": "MusicXML",
+   "sha1": "2dcc9bf303b17aab470a7258e41e8acee2ba43ea",
+   "addedAt": "2026-12-27T20:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 61,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Heart and Soul, backing trumpet",
+    "lead": "A trumpet part to record over the guitar. It is not the tune: it plays the intro line, answers in the gaps between the sung phrases, holds a few notes behind the long words, and closes the song.",
+    "facts": [
+     [
+      "Goes with",
+      "The Fret Finder page Heart and Soul, D major. Same 61 bars, same numbers, same section names. Play it over the page’s guitar track, or record it there"
+     ],
+     [
+      "Key",
+      "D major concert, as on Dean Martin’s recording and the guitar page"
+     ],
+     [
+      "Range",
+      "E4 to A5 concert. A5 comes in bars 13, 15, 17, 35, 44 and 53"
+     ],
+     [
+      "Meter",
+      "4/4, about 92. The off-beat eighths are written straight; swing them, the second one late, as the guitar does"
+     ],
+     [
+      "Time",
+      "The guitar track follows the recording: it slows down in bar 3, stops in bar 54 and is free from there to the end. Listen for the guitar in those bars rather than count"
+     ],
+     [
+      "From the recording",
+      "The line of bars 21–24, one half step to a chord, which the strings play; the climb in bars 37–38; the fall in bar 58, which is the top of the band’s chords"
+     ],
+     [
+      "Ours",
+      "Everything else: the answers, the held notes, the lines in the instrumental and the last two bars"
+     ],
+     [
+      "Where to stay soft",
+      "Bars 13–15 and 21–24, where he sings over held notes. The rest lies mostly where he breathes or holds"
+     ],
+     [
+      "Rests",
+      "Bars 6–8, 30 and 55 are empty on purpose"
      ]
     ]
    }
