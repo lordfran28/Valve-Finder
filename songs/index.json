@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-28T01:54:16Z",
+ "generatedAt": "2026-12-28T01:55:14Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -118008,6 +118008,62 @@
      [
       "Held notes",
       "Bars 41–42 and 91–93 are the last word of the chorus, held"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-youre-nobody",
+   "file": "songs/Exp/You’re Nobody Till Somebody Loves You (E♭, then E major).musicxml.locked",
+   "title": "You’re Nobody Till Somebody Loves You (E♭, then E major)",
+   "kind": "MusicXML",
+   "sha1": "bd789e4aa85b6fa5101a1c1a6b3d3ce429ba1f5a",
+   "addedAt": "2026-12-27T21:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 52,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "You’re Nobody Till Somebody Loves You",
+    "lead": "The tune for the horn, played straight, from Dean Martin’s recording. An easy swing. The bars are numbered the same as on the Fret Finder page.",
+    "facts": [
+     [
+      "Song",
+      "Russ Morgan, Larry Stock and James Cavanaugh; as recorded by Dean Martin"
+     ],
+     [
+      "Melody",
+      "Read from his singing. He bends and delays many notes; here each one sits on its beat or half beat"
+     ],
+     [
+      "Key",
+      "E♭ major concert, then E major from bar 34, the same as the guitar page. The file itself lies between keys: it starts between D and E♭"
+     ],
+     [
+      "Range",
+      "B♭3 to C♯5 concert, an octave above the singer"
+     ],
+     [
+      "Meter",
+      "4/4, swung eighths, about 108"
+     ],
+     [
+      "Form",
+      "52 bars in playing order: one bar of intro (you come in on beat 4), first half, second half, the second half again in E, ending"
+     ],
+     [
+      "Chorus",
+      "On the recording the chorus sings bars 34 to 36; the tune here is his own earlier line, a half step higher"
+     ],
+     [
+      "Less sure",
+      "Bar 27: the note on the diminished chord lies between F and G♭ on the recording and is written G♭"
+     ],
+     [
+      "Added",
+      "The last three bars are ours: the first notes once more, very slowly, G♯ three times, F♯, G♯"
      ]
     ]
    }
