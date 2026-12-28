@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-28T03:44:26Z",
+ "generatedAt": "2026-12-28T04:09:32Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -118336,6 +118336,66 @@
      [
       "Added",
       "The last three bars are ours: the last five notes of the tune, very slowly, F♯ E A B D. On the recording a choir repeats the title on one note there and the band fades"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-you-still-believe-in-me",
+   "file": "songs/Exp/You Still Believe in Me (E major).musicxml.locked",
+   "title": "You Still Believe in Me (E major)",
+   "kind": "MusicXML",
+   "sha1": "68229705d23b186aaeb8a672628c4f0547713327",
+   "addedAt": "2026-12-27T21:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 56,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "You Still Believe in Me",
+    "lead": "The sung tune for the horn, played straight, from the Beach Boys’ recording. The bars are numbered the same as on the Fret Finder page.",
+    "facts": [
+     [
+      "Song",
+      "You Still Believe in Me, by Brian Wilson and Tony Asher, as recorded by the Beach Boys"
+     ],
+     [
+      "Melody",
+      "Read from the singer’s line. He slides into many notes; the slides are left out"
+     ],
+     [
+      "Key",
+      "E major concert, a fifth below the recording (B major), the same as the guitar page"
+     ],
+     [
+      "Range",
+      "A3 to E5 concert, an octave above the baritone. The A3 is one short note in bars 6, 9, 21 and 24"
+     ],
+     [
+      "Meter",
+      "4/4, about 89 beats a minute"
+     ],
+     [
+      "Form",
+      "56 bars in playing order: intro (rests), two verses, the tune without words, four bars’ rest where the guitar has it, the tune again twice, ending"
+     ],
+     [
+      "Without words",
+      "Bars 36–39, 44–47 and 49–52 are the tune the recording opens with. A plucked piano plays it first; the horn rests there"
+     ],
+     [
+      "Outside the key",
+      "F natural in bars 14 and 29, D natural in bars 12 and 27, C natural in bars 19 and 34"
+     ],
+     [
+      "Less sure",
+      "Bars 17–18 and 32–33: several voices sing at once on the recording, and the line here is the higher of two that could lead"
+     ],
+     [
+      "Added",
+      "The last four bars are ours: the tune without words once more, very slowly. The recording fades out"
      ]
     ]
    }
