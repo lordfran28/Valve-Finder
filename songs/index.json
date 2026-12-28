@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-28T03:02:29Z",
+ "generatedAt": "2026-12-28T03:44:26Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -118168,6 +118168,58 @@
      [
       "Not checked",
       "By ear: nothing"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-easy-to-love",
+   "file": "songs/Exp/Easy to Love (F major).musicxml.locked",
+   "title": "Easy to Love (F major)",
+   "kind": "MusicXML",
+   "sha1": "980caffa842d7dc1c773a129c99b7312548dc1a4",
+   "addedAt": "2026-12-27T20:30:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 63,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Easy to Love",
+    "lead": "The tune for the horn, played straight, as the baritone sings it on the recording. The bars are numbered the same as on the Fret Finder page.",
+    "facts": [
+     [
+      "Song",
+      "Cole Porter, 1936"
+     ],
+     [
+      "Melody",
+      "Read from the singer’s voice on the recording, an octave above him"
+     ],
+     [
+      "Key",
+      "F major concert, the record’s own"
+     ],
+     [
+      "Range",
+      "G3 to D5 concert. The low G comes in bars 3, 19, 20, 34, 49 and 61"
+     ],
+     [
+      "Meter",
+      "4/4. Bars 1 to 17 free; from bar 18 slow swing, about 108; bars 41 to 45 free again"
+     ],
+     [
+      "Form",
+      "63 bars in playing order: intro (rest), verse, chorus, chorus again, tag, ending"
+     ],
+     [
+      "Added",
+      "Bars 61 to 63 are not on the record. They are the ending of the Fret Finder page: the first line once more, very slowly, with D flat in place of D."
+     ],
+     [
+      "Left out",
+      "The slides and turns the singer puts on the long notes. In the free bars the lengths are rounded to beats."
      ]
     ]
    }

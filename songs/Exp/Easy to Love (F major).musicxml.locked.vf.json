@@ -1,0 +1,62 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-easy-to-love",
+ "title": "Easy to Love (F major)",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T20:30:00Z",
+ "updatedAt": "2026-12-27T20:30:00Z",
+ "units": {
+  "count": 63,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 108,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Easy to Love",
+  "lead": "The tune for the horn, played straight, as the baritone sings it on the recording. The bars are numbered the same as on the Fret Finder page.",
+  "facts": [
+   [
+    "Song",
+    "Cole Porter, 1936"
+   ],
+   [
+    "Melody",
+    "Read from the singer’s voice on the recording, an octave above him"
+   ],
+   [
+    "Key",
+    "F major concert, the record’s own"
+   ],
+   [
+    "Range",
+    "G3 to D5 concert. The low G comes in bars 3, 19, 20, 34, 49 and 61"
+   ],
+   [
+    "Meter",
+    "4/4. Bars 1 to 17 free; from bar 18 slow swing, about 108; bars 41 to 45 free again"
+   ],
+   [
+    "Form",
+    "63 bars in playing order: intro (rest), verse, chorus, chorus again, tag, ending"
+   ],
+   [
+    "Added",
+    "Bars 61 to 63 are not on the record. They are the ending of the Fret Finder page: the first line once more, very slowly, with D flat in place of D."
+   ],
+   [
+    "Left out",
+    "The slides and turns the singer puts on the long notes. In the free bars the lengths are rounded to beats."
+   ]
+  ]
+ }
+}
