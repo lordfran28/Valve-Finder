@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-27T21:33:42Z",
+ "generatedAt": "2026-12-28T01:54:16Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -117904,6 +117904,58 @@
      [
       "Added",
       "The last two bars are ours: the title line once more, very slowly, B three times and F♯"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "exp-ulybnis",
+   "file": "songs/Exp/Улыбнись (G major).musicxml.locked",
+   "title": "Улыбнись (G major)",
+   "kind": "MusicXML",
+   "sha1": "7269b9d0eae027c5c3dc275508217dc1a247bb52",
+   "addedAt": "2026-12-27T20:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 88,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Улыбнись",
+    "lead": "The sung tune for the horn, played straight, from Ирина Понаровская’s recording in «Вокруг смеха», 1978. The bars are numbered the same as on the Fret Finder page.",
+    "facts": [
+     [
+      "Song",
+      "Ирина Понаровская’s recording, 1978"
+     ],
+     [
+      "Melody",
+      "Read from her voice, five choruses side by side. Her slides and small turns are left out"
+     ],
+     [
+      "Key",
+      "G major concert. The recording is in E flat, then E, then F"
+     ],
+     [
+      "Range",
+      "A3 to D5 concert. The A comes once in each verse"
+     ],
+     [
+      "Meter",
+      "4/4, a slow two, 60 to the half note. It slows from bar 83"
+     ],
+     [
+      "Form",
+      "Bars 1–3 rest (the guitar’s intro), the pick-up in bar 4, five verses each with its refrain, ending from bar 85"
+     ],
+     [
+      "Last note",
+      "The D in bar 88 is ours. On the recording she lets the last word go at once"
+     ],
+     [
+      "Not checked",
+      "By ear: nothing"
      ]
     ]
    }
