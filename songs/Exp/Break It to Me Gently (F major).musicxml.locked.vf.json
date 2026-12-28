@@ -1,0 +1,66 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-break-it-to-me-gently",
+ "title": "Break It to Me Gently (F major)",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2026-12-27T22:00:00Z",
+ "updatedAt": "2026-12-27T22:00:00Z",
+ "units": {
+  "count": 43,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 61,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Break It to Me Gently",
+  "lead": "The tune for the horn, played straight, from Dean Martin’s recording. A slow ballad. The bars are numbered the same as on the Fret Finder page.",
+  "facts": [
+   [
+    "Song",
+    "Diane Lampert and Joe Seneca; as recorded by Dean Martin"
+   ],
+   [
+    "Melody",
+    "Read from his singing. He slides up into many notes and sings some late; here each note sits on its place and the slides are left out"
+   ],
+   [
+    "Key",
+    "F major concert, the recording’s own key, the same as the guitar page"
+   ],
+   [
+    "Range",
+    "C4 to D♭5 concert, an octave above the singer. The sung tune itself stops at C5; D♭5 is in the added ending"
+   ],
+   [
+    "Meter",
+    "12/8, four slow beats to the bar, about 61 beats a minute"
+   ],
+   [
+    "Form",
+    "43 bars in playing order: intro (rests), verse, verse, bridge, verse, coda, ending"
+   ],
+   [
+    "Half steps",
+    "C to C♯ in the first bar of every verse (bars 5, 13, 29), and E♭ at the end of bars 7, 15 and 31: he sings them so"
+   ],
+   [
+    "Less sure",
+    "The first small notes of some lines (bars 9, 10, 17, 18, 33, 34) are slides on the recording and are written D. Bar 22 lies a little under E"
+   ],
+   [
+    "Added",
+    "The last three bars are ours: the first line once more, very slowly, A, C, D♭, G and A"
+   ]
+  ]
+ }
+}
