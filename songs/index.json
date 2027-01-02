@@ -1,6 +1,6 @@
 {
  "app": "Valve Finder",
- "generatedAt": "2026-12-31T23:28:12Z",
+ "generatedAt": "2027-01-02T18:02:25Z",
  "songs": [
   {
    "id": "badinerie-bach-orchestral-suite-no-2",
@@ -118610,6 +118610,56 @@
       "Bars 29–30 are rests, as the singer rests there. The ending, bars 83–87, is ours: the riff’s top notes as half notes, then A falling to G♯, and A."
      ]
     ]
+   }
+  },
+  {
+   "id": "exp-gde-zhe-ty",
+   "file": "songs/Exp/Где же ты (A minor).musicxml.locked",
+   "title": "Где же ты (A minor)",
+   "kind": "MusicXML",
+   "sha1": "48dd839e58cca5040c7ced34add58d9231f4e44a",
+   "addedAt": "2027-01-02T18:00:00Z",
+   "locked": true,
+   "category": "exp",
+   "units": {
+    "count": 104,
+    "unit": "Bar"
+   },
+   "details": {
+    "title": "Где же ты",
+    "lead": "The sung tune for the horn, played straight, slow, about 84. The bars are the same as on the guitar page on Fret Finder, so the two can be played together.",
+    "facts": [
+     [
+      "Song",
+      "Sung by Алекса; from the recording sent, 4:15"
+     ],
+     [
+      "Melody",
+      "Read from her separated voice bar by bar; slides and backing voices left out"
+     ],
+     [
+      "Key",
+      "A minor concert. The record is in F minor"
+     ],
+     [
+      "Range",
+      "C4 to F5 concert"
+     ],
+     [
+      "Meter",
+      "4/4"
+     ],
+     [
+      "Form",
+      "104 bars in playing order: intro, verse, chorus, verse, chorus, bridge, chorus, ending"
+     ],
+     [
+      "Instrumental bars",
+      "Bars 1–8 (marked Intro): the record’s keyboard figure and a few long notes of ours. Bars 101–104: the first line of the verse once more, slower and slower; these four bars are ours"
+     ]
+    ],
+    "sections": [],
+    "sources": []
    }
   },
   {
