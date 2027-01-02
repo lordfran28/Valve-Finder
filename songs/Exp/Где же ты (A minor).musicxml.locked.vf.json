@@ -1,0 +1,60 @@
+{
+ "app": "Valve Finder",
+ "version": 2,
+ "id": "exp-gde-zhe-ty",
+ "title": "Где же ты (A minor)",
+ "category": "exp",
+ "kind": "MusicXML",
+ "addedAt": "2027-01-02T18:00:00Z",
+ "updatedAt": "2027-01-02T18:00:00Z",
+ "units": {
+  "count": 104,
+  "unit": "Bar"
+ },
+ "settings": {
+  "part": 0,
+  "pitch": "auto",
+  "oct": "0",
+  "tempo": 84,
+  "repeats": true,
+  "join": false,
+  "alts": false
+ },
+ "notes": null,
+ "details": {
+  "title": "Где же ты",
+  "lead": "The sung tune for the horn, played straight, slow, about 84. The bars are the same as on the guitar page on Fret Finder, so the two can be played together.",
+  "facts": [
+   [
+    "Song",
+    "Sung by Алекса; from the recording sent, 4:15"
+   ],
+   [
+    "Melody",
+    "Read from her separated voice bar by bar; slides and backing voices left out"
+   ],
+   [
+    "Key",
+    "A minor concert. The record is in F minor"
+   ],
+   [
+    "Range",
+    "C4 to F5 concert"
+   ],
+   [
+    "Meter",
+    "4/4"
+   ],
+   [
+    "Form",
+    "104 bars in playing order: intro, verse, chorus, verse, chorus, bridge, chorus, ending"
+   ],
+   [
+    "Instrumental bars",
+    "Bars 1–8 (marked Intro): the record’s keyboard figure and a few long notes of ours. Bars 101–104: the first line of the verse once more, slower and slower; these four bars are ours"
+   ]
+  ],
+  "sections": [],
+  "sources": []
+ }
+}
